@@ -7,8 +7,8 @@
    "com_topico": 118,
    "com_link": 115,
    "publicadas": 115,
-   "com_legenda": 115,
-   "com_artigo": 114,
+   "com_legenda": 114,
+   "com_artigo": 113,
    "ids_distintos": 115
   },
   "por_aba": {
@@ -17,8 +17,8 @@
     "com_topico": 74,
     "com_link": 74,
     "publicadas": 74,
-    "com_legenda": 74,
-    "com_artigo": 73
+    "com_legenda": 73,
+    "com_artigo": 72
    },
    "area-empresa-parceiro-portal": {
     "linhas": 29,
@@ -75,8 +75,8 @@
     "com_topico": 99,
     "com_link": 99,
     "publicadas": 99,
-    "com_legenda": 99,
-    "com_artigo": 98
+    "com_legenda": 98,
+    "com_artigo": 97
    },
    "dados-pj": {
     "linhas": 5,
@@ -902,25 +902,16 @@
     "thumbnail": null,
     "publicacao": "Publicado"
    },
-   "youtube_id": "CRiUbh7wHdc",
+   "youtube_id": "AOiw4BbV0tE",
    "link_drive_ou_pagina": null,
    "produto": "portal-da-cidade",
-   "observacao": null,
+   "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": "20261015",
-   "legenda_fonte": "automatica",
-   "conteudo": "videos/conteudo/CRiUbh7wHdc.md",
-   "artigos": [
-    "acesso-colunista",
-    "admin-colunistas",
-    "artigos-colunista-autocadastro",
-    "artigos-editar",
-    "artigos-tirar-do-ar",
-    "editar-colunista",
-    "editorial-artigos",
-    "publicacao-e-visibilidade-artigos"
-   ]
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
   },
   {
    "aba": "painel-admin",
@@ -4712,22 +4703,13 @@
    ]
   },
   {
-   "youtube_id": "CRiUbh7wHdc",
+   "youtube_id": "AOiw4BbV0tE",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": "20261015",
-   "legenda_fonte": "automatica",
-   "conteudo": "videos/conteudo/CRiUbh7wHdc.md",
-   "artigos": [
-    "acesso-colunista",
-    "admin-colunistas",
-    "artigos-colunista-autocadastro",
-    "artigos-editar",
-    "artigos-tirar-do-ar",
-    "editar-colunista",
-    "editorial-artigos",
-    "publicacao-e-visibilidade-artigos"
-   ],
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
    "linhas": [
     {
      "aba": "painel-admin",
