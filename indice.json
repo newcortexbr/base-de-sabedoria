@@ -4,9 +4,9 @@
   "area-do-cliente": 92,
   "dados-pj": 14,
   "extrator-maps": 21,
-  "portal-da-cidade": 293
+  "portal-da-cidade": 297
  },
- "total": 420,
+ "total": 424,
  "artigos": [
   {
    "id": "ac-ativar-conta-pelo-convite",
@@ -7048,7 +7048,8 @@
     "contratar"
    ],
    "videos": [
-    "31ftVMQ_yr4"
+    "31ftVMQ_yr4",
+    "lrsnzYhnBpQ"
    ],
    "status": "rascunho-documental",
    "revisado_em": "2026-10-27",
@@ -10849,7 +10850,8 @@
     "colunista"
    ],
    "videos": [
-    "CRiUbh7wHdc"
+    "CRiUbh7wHdc",
+    "AOiw4BbV0tE"
    ],
    "status": "rascunho-documental",
    "revisado_em": "2026-10-24",
@@ -10889,7 +10891,8 @@
     "foto"
    ],
    "videos": [
-    "CRiUbh7wHdc"
+    "CRiUbh7wHdc",
+    "AOiw4BbV0tE"
    ],
    "status": "rascunho-documental",
    "revisado_em": "2026-10-27",
@@ -11070,7 +11073,8 @@
     "foto"
    ],
    "videos": [
-    "CRiUbh7wHdc"
+    "CRiUbh7wHdc",
+    "AOiw4BbV0tE"
    ],
    "status": "rascunho-documental",
    "revisado_em": "2026-10-27",
@@ -12109,6 +12113,60 @@
    ],
    "base": "portal-da-cidade",
    "caminho": "portal-da-cidade/admin/editorial/noticias.md"
+  },
+  {
+   "id": "postar-nas-redes-sociais",
+   "titulo": "postar notícias e artigos sozinho no grupo do WhatsApp",
+   "objetivo": "Fazer o portal postar sozinho as notícias e os artigos novos no grupo do WhatsApp, com imagem pronta e resumo escrito pela IA.",
+   "publico": [
+    "administrador do portal"
+   ],
+   "produto": null,
+   "modulo": "Notícias",
+   "aba": "Redes sociais",
+   "tipos": [
+    "postar-nas-redes"
+   ],
+   "tags": [
+    "rede social",
+    "whatsapp",
+    "grupo",
+    "noticia",
+    "artigo",
+    "automatico",
+    "publicar",
+    "imagem"
+   ],
+   "videos": [
+    "jViPEcXZW6I"
+   ],
+   "status": "rascunho-documental",
+   "revisado_em": "2026-12-01",
+   "termos": [
+    "postar",
+    "noticias",
+    "artigos",
+    "sozinho",
+    "grupo",
+    "whatsapp",
+    "redes",
+    "sociais",
+    "rede",
+    "social",
+    "noticia",
+    "artigo",
+    "automatico",
+    "publicar",
+    "imagem",
+    "portal",
+    "novos",
+    "pronta",
+    "resumo",
+    "escrito",
+    "pela"
+   ],
+   "base": "portal-da-cidade",
+   "caminho": "portal-da-cidade/admin/editorial/postar-nas-redes-sociais.md"
   },
   {
    "id": "publicacao-e-visibilidade-artigos",
@@ -14591,6 +14649,56 @@
    "caminho": "portal-da-cidade/admin/portal/o-que-o-portal-nao-faz.md"
   },
   {
+   "id": "ofertas-relampago-painel",
+   "titulo": "ligar e acompanhar as Ofertas Relâmpago das lojas",
+   "objetivo": "Ligar as Ofertas Relâmpago, acompanhar as ofertas que as lojas enviam e suspender, reativar, aprovar ou recusar quando preciso.",
+   "publico": [
+    "administrador do portal"
+   ],
+   "produto": null,
+   "modulo": "Ofertas Relâmpago",
+   "aba": "Ofertas Relâmpago",
+   "tipos": [
+    "moderar-ofertas"
+   ],
+   "tags": [
+    "desconto",
+    "aprovacao",
+    "aprovar",
+    "recusar",
+    "pausar",
+    "reativar",
+    "denuncia",
+    "modulo"
+   ],
+   "videos": [
+    "qMDgQORHgW4"
+   ],
+   "status": "rascunho-documental",
+   "revisado_em": "2026-12-01",
+   "termos": [
+    "ligar",
+    "acompanhar",
+    "ofertas",
+    "relampago",
+    "lojas",
+    "moderar",
+    "desconto",
+    "aprovacao",
+    "aprovar",
+    "recusar",
+    "pausar",
+    "reativar",
+    "denuncia",
+    "modulo",
+    "enviam",
+    "suspender",
+    "preciso"
+   ],
+   "base": "portal-da-cidade",
+   "caminho": "portal-da-cidade/admin/portal/ofertas-relampago.md"
+  },
+  {
    "id": "painel-inicio-administracao-e-pendencias",
    "titulo": "tela inicial do painel: ver portal, atalhos de cadastro, contadores e precisa da sua atenção (pendências)",
    "objetivo": "Entenda os blocos da tela inicial do painel abaixo do tráfego.",
@@ -16121,7 +16229,8 @@
     "rede social"
    ],
    "videos": [
-    "8VRaUwhuhO0"
+    "8VRaUwhuhO0",
+    "PehCRSOJBzA"
    ],
    "status": "rascunho-documental",
    "revisado_em": "2026-10-27",
@@ -16173,7 +16282,8 @@
     "area do cliente"
    ],
    "videos": [
-    "8VRaUwhuhO0"
+    "8VRaUwhuhO0",
+    "PehCRSOJBzA"
    ],
    "status": "rascunho-documental",
    "revisado_em": "2026-10-27",
@@ -16214,7 +16324,8 @@
     "criar"
    ],
    "videos": [
-    "NELLwm_ClmA"
+    "NELLwm_ClmA",
+    "PehCRSOJBzA"
    ],
    "status": "rascunho-documental",
    "revisado_em": "2026-10-27",
@@ -17559,6 +17670,110 @@
    ],
    "base": "portal-da-cidade",
    "caminho": "portal-da-cidade/cliente/o-que-o-portal-nao-faz.md"
+  },
+  {
+   "id": "cliente-criar-oferta-relampago",
+   "titulo": "criar uma oferta relâmpago da minha loja",
+   "objetivo": "Contratar o plano de ofertas e publicar uma oferta com desconto e prazo curto.",
+   "publico": [
+    "cliente"
+   ],
+   "produto": null,
+   "modulo": "Ofertas Relâmpago",
+   "aba": "Ofertas Relâmpago",
+   "tipos": [
+    "criar-oferta"
+   ],
+   "tags": [
+    "criar",
+    "desconto",
+    "produto",
+    "foto",
+    "contratar",
+    "plano",
+    "preco",
+    "area do cliente"
+   ],
+   "videos": [
+    "SalDMFfPhlM"
+   ],
+   "status": "rascunho-documental",
+   "revisado_em": "2026-12-01",
+   "termos": [
+    "criar",
+    "oferta",
+    "relampago",
+    "loja",
+    "ofertas",
+    "desconto",
+    "produto",
+    "foto",
+    "contratar",
+    "plano",
+    "preco",
+    "area",
+    "cliente",
+    "publicar",
+    "prazo",
+    "curto"
+   ],
+   "base": "portal-da-cidade",
+   "caminho": "portal-da-cidade/cliente/ofertas/criar-oferta-relampago.md"
+  },
+  {
+   "id": "cliente-divulgar-e-gerenciar-ofertas",
+   "titulo": "divulgar, pausar, editar ou encerrar minhas ofertas relâmpago",
+   "objetivo": "Divulgar uma oferta no ar e cuidar dela depois: pausar, marcar esgotada, encerrar, duplicar, editar ou corrigir uma recusa.",
+   "publico": [
+    "cliente"
+   ],
+   "produto": null,
+   "modulo": "Ofertas Relâmpago",
+   "aba": "Ofertas Relâmpago",
+   "tipos": [
+    "gerenciar-oferta"
+   ],
+   "tags": [
+    "pausar",
+    "reativar",
+    "editar",
+    "desconto",
+    "imagem",
+    "whatsapp",
+    "qr code",
+    "recusar"
+   ],
+   "videos": [
+    "rvs1dyiIBBI"
+   ],
+   "status": "rascunho-documental",
+   "revisado_em": "2026-12-01",
+   "termos": [
+    "divulgar",
+    "pausar",
+    "editar",
+    "encerrar",
+    "ofertas",
+    "relampago",
+    "gerenciar",
+    "oferta",
+    "reativar",
+    "desconto",
+    "imagem",
+    "whatsapp",
+    "code",
+    "recusar",
+    "cuidar",
+    "dela",
+    "depois",
+    "marcar",
+    "esgotada",
+    "duplicar",
+    "corrigir",
+    "recusa"
+   ],
+   "base": "portal-da-cidade",
+   "caminho": "portal-da-cidade/cliente/ofertas/divulgar-e-gerenciar-ofertas.md"
   },
   {
    "id": "cliente-parar-renovacao-de-banner",

@@ -1,0 +1,1705 @@
+1
+00:00:00,160 --> 00:00:02,629
+ 
+Meus planos é a tela onde você decide o
+
+2
+00:00:02,629 --> 00:00:02,639
+Meus planos é a tela onde você decide o
+ 
+
+3
+00:00:02,639 --> 00:00:04,950
+Meus planos é a tela onde você decide o
+que o seu portal vende e por quanto.
+
+4
+00:00:04,950 --> 00:00:04,960
+que o seu portal vende e por quanto.
+ 
+
+5
+00:00:04,960 --> 00:00:07,550
+que o seu portal vende e por quanto.
+Vamos ver tudo sessão por sessão. No
+
+6
+00:00:07,550 --> 00:00:07,560
+Vamos ver tudo sessão por sessão. No
+ 
+
+7
+00:00:07,560 --> 00:00:10,030
+Vamos ver tudo sessão por sessão. No
+painel, clique em meus planos no grupo
+
+8
+00:00:10,030 --> 00:00:10,040
+painel, clique em meus planos no grupo
+ 
+
+9
+00:00:10,040 --> 00:00:12,990
+painel, clique em meus planos no grupo
+comercial. No topo, quatro números.
+
+10
+00:00:12,990 --> 00:00:13,000
+comercial. No topo, quatro números.
+ 
+
+11
+00:00:13,000 --> 00:00:15,110
+comercial. No topo, quatro números.
+Quantos planos estão à venda? Quantas
+
+12
+00:00:15,110 --> 00:00:15,120
+Quantos planos estão à venda? Quantas
+ 
+
+13
+00:00:15,120 --> 00:00:17,429
+Quantos planos estão à venda? Quantas
+sessões estão vendendo? Quantas sessões
+
+14
+00:00:17,429 --> 00:00:17,439
+sessões estão vendendo? Quantas sessões
+ 
+
+15
+00:00:17,439 --> 00:00:19,670
+sessões estão vendendo? Quantas sessões
+estão sem nada à venda? E quantos
+
+16
+00:00:19,670 --> 00:00:19,680
+estão sem nada à venda? E quantos
+ 
+
+17
+00:00:19,680 --> 00:00:22,509
+estão sem nada à venda? E quantos
+espaços de banner já tem preço? Abaixo,
+
+18
+00:00:22,509 --> 00:00:22,519
+espaços de banner já tem preço? Abaixo,
+ 
+
+19
+00:00:22,519 --> 00:00:24,109
+espaços de banner já tem preço? Abaixo,
+um cartão por sessão do portal.
+
+20
+00:00:24,109 --> 00:00:24,119
+um cartão por sessão do portal.
+ 
+
+21
+00:00:24,119 --> 00:00:25,670
+um cartão por sessão do portal.
+Notícias, vagas de emprego,
+
+22
+00:00:25,670 --> 00:00:25,680
+Notícias, vagas de emprego,
+ 
+
+23
+00:00:25,680 --> 00:00:28,349
+Notícias, vagas de emprego,
+classificados, guia comercial, agenda de
+
+24
+00:00:28,349 --> 00:00:28,359
+classificados, guia comercial, agenda de
+ 
+
+25
+00:00:28,359 --> 00:00:30,870
+classificados, guia comercial, agenda de
+eventos e especialistas, com cada plano
+
+26
+00:00:30,870 --> 00:00:30,880
+eventos e especialistas, com cada plano
+ 
+
+27
+00:00:30,880 --> 00:00:32,990
+eventos e especialistas, com cada plano
+e o preço. No fim, o espaço de
+
+28
+00:00:32,990 --> 00:00:33,000
+e o preço. No fim, o espaço de
+ 
+
+29
+00:00:33,000 --> 00:00:35,150
+e o preço. No fim, o espaço de
+publicidade, que são os banners. Antes
+
+30
+00:00:35,150 --> 00:00:35,160
+publicidade, que são os banners. Antes
+ 
+
+31
+00:00:35,160 --> 00:00:37,389
+publicidade, que são os banners. Antes
+de entrar nas sessões, a regra mais
+
+32
+00:00:37,389 --> 00:00:37,399
+de entrar nas sessões, a regra mais
+ 
+
+33
+00:00:37,399 --> 00:00:39,830
+de entrar nas sessões, a regra mais
+importante desta tela, cada plano já vem
+
+34
+00:00:39,830 --> 00:00:39,840
+importante desta tela, cada plano já vem
+ 
+
+35
+00:00:39,840 --> 00:00:42,510
+importante desta tela, cada plano já vem
+com quantidades, limites e benefícios
+
+36
+00:00:42,510 --> 00:00:42,520
+com quantidades, limites e benefícios
+ 
+
+37
+00:00:42,520 --> 00:00:45,190
+com quantidades, limites e benefícios
+pré-estabelecidos pela plataforma e isso
+
+38
+00:00:45,190 --> 00:00:45,200
+pré-estabelecidos pela plataforma e isso
+ 
+
+39
+00:00:45,200 --> 00:00:47,549
+pré-estabelecidos pela plataforma e isso
+não pode ser alterado. Por exemplo,
+
+40
+00:00:47,549 --> 00:00:47,559
+não pode ser alterado. Por exemplo,
+ 
+
+41
+00:00:47,559 --> 00:00:49,869
+não pode ser alterado. Por exemplo,
+quantas vagas o cliente publica? Quantos
+
+42
+00:00:49,869 --> 00:00:49,879
+quantas vagas o cliente publica? Quantos
+ 
+
+43
+00:00:49,879 --> 00:00:52,069
+quantas vagas o cliente publica? Quantos
+dias cada anúncio fica no ar? Quantas
+
+44
+00:00:52,069 --> 00:00:52,079
+dias cada anúncio fica no ar? Quantas
+ 
+
+45
+00:00:52,079 --> 00:00:54,430
+dias cada anúncio fica no ar? Quantas
+fotos ele envia? e quais destaques ele
+
+46
+00:00:54,430 --> 00:00:54,440
+fotos ele envia? e quais destaques ele
+ 
+
+47
+00:00:54,440 --> 00:00:56,709
+fotos ele envia? e quais destaques ele
+ganha. Isso é fixo para que o cliente
+
+48
+00:00:56,709 --> 00:00:56,719
+ganha. Isso é fixo para que o cliente
+ 
+
+49
+00:00:56,719 --> 00:00:59,229
+ganha. Isso é fixo para que o cliente
+receba exatamente o que comprou. O que
+
+50
+00:00:59,229 --> 00:00:59,239
+receba exatamente o que comprou. O que
+ 
+
+51
+00:00:59,239 --> 00:01:02,430
+receba exatamente o que comprou. O que
+você pode fazer é mudar o nome do plano,
+
+52
+00:01:02,430 --> 00:01:02,440
+você pode fazer é mudar o nome do plano,
+ 
+
+53
+00:01:02,440 --> 00:01:04,869
+você pode fazer é mudar o nome do plano,
+definir o preço, colocar ou tirar o
+
+54
+00:01:04,869 --> 00:01:04,879
+definir o preço, colocar ou tirar o
+ 
+
+55
+00:01:04,879 --> 00:01:07,310
+definir o preço, colocar ou tirar o
+plano de venda e criar novos planos em
+
+56
+00:01:07,310 --> 00:01:07,320
+plano de venda e criar novos planos em
+ 
+
+57
+00:01:07,320 --> 00:01:09,830
+plano de venda e criar novos planos em
+outras periodicidades, como semestral ou
+
+58
+00:01:09,830 --> 00:01:09,840
+outras periodicidades, como semestral ou
+ 
+
+59
+00:01:09,840 --> 00:01:12,429
+outras periodicidades, como semestral ou
+anual, com o preço que quiser. E há dois
+
+60
+00:01:12,429 --> 00:01:12,439
+anual, com o preço que quiser. E há dois
+ 
+
+61
+00:01:12,439 --> 00:01:15,270
+anual, com o preço que quiser. E há dois
+jeitos de cobrar. Na recorrência mensal,
+
+62
+00:01:15,270 --> 00:01:15,280
+jeitos de cobrar. Na recorrência mensal,
+ 
+
+63
+00:01:15,280 --> 00:01:17,630
+jeitos de cobrar. Na recorrência mensal,
+semestral ou anual, o cliente é cobrado
+
+64
+00:01:17,630 --> 00:01:17,640
+semestral ou anual, o cliente é cobrado
+ 
+
+65
+00:01:17,640 --> 00:01:20,069
+semestral ou anual, o cliente é cobrado
+de novo a cada período enquanto mantiver
+
+66
+00:01:20,069 --> 00:01:20,079
+de novo a cada período enquanto mantiver
+ 
+
+67
+00:01:20,079 --> 00:01:22,510
+de novo a cada período enquanto mantiver
+o plano. No pagamento único, ele paga
+
+68
+00:01:22,510 --> 00:01:22,520
+o plano. No pagamento único, ele paga
+ 
+
+69
+00:01:22,520 --> 00:01:25,390
+o plano. No pagamento único, ele paga
+uma vez só, sem renovação. Vamos começar
+
+70
+00:01:25,390 --> 00:01:25,400
+uma vez só, sem renovação. Vamos começar
+ 
+
+71
+00:01:25,400 --> 00:01:27,390
+uma vez só, sem renovação. Vamos começar
+por vagas de emprego. Clique em
+
+72
+00:01:27,390 --> 00:01:27,400
+por vagas de emprego. Clique em
+ 
+
+73
+00:01:27,400 --> 00:01:29,950
+por vagas de emprego. Clique em
+gerenciar. Esta é a mesma escada de
+
+74
+00:01:29,950 --> 00:01:29,960
+gerenciar. Esta é a mesma escada de
+ 
+
+75
+00:01:29,960 --> 00:01:31,469
+gerenciar. Esta é a mesma escada de
+planos que o cliente vê na hora de
+
+76
+00:01:31,469 --> 00:01:31,479
+planos que o cliente vê na hora de
+ 
+
+77
+00:01:31,479 --> 00:01:34,230
+planos que o cliente vê na hora de
+contratar. Repare nas abas mensal,
+
+78
+00:01:34,230 --> 00:01:34,240
+contratar. Repare nas abas mensal,
+ 
+
+79
+00:01:34,240 --> 00:01:36,950
+contratar. Repare nas abas mensal,
+semestral e pagamento único. Cada forma
+
+80
+00:01:36,950 --> 00:01:36,960
+semestral e pagamento único. Cada forma
+ 
+
+81
+00:01:36,960 --> 00:01:39,190
+semestral e pagamento único. Cada forma
+de pagamento que você cria vira uma aba
+
+82
+00:01:39,190 --> 00:01:39,200
+de pagamento que você cria vira uma aba
+ 
+
+83
+00:01:39,200 --> 00:01:41,350
+de pagamento que você cria vira uma aba
+aqui. O primeiro cartão é o plano de
+
+84
+00:01:41,350 --> 00:01:41,360
+aqui. O primeiro cartão é o plano de
+ 
+
+85
+00:01:41,360 --> 00:01:44,310
+aqui. O primeiro cartão é o plano de
+entrada, o grátis. Ele não é vendido. É
+
+86
+00:01:44,310 --> 00:01:44,320
+entrada, o grátis. Ele não é vendido. É
+ 
+
+87
+00:01:44,320 --> 00:01:46,149
+entrada, o grátis. Ele não é vendido. É
+o ponto de partida de quem ainda não
+
+88
+00:01:46,149 --> 00:01:46,159
+o ponto de partida de quem ainda não
+ 
+
+89
+00:01:46,159 --> 00:01:48,749
+o ponto de partida de quem ainda não
+contratou nada. Dá direito a uma vaga no
+
+90
+00:01:48,749 --> 00:01:48,759
+contratou nada. Dá direito a uma vaga no
+ 
+
+91
+00:01:48,759 --> 00:01:51,550
+contratou nada. Dá direito a uma vaga no
+ar por vez e cada vaga fica 30 dias no
+
+92
+00:01:51,550 --> 00:01:51,560
+ar por vez e cada vaga fica 30 dias no
+ 
+
+93
+00:01:51,560 --> 00:01:54,910
+ar por vez e cada vaga fica 30 dias no
+ar. Na aba mensal está vagas ilimitadas,
+
+94
+00:01:54,910 --> 00:01:54,920
+ar. Na aba mensal está vagas ilimitadas,
+ 
+
+95
+00:01:54,920 --> 00:01:56,990
+ar. Na aba mensal está vagas ilimitadas,
+uma assinatura recorrente. O cliente
+
+96
+00:01:56,990 --> 00:01:57,000
+uma assinatura recorrente. O cliente
+ 
+
+97
+00:01:57,000 --> 00:01:59,789
+uma assinatura recorrente. O cliente
+publica vagas sem limite. Cada vaga fica
+
+98
+00:01:59,789 --> 00:01:59,799
+publica vagas sem limite. Cada vaga fica
+ 
+
+99
+00:01:59,799 --> 00:02:02,429
+publica vagas sem limite. Cada vaga fica
+90 dias no ar com destaque e selo de
+
+100
+00:02:02,429 --> 00:02:02,439
+90 dias no ar com destaque e selo de
+ 
+
+101
+00:02:02,439 --> 00:02:04,550
+90 dias no ar com destaque e selo de
+empresa verificada. E os itens com
+
+102
+00:02:04,550 --> 00:02:04,560
+empresa verificada. E os itens com
+ 
+
+103
+00:02:04,560 --> 00:02:07,029
+empresa verificada. E os itens com
+estrela, o carrossel no topo da sessão e
+
+104
+00:02:07,029 --> 00:02:07,039
+estrela, o carrossel no topo da sessão e
+ 
+
+105
+00:02:07,039 --> 00:02:09,389
+estrela, o carrossel no topo da sessão e
+o topo da listagem valem nos primeiros
+
+106
+00:02:09,389 --> 00:02:09,399
+o topo da listagem valem nos primeiros
+ 
+
+107
+00:02:09,399 --> 00:02:12,030
+o topo da listagem valem nos primeiros
+10 dias de cada mês pago. Na aba
+
+108
+00:02:12,030 --> 00:02:12,040
+10 dias de cada mês pago. Na aba
+ 
+
+109
+00:02:12,040 --> 00:02:14,869
+10 dias de cada mês pago. Na aba
+semestral está a mesma vagas ilimitadas,
+
+110
+00:02:14,869 --> 00:02:14,879
+semestral está a mesma vagas ilimitadas,
+ 
+
+111
+00:02:14,879 --> 00:02:17,470
+semestral está a mesma vagas ilimitadas,
+só que cobrada a cada 6 meses. Ela foi
+
+112
+00:02:17,470 --> 00:02:17,480
+só que cobrada a cada 6 meses. Ela foi
+ 
+
+113
+00:02:17,480 --> 00:02:20,190
+só que cobrada a cada 6 meses. Ela foi
+criada pelo botão mais planos com nome e
+
+114
+00:02:20,190 --> 00:02:20,200
+criada pelo botão mais planos com nome e
+ 
+
+115
+00:02:20,200 --> 00:02:22,949
+criada pelo botão mais planos com nome e
+preço próprios. Na aba Pagamento Único
+
+116
+00:02:22,949 --> 00:02:22,959
+preço próprios. Na aba Pagamento Único
+ 
+
+117
+00:02:22,959 --> 00:02:25,390
+preço próprios. Na aba Pagamento Único
+está o pacote cinco vagas. O cliente
+
+118
+00:02:25,390 --> 00:02:25,400
+está o pacote cinco vagas. O cliente
+ 
+
+119
+00:02:25,400 --> 00:02:27,910
+está o pacote cinco vagas. O cliente
+paga uma vez e recebe cinco vagas no
+
+120
+00:02:27,910 --> 00:02:27,920
+paga uma vez e recebe cinco vagas no
+ 
+
+121
+00:02:27,920 --> 00:02:30,990
+paga uma vez e recebe cinco vagas no
+total, cada uma com 90 dias no ar. Usou
+
+122
+00:02:30,990 --> 00:02:31,000
+total, cada uma com 90 dias no ar. Usou
+ 
+
+123
+00:02:31,000 --> 00:02:33,309
+total, cada uma com 90 dias no ar. Usou
+a cinco, precisa comprar de novo. Para
+
+124
+00:02:33,309 --> 00:02:33,319
+a cinco, precisa comprar de novo. Para
+ 
+
+125
+00:02:33,319 --> 00:02:35,910
+a cinco, precisa comprar de novo. Para
+mudar um plano, clique em editar. Você
+
+126
+00:02:35,910 --> 00:02:35,920
+mudar um plano, clique em editar. Você
+ 
+
+127
+00:02:35,920 --> 00:02:38,390
+mudar um plano, clique em editar. Você
+altera o nome e o preço e liga ou
+
+128
+00:02:38,390 --> 00:02:38,400
+altera o nome e o preço e liga ou
+ 
+
+129
+00:02:38,400 --> 00:02:40,869
+altera o nome e o preço e liga ou
+desliga colocar este plano à venda.
+
+130
+00:02:40,869 --> 00:02:40,879
+desliga colocar este plano à venda.
+ 
+
+131
+00:02:40,879 --> 00:02:42,949
+desliga colocar este plano à venda.
+Repare no cadeado em como o cliente
+
+132
+00:02:42,949 --> 00:02:42,959
+Repare no cadeado em como o cliente
+ 
+
+133
+00:02:42,959 --> 00:02:45,670
+Repare no cadeado em como o cliente
+paga. A periodicidade de um plano que já
+
+134
+00:02:45,670 --> 00:02:45,680
+paga. A periodicidade de um plano que já
+ 
+
+135
+00:02:45,680 --> 00:02:48,589
+paga. A periodicidade de um plano que já
+existe fica travada. E no quadro limites
+
+136
+00:02:48,589 --> 00:02:48,599
+existe fica travada. E no quadro limites
+ 
+
+137
+00:02:48,599 --> 00:02:51,030
+existe fica travada. E no quadro limites
+e benefícios fixos estão as regras que
+
+138
+00:02:51,030 --> 00:02:51,040
+e benefícios fixos estão as regras que
+ 
+
+139
+00:02:51,040 --> 00:02:53,309
+e benefícios fixos estão as regras que
+não mudam. Se quiser vender o mesmo
+
+140
+00:02:53,309 --> 00:02:53,319
+não mudam. Se quiser vender o mesmo
+ 
+
+141
+00:02:53,319 --> 00:02:55,910
+não mudam. Se quiser vender o mesmo
+plano em outra periodicidade, clique em
+
+142
+00:02:55,910 --> 00:02:55,920
+plano em outra periodicidade, clique em
+ 
+
+143
+00:02:55,920 --> 00:02:58,390
+plano em outra periodicidade, clique em
+mais planos. Primeiro você escolhe quais
+
+144
+00:02:58,390 --> 00:02:58,400
+mais planos. Primeiro você escolhe quais
+ 
+
+145
+00:02:58,400 --> 00:03:00,990
+mais planos. Primeiro você escolhe quais
+benefícios deseja replicar. Logo abaixo
+
+146
+00:03:00,990 --> 00:03:01,000
+benefícios deseja replicar. Logo abaixo
+ 
+
+147
+00:03:01,000 --> 00:03:03,509
+benefícios deseja replicar. Logo abaixo
+aparece tudo que vem junto, exatamente
+
+148
+00:03:03,509 --> 00:03:03,519
+aparece tudo que vem junto, exatamente
+ 
+
+149
+00:03:03,519 --> 00:03:05,910
+aparece tudo que vem junto, exatamente
+igual ao plano original. Depois dê um
+
+150
+00:03:05,910 --> 00:03:05,920
+igual ao plano original. Depois dê um
+ 
+
+151
+00:03:05,920 --> 00:03:08,509
+igual ao plano original. Depois dê um
+nome, defina o valor e escolha como o
+
+152
+00:03:08,509 --> 00:03:08,519
+nome, defina o valor e escolha como o
+ 
+
+153
+00:03:08,519 --> 00:03:11,710
+nome, defina o valor e escolha como o
+cliente paga. Mensal, semestral, anual
+
+154
+00:03:11,710 --> 00:03:11,720
+cliente paga. Mensal, semestral, anual
+ 
+
+155
+00:03:11,720 --> 00:03:14,030
+cliente paga. Mensal, semestral, anual
+ou pagamento único. A forma que já
+
+156
+00:03:14,030 --> 00:03:14,040
+ou pagamento único. A forma que já
+ 
+
+157
+00:03:14,040 --> 00:03:16,550
+ou pagamento único. A forma que já
+existe aparece bloqueada com o nome de
+
+158
+00:03:16,550 --> 00:03:16,560
+existe aparece bloqueada com o nome de
+ 
+
+159
+00:03:16,560 --> 00:03:19,229
+existe aparece bloqueada com o nome de
+quem já a ocupa. O plano gratuito nunca
+
+160
+00:03:19,229 --> 00:03:19,239
+quem já a ocupa. O plano gratuito nunca
+ 
+
+161
+00:03:19,239 --> 00:03:22,229
+quem já a ocupa. O plano gratuito nunca
+pode ser replicado. E o botão excluir só
+
+162
+00:03:22,229 --> 00:03:22,239
+pode ser replicado. E o botão excluir só
+ 
+
+163
+00:03:22,239 --> 00:03:24,509
+pode ser replicado. E o botão excluir só
+aparece quando o mesmo plano existe em
+
+164
+00:03:24,509 --> 00:03:24,519
+aparece quando o mesmo plano existe em
+ 
+
+165
+00:03:24,519 --> 00:03:27,030
+aparece quando o mesmo plano existe em
+mais de uma forma de pagamento. O último
+
+166
+00:03:27,030 --> 00:03:27,040
+mais de uma forma de pagamento. O último
+ 
+
+167
+00:03:27,040 --> 00:03:29,630
+mais de uma forma de pagamento. O último
+só sai de venda pela chave. Clique em
+
+168
+00:03:29,630 --> 00:03:29,640
+só sai de venda pela chave. Clique em
+ 
+
+169
+00:03:29,640 --> 00:03:32,149
+só sai de venda pela chave. Clique em
+comparar todos os planos para ver lado a
+
+170
+00:03:32,149 --> 00:03:32,159
+comparar todos os planos para ver lado a
+ 
+
+171
+00:03:32,159 --> 00:03:35,030
+comparar todos os planos para ver lado a
+lado o que cada plano tem e o que falta.
+
+172
+00:03:35,030 --> 00:03:35,040
+lado o que cada plano tem e o que falta.
+ 
+
+173
+00:03:35,040 --> 00:03:37,990
+lado o que cada plano tem e o que falta.
+Agora, classificados. O grátis permite
+
+174
+00:03:37,990 --> 00:03:38,000
+Agora, classificados. O grátis permite
+ 
+
+175
+00:03:38,000 --> 00:03:40,429
+Agora, classificados. O grátis permite
+três anúncios no ar até três fotos por
+
+176
+00:03:40,429 --> 00:03:40,439
+três anúncios no ar até três fotos por
+ 
+
+177
+00:03:40,439 --> 00:03:43,429
+três anúncios no ar até três fotos por
+anúncio, 30 dias cada. O plano Start é
+
+178
+00:03:43,429 --> 00:03:43,439
+anúncio, 30 dias cada. O plano Start é
+ 
+
+179
+00:03:43,439 --> 00:03:45,750
+anúncio, 30 dias cada. O plano Start é
+uma assinatura mensal. 10 anúncios no
+
+180
+00:03:45,750 --> 00:03:45,760
+uma assinatura mensal. 10 anúncios no
+ 
+
+181
+00:03:45,760 --> 00:03:49,110
+uma assinatura mensal. 10 anúncios no
+ar, 10 fotos, 180 dias por anúncio,
+
+182
+00:03:49,110 --> 00:03:49,120
+ar, 10 fotos, 180 dias por anúncio,
+ 
+
+183
+00:03:49,120 --> 00:03:50,949
+ar, 10 fotos, 180 dias por anúncio,
+destaque e selo de anunciante
+
+184
+00:03:50,949 --> 00:03:50,959
+destaque e selo de anunciante
+ 
+
+185
+00:03:50,959 --> 00:03:53,390
+destaque e selo de anunciante
+verificado. O plano premium é a mesma
+
+186
+00:03:53,390 --> 00:03:53,400
+verificado. O plano premium é a mesma
+ 
+
+187
+00:03:53,400 --> 00:03:55,990
+verificado. O plano premium é a mesma
+assinatura com 50 anúncios no ar. Os
+
+188
+00:03:55,990 --> 00:03:56,000
+assinatura com 50 anúncios no ar. Os
+ 
+
+189
+00:03:56,000 --> 00:03:58,390
+assinatura com 50 anúncios no ar. Os
+itens com estrela, topo da categoria e
+
+190
+00:03:58,390 --> 00:03:58,400
+itens com estrela, topo da categoria e
+ 
+
+191
+00:03:58,400 --> 00:04:00,869
+itens com estrela, topo da categoria e
+carrossel da Home valem por alguns dias
+
+192
+00:04:00,869 --> 00:04:00,879
+carrossel da Home valem por alguns dias
+ 
+
+193
+00:04:00,879 --> 00:04:03,069
+carrossel da Home valem por alguns dias
+a cada pagamento. Veja a edição do
+
+194
+00:04:03,069 --> 00:04:03,079
+a cada pagamento. Veja a edição do
+ 
+
+195
+00:04:03,079 --> 00:04:05,670
+a cada pagamento. Veja a edição do
+grátis. Você muda o nome, mas os limites
+
+196
+00:04:05,670 --> 00:04:05,680
+grátis. Você muda o nome, mas os limites
+ 
+
+197
+00:04:05,680 --> 00:04:08,309
+grátis. Você muda o nome, mas os limites
+ficam travados. Em classificados, você
+
+198
+00:04:08,309 --> 00:04:08,319
+ficam travados. Em classificados, você
+ 
+
+199
+00:04:08,319 --> 00:04:10,550
+ficam travados. Em classificados, você
+também pode criar versões semestrais,
+
+200
+00:04:10,550 --> 00:04:10,560
+também pode criar versões semestrais,
+ 
+
+201
+00:04:10,560 --> 00:04:13,110
+também pode criar versões semestrais,
+anuais ou de pagamento único. No guia
+
+202
+00:04:13,110 --> 00:04:13,120
+anuais ou de pagamento único. No guia
+ 
+
+203
+00:04:13,120 --> 00:04:15,670
+anuais ou de pagamento único. No guia
+comercial, o grátis é a ficha básica da
+
+204
+00:04:15,670 --> 00:04:15,680
+comercial, o grátis é a ficha básica da
+ 
+
+205
+00:04:15,680 --> 00:04:18,469
+comercial, o grátis é a ficha básica da
+empresa. Logo, nome, descrição,
+
+206
+00:04:18,469 --> 00:04:18,479
+empresa. Logo, nome, descrição,
+ 
+
+207
+00:04:18,479 --> 00:04:21,629
+empresa. Logo, nome, descrição,
+categoria, endereço, mapa e horário. O
+
+208
+00:04:21,629 --> 00:04:21,639
+categoria, endereço, mapa e horário. O
+ 
+
+209
+00:04:21,639 --> 00:04:23,990
+categoria, endereço, mapa e horário. O
+plano Start libera galeria de fotos,
+
+210
+00:04:23,990 --> 00:04:24,000
+plano Start libera galeria de fotos,
+ 
+
+211
+00:04:24,000 --> 00:04:26,790
+plano Start libera galeria de fotos,
+botão de WhatsApp, redes sociais e site,
+
+212
+00:04:26,790 --> 00:04:26,800
+botão de WhatsApp, redes sociais e site,
+ 
+
+213
+00:04:26,800 --> 00:04:29,469
+botão de WhatsApp, redes sociais e site,
+links externos, telefone e não exibir
+
+214
+00:04:29,469 --> 00:04:29,479
+links externos, telefone e não exibir
+ 
+
+215
+00:04:29,479 --> 00:04:31,310
+links externos, telefone e não exibir
+concorrentes na página. E o plano
+
+216
+00:04:31,310 --> 00:04:31,320
+concorrentes na página. E o plano
+ 
+
+217
+00:04:31,320 --> 00:04:33,670
+concorrentes na página. E o plano
+premium tem tudo, inclusive os recursos
+
+218
+00:04:33,670 --> 00:04:33,680
+premium tem tudo, inclusive os recursos
+ 
+
+219
+00:04:33,680 --> 00:04:35,909
+premium tem tudo, inclusive os recursos
+com estrela, destaque na listagem,
+
+220
+00:04:35,909 --> 00:04:35,919
+com estrela, destaque na listagem,
+ 
+
+221
+00:04:35,919 --> 00:04:38,510
+com estrela, destaque na listagem,
+receber orçamentos, cupom de desconto e
+
+222
+00:04:38,510 --> 00:04:38,520
+receber orçamentos, cupom de desconto e
+ 
+
+223
+00:04:38,520 --> 00:04:41,070
+receber orçamentos, cupom de desconto e
+páginas personalizadas como cardápio e
+
+224
+00:04:41,070 --> 00:04:41,080
+páginas personalizadas como cardápio e
+ 
+
+225
+00:04:41,080 --> 00:04:43,710
+páginas personalizadas como cardápio e
+catálogo. No guia, os planos são sempre
+
+226
+00:04:43,710 --> 00:04:43,720
+catálogo. No guia, os planos são sempre
+ 
+
+227
+00:04:43,720 --> 00:04:46,670
+catálogo. No guia, os planos são sempre
+recorrentes. Em mais planos aparecem só
+
+228
+00:04:46,670 --> 00:04:46,680
+recorrentes. Em mais planos aparecem só
+ 
+
+229
+00:04:46,680 --> 00:04:49,670
+recorrentes. Em mais planos aparecem só
+mensal, semestral e anual, sem pagamento
+
+230
+00:04:49,670 --> 00:04:49,680
+mensal, semestral e anual, sem pagamento
+ 
+
+231
+00:04:49,680 --> 00:04:52,390
+mensal, semestral e anual, sem pagamento
+único. Na agenda de eventos, a lógica é
+
+232
+00:04:52,390 --> 00:04:52,400
+único. Na agenda de eventos, a lógica é
+ 
+
+233
+00:04:52,400 --> 00:04:55,070
+único. Na agenda de eventos, a lógica é
+por evento. Na aba Pagamento Único, a
+
+234
+00:04:55,070 --> 00:04:55,080
+por evento. Na aba Pagamento Único, a
+ 
+
+235
+00:04:55,080 --> 00:04:57,350
+por evento. Na aba Pagamento Único, a
+divulgação simples publica um evento sem
+
+236
+00:04:57,350 --> 00:04:57,360
+divulgação simples publica um evento sem
+ 
+
+237
+00:04:57,360 --> 00:04:59,469
+divulgação simples publica um evento sem
+destaque. Repare que ela está fora de
+
+238
+00:04:59,469 --> 00:04:59,479
+destaque. Repare que ela está fora de
+ 
+
+239
+00:04:59,479 --> 00:05:01,590
+destaque. Repare que ela está fora de
+venda com a chave desligada. A
+
+240
+00:05:01,590 --> 00:05:01,600
+venda com a chave desligada. A
+ 
+
+241
+00:05:01,600 --> 00:05:03,590
+venda com a chave desligada. A
+divulgação com destaque também é
+
+242
+00:05:03,590 --> 00:05:03,600
+divulgação com destaque também é
+ 
+
+243
+00:05:03,600 --> 00:05:06,110
+divulgação com destaque também é
+pagamento único. Um evento por pagamento
+
+244
+00:05:06,110 --> 00:05:06,120
+pagamento único. Um evento por pagamento
+ 
+
+245
+00:05:06,120 --> 00:05:08,070
+pagamento único. Um evento por pagamento
+com destaque na home de eventos e na
+
+246
+00:05:08,070 --> 00:05:08,080
+com destaque na home de eventos e na
+ 
+
+247
+00:05:08,080 --> 00:05:10,230
+com destaque na home de eventos e na
+página de eventos da cidade. O evento
+
+248
+00:05:10,230 --> 00:05:10,240
+página de eventos da cidade. O evento
+ 
+
+249
+00:05:10,240 --> 00:05:12,350
+página de eventos da cidade. O evento
+passou, para divulgar outro paga de
+
+250
+00:05:12,350 --> 00:05:12,360
+passou, para divulgar outro paga de
+ 
+
+251
+00:05:12,360 --> 00:05:15,270
+passou, para divulgar outro paga de
+novo. Na aba mensal está o pacote cinco
+
+252
+00:05:15,270 --> 00:05:15,280
+novo. Na aba mensal está o pacote cinco
+ 
+
+253
+00:05:15,280 --> 00:05:18,070
+novo. Na aba mensal está o pacote cinco
+eventos recorrente. A cada mês pago, o
+
+254
+00:05:18,070 --> 00:05:18,080
+eventos recorrente. A cada mês pago, o
+ 
+
+255
+00:05:18,080 --> 00:05:20,110
+eventos recorrente. A cada mês pago, o
+cliente pode divulgar até cinco eventos
+
+256
+00:05:20,110 --> 00:05:20,120
+cliente pode divulgar até cinco eventos
+ 
+
+257
+00:05:20,120 --> 00:05:22,430
+cliente pode divulgar até cinco eventos
+em destaque. Apagar um evento não
+
+258
+00:05:22,430 --> 00:05:22,440
+em destaque. Apagar um evento não
+ 
+
+259
+00:05:22,440 --> 00:05:24,950
+em destaque. Apagar um evento não
+devolve o uso. Notícias tem um plano
+
+260
+00:05:24,950 --> 00:05:24,960
+devolve o uso. Notícias tem um plano
+ 
+
+261
+00:05:24,960 --> 00:05:27,510
+devolve o uso. Notícias tem um plano
+único de pagamento único. O cliente
+
+262
+00:05:27,510 --> 00:05:27,520
+único de pagamento único. O cliente
+ 
+
+263
+00:05:27,520 --> 00:05:29,150
+único de pagamento único. O cliente
+compra uma matéria patrocinada em
+
+264
+00:05:29,150 --> 00:05:29,160
+compra uma matéria patrocinada em
+ 
+
+265
+00:05:29,160 --> 00:05:31,350
+compra uma matéria patrocinada em
+destaque e a publicação é feita pela
+
+266
+00:05:31,350 --> 00:05:31,360
+destaque e a publicação é feita pela
+ 
+
+267
+00:05:31,360 --> 00:05:33,350
+destaque e a publicação é feita pela
+equipe do portal. Aqui você define
+
+268
+00:05:33,350 --> 00:05:33,360
+equipe do portal. Aqui você define
+ 
+
+269
+00:05:33,360 --> 00:05:35,629
+equipe do portal. Aqui você define
+apenas o nome, o preço e se está à
+
+270
+00:05:35,629 --> 00:05:35,639
+apenas o nome, o preço e se está à
+ 
+
+271
+00:05:35,639 --> 00:05:38,270
+apenas o nome, o preço e se está à
+venda. Notícias não tem o botão mais
+
+272
+00:05:38,270 --> 00:05:38,280
+venda. Notícias não tem o botão mais
+ 
+
+273
+00:05:38,280 --> 00:05:40,830
+venda. Notícias não tem o botão mais
+planos. Especialistas também tem um
+
+274
+00:05:40,830 --> 00:05:40,840
+planos. Especialistas também tem um
+ 
+
+275
+00:05:40,840 --> 00:05:43,029
+planos. Especialistas também tem um
+plano só. O plano de especialistas
+
+276
+00:05:43,029 --> 00:05:43,039
+plano só. O plano de especialistas
+ 
+
+277
+00:05:43,039 --> 00:05:45,070
+plano só. O plano de especialistas
+mensal e recorrente. Um artigo por
+
+278
+00:05:45,070 --> 00:05:45,080
+mensal e recorrente. Um artigo por
+ 
+
+279
+00:05:45,080 --> 00:05:47,110
+mensal e recorrente. Um artigo por
+semana, coluna com página própria,
+
+280
+00:05:47,110 --> 00:05:47,120
+semana, coluna com página própria,
+ 
+
+281
+00:05:47,120 --> 00:05:49,390
+semana, coluna com página própria,
+artigo em destaque, foto e bio. Você
+
+282
+00:05:49,390 --> 00:05:49,400
+artigo em destaque, foto e bio. Você
+ 
+
+283
+00:05:49,400 --> 00:05:51,870
+artigo em destaque, foto e bio. Você
+ajusta o nome, o preço e a venda. Por
+
+284
+00:05:51,870 --> 00:05:51,880
+ajusta o nome, o preço e a venda. Por
+ 
+
+285
+00:05:51,880 --> 00:05:54,710
+ajusta o nome, o preço e a venda. Por
+fim, publicidade. Aqui você vende os
+
+286
+00:05:54,710 --> 00:05:54,720
+fim, publicidade. Aqui você vende os
+ 
+
+287
+00:05:54,720 --> 00:05:56,950
+fim, publicidade. Aqui você vende os
+espaços de banner. À esquerda estão as
+
+288
+00:05:56,950 --> 00:05:56,960
+espaços de banner. À esquerda estão as
+ 
+
+289
+00:05:56,960 --> 00:05:59,230
+espaços de banner. À esquerda estão as
+páginas do portal, com quantos espaços
+
+290
+00:05:59,230 --> 00:05:59,240
+páginas do portal, com quantos espaços
+ 
+
+291
+00:05:59,240 --> 00:06:01,629
+páginas do portal, com quantos espaços
+já t preço. Ao escolher uma página,
+
+292
+00:06:01,629 --> 00:06:01,639
+já t preço. Ao escolher uma página,
+ 
+
+293
+00:06:01,639 --> 00:06:03,990
+já t preço. Ao escolher uma página,
+aparecem os espaços dela e o desenho ao
+
+294
+00:06:03,990 --> 00:06:04,000
+aparecem os espaços dela e o desenho ao
+ 
+
+295
+00:06:04,000 --> 00:06:06,430
+aparecem os espaços dela e o desenho ao
+lado mostra onde cada um fica. Os
+
+296
+00:06:06,430 --> 00:06:06,440
+lado mostra onde cada um fica. Os
+ 
+
+297
+00:06:06,440 --> 00:06:08,510
+lado mostra onde cada um fica. Os
+espaços em verde estão à venda e os
+
+298
+00:06:08,510 --> 00:06:08,520
+espaços em verde estão à venda e os
+ 
+
+299
+00:06:08,520 --> 00:06:10,870
+espaços em verde estão à venda e os
+pontilhados estão fora de venda. Em
+
+300
+00:06:10,870 --> 00:06:10,880
+pontilhados estão fora de venda. Em
+ 
+
+301
+00:06:10,880 --> 00:06:13,270
+pontilhados estão fora de venda. Em
+turismo, cada espaço explica a regra.
+
+302
+00:06:13,270 --> 00:06:13,280
+turismo, cada espaço explica a regra.
+ 
+
+303
+00:06:13,280 --> 00:06:15,230
+turismo, cada espaço explica a regra.
+Por exemplo, dentro da página de um
+
+304
+00:06:15,230 --> 00:06:15,240
+Por exemplo, dentro da página de um
+ 
+
+305
+00:06:15,240 --> 00:06:17,790
+Por exemplo, dentro da página de um
+ponto turístico até três anunciantes por
+
+306
+00:06:17,790 --> 00:06:17,800
+ponto turístico até três anunciantes por
+ 
+
+307
+00:06:17,800 --> 00:06:20,270
+ponto turístico até três anunciantes por
+ponto. Para vender um espaço, clique em
+
+308
+00:06:20,270 --> 00:06:20,280
+ponto. Para vender um espaço, clique em
+ 
+
+309
+00:06:20,280 --> 00:06:22,790
+ponto. Para vender um espaço, clique em
+definir preço, dê um nome, escolha a
+
+310
+00:06:22,790 --> 00:06:22,800
+definir preço, dê um nome, escolha a
+ 
+
+311
+00:06:22,800 --> 00:06:25,629
+definir preço, dê um nome, escolha a
+periodicidade e o preço. A periodicidade
+
+312
+00:06:25,629 --> 00:06:25,639
+periodicidade e o preço. A periodicidade
+ 
+
+313
+00:06:25,639 --> 00:06:28,629
+periodicidade e o preço. A periodicidade
+pode ser semanal, mensal, semestral ou
+
+314
+00:06:28,629 --> 00:06:28,639
+pode ser semanal, mensal, semestral ou
+ 
+
+315
+00:06:28,639 --> 00:06:30,990
+pode ser semanal, mensal, semestral ou
+anual. Cada espaço aceita até três
+
+316
+00:06:30,990 --> 00:06:31,000
+anual. Cada espaço aceita até três
+ 
+
+317
+00:06:31,000 --> 00:06:33,670
+anual. Cada espaço aceita até três
+preços, um por periodicidade. Clique num
+
+318
+00:06:33,670 --> 00:06:33,680
+preços, um por periodicidade. Clique num
+ 
+
+319
+00:06:33,680 --> 00:06:35,990
+preços, um por periodicidade. Clique num
+espaço que já tem preço para editar,
+
+320
+00:06:35,990 --> 00:06:36,000
+espaço que já tem preço para editar,
+ 
+
+321
+00:06:36,000 --> 00:06:38,710
+espaço que já tem preço para editar,
+excluir ou adicionar outro preço. Espaço
+
+322
+00:06:38,710 --> 00:06:38,720
+excluir ou adicionar outro preço. Espaço
+ 
+
+323
+00:06:38,720 --> 00:06:41,390
+excluir ou adicionar outro preço. Espaço
+sem preço fica fora de venda e o cliente
+
+324
+00:06:41,390 --> 00:06:41,400
+sem preço fica fora de venda e o cliente
+ 
+
+325
+00:06:41,400 --> 00:06:43,270
+sem preço fica fora de venda e o cliente
+não consegue contratá-lo pelo painel
+
+326
+00:06:43,270 --> 00:06:43,280
+não consegue contratá-lo pelo painel
+ 
+
+327
+00:06:43,280 --> 00:06:45,909
+não consegue contratá-lo pelo painel
+dele. E é isso que o cliente vê. A mesma
+
+328
+00:06:45,909 --> 00:06:45,919
+dele. E é isso que o cliente vê. A mesma
+ 
+
+329
+00:06:45,919 --> 00:06:47,990
+dele. E é isso que o cliente vê. A mesma
+escada com os nomes e preços que você
+
+330
+00:06:47,990 --> 00:06:48,000
+escada com os nomes e preços que você
+ 
+
+331
+00:06:48,000 --> 00:06:50,270
+escada com os nomes e preços que você
+definiu e o botão quero este para
+
+332
+00:06:50,270 --> 00:06:50,280
+definiu e o botão quero este para
+ 
+
+333
+00:06:50,280 --> 00:06:52,629
+definiu e o botão quero este para
+contratar. Resumindo, limites e
+
+334
+00:06:52,629 --> 00:06:52,639
+contratar. Resumindo, limites e
+ 
+
+335
+00:06:52,639 --> 00:06:55,629
+contratar. Resumindo, limites e
+benefícios são fixos. Você define nomes,
+
+336
+00:06:55,629 --> 00:06:55,639
+benefícios são fixos. Você define nomes,
+ 
+
+337
+00:06:55,639 --> 00:06:57,589
+benefícios são fixos. Você define nomes,
+preços, o que está à venda e as
+
+338
+00:06:57,589 --> 00:06:57,599
+preços, o que está à venda e as
+ 
+
+339
+00:06:57,599 --> 00:07:00,070
+preços, o que está à venda e as
+periodicidades. Monte seus planos e
+
+340
+00:07:00,070 --> 00:07:00,080
+periodicidades. Monte seus planos e
+ 
+
+341
+00:07:00,080 --> 00:07:04,520
+periodicidades. Monte seus planos e
+deixe o portal vendendo por você.
+

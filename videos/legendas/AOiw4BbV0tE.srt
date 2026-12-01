@@ -1,0 +1,725 @@
+1
+00:00:00,160 --> 00:00:02,070
+ 
+em especialistas profissionais da sua
+
+2
+00:00:02,070 --> 00:00:02,080
+em especialistas profissionais da sua
+ 
+
+3
+00:00:02,080 --> 00:00:04,150
+em especialistas profissionais da sua
+cidade escrevem artigos para o seu
+
+4
+00:00:04,150 --> 00:00:04,160
+cidade escrevem artigos para o seu
+ 
+
+5
+00:00:04,160 --> 00:00:06,590
+cidade escrevem artigos para o seu
+portal como médicos, advogados,
+
+6
+00:00:06,590 --> 00:00:06,600
+portal como médicos, advogados,
+ 
+
+7
+00:00:06,600 --> 00:00:09,070
+portal como médicos, advogados,
+nutricionistas e consultores. Esse menu
+
+8
+00:00:09,070 --> 00:00:09,080
+nutricionistas e consultores. Esse menu
+ 
+
+9
+00:00:09,080 --> 00:00:11,669
+nutricionistas e consultores. Esse menu
+antes se chamava artigos. No menu
+
+10
+00:00:11,669 --> 00:00:11,679
+antes se chamava artigos. No menu
+ 
+
+11
+00:00:11,679 --> 00:00:14,230
+antes se chamava artigos. No menu
+lateral, abra especialistas. Ali estão
+
+12
+00:00:14,230 --> 00:00:14,240
+lateral, abra especialistas. Ali estão
+ 
+
+13
+00:00:14,240 --> 00:00:16,630
+lateral, abra especialistas. Ali estão
+lista de artigos, redes sociais, novo
+
+14
+00:00:16,630 --> 00:00:16,640
+lista de artigos, redes sociais, novo
+ 
+
+15
+00:00:16,640 --> 00:00:18,630
+lista de artigos, redes sociais, novo
+artigo, cadastro de especialistas e
+
+16
+00:00:18,630 --> 00:00:18,640
+artigo, cadastro de especialistas e
+ 
+
+17
+00:00:18,640 --> 00:00:21,310
+artigo, cadastro de especialistas e
+categorias. Em lista de artigos ficam
+
+18
+00:00:21,310 --> 00:00:21,320
+categorias. Em lista de artigos ficam
+ 
+
+19
+00:00:21,320 --> 00:00:23,830
+categorias. Em lista de artigos ficam
+todos os textos do portal. Os quadros no
+
+20
+00:00:23,830 --> 00:00:23,840
+todos os textos do portal. Os quadros no
+ 
+
+21
+00:00:23,840 --> 00:00:26,509
+todos os textos do portal. Os quadros no
+topo contam os publicados, os agendados,
+
+22
+00:00:26,509 --> 00:00:26,519
+topo contam os publicados, os agendados,
+ 
+
+23
+00:00:26,519 --> 00:00:28,790
+topo contam os publicados, os agendados,
+os rascunhos e os arquivados. Clique em
+
+24
+00:00:28,790 --> 00:00:28,800
+os rascunhos e os arquivados. Clique em
+ 
+
+25
+00:00:28,800 --> 00:00:31,509
+os rascunhos e os arquivados. Clique em
+um quadro para filtrar. Também dá para
+
+26
+00:00:31,509 --> 00:00:31,519
+um quadro para filtrar. Também dá para
+ 
+
+27
+00:00:31,519 --> 00:00:33,630
+um quadro para filtrar. Também dá para
+filtrar por título, por especialista,
+
+28
+00:00:33,630 --> 00:00:33,640
+filtrar por título, por especialista,
+ 
+
+29
+00:00:33,640 --> 00:00:36,510
+filtrar por título, por especialista,
+por categoria ou por status. Em cada
+
+30
+00:00:36,510 --> 00:00:36,520
+por categoria ou por status. Em cada
+ 
+
+31
+00:00:36,520 --> 00:00:38,869
+por categoria ou por status. Em cada
+linha você vê o artigo, o especialista,
+
+32
+00:00:38,869 --> 00:00:38,879
+linha você vê o artigo, o especialista,
+ 
+
+33
+00:00:38,879 --> 00:00:40,950
+linha você vê o artigo, o especialista,
+a categoria, o status e a data. Os
+
+34
+00:00:40,950 --> 00:00:40,960
+a categoria, o status e a data. Os
+ 
+
+35
+00:00:40,960 --> 00:00:43,310
+a categoria, o status e a data. Os
+botões da direita abrem no site, editam
+
+36
+00:00:43,310 --> 00:00:43,320
+botões da direita abrem no site, editam
+ 
+
+37
+00:00:43,320 --> 00:00:45,990
+botões da direita abrem no site, editam
+ou excluem o artigo. O especialista pode
+
+38
+00:00:45,990 --> 00:00:46,000
+ou excluem o artigo. O especialista pode
+ 
+
+39
+00:00:46,000 --> 00:00:48,310
+ou excluem o artigo. O especialista pode
+se cadastrar sozinho pelo portal,
+
+40
+00:00:48,310 --> 00:00:48,320
+se cadastrar sozinho pelo portal,
+ 
+
+41
+00:00:48,320 --> 00:00:50,470
+se cadastrar sozinho pelo portal,
+contratar o plano e escrever pela área
+
+42
+00:00:50,470 --> 00:00:50,480
+contratar o plano e escrever pela área
+ 
+
+43
+00:00:50,480 --> 00:00:52,750
+contratar o plano e escrever pela área
+dele. Mas você também pode publicar
+
+44
+00:00:52,750 --> 00:00:52,760
+dele. Mas você também pode publicar
+ 
+
+45
+00:00:52,760 --> 00:00:55,389
+dele. Mas você também pode publicar
+artigos pelo painel. Para escrever,
+
+46
+00:00:55,389 --> 00:00:55,399
+artigos pelo painel. Para escrever,
+ 
+
+47
+00:00:55,399 --> 00:00:57,990
+artigos pelo painel. Para escrever,
+clique em novo artigo. Em especialista,
+
+48
+00:00:57,990 --> 00:00:58,000
+clique em novo artigo. Em especialista,
+ 
+
+49
+00:00:58,000 --> 00:00:59,830
+clique em novo artigo. Em especialista,
+escolha quem assina o artigo e em
+
+50
+00:00:59,830 --> 00:00:59,840
+escolha quem assina o artigo e em
+ 
+
+51
+00:00:59,840 --> 00:01:02,790
+escolha quem assina o artigo e em
+categoria, o tema. Preenche o título, o
+
+52
+00:01:02,790 --> 00:01:02,800
+categoria, o tema. Preenche o título, o
+ 
+
+53
+00:01:02,800 --> 00:01:05,550
+categoria, o tema. Preenche o título, o
+subtítulo, a chamada e o texto do artigo
+
+54
+00:01:05,550 --> 00:01:05,560
+subtítulo, a chamada e o texto do artigo
+ 
+
+55
+00:01:05,560 --> 00:01:07,910
+subtítulo, a chamada e o texto do artigo
+com a formatação que quiser. Envie a
+
+56
+00:01:07,910 --> 00:01:07,920
+com a formatação que quiser. Envie a
+ 
+
+57
+00:01:07,920 --> 00:01:09,830
+com a formatação que quiser. Envie a
+foto de capa com a legenda e os créditos
+
+58
+00:01:09,830 --> 00:01:09,840
+foto de capa com a legenda e os créditos
+ 
+
+59
+00:01:09,840 --> 00:01:12,270
+foto de capa com a legenda e os créditos
+da foto. Se quiser, preencha o título
+
+60
+00:01:12,270 --> 00:01:12,280
+da foto. Se quiser, preencha o título
+ 
+
+61
+00:01:12,280 --> 00:01:14,950
+da foto. Se quiser, preencha o título
+SEO e a descrição SEO, que aparecem no
+
+62
+00:01:14,950 --> 00:01:14,960
+SEO e a descrição SEO, que aparecem no
+ 
+
+63
+00:01:14,960 --> 00:01:16,910
+SEO e a descrição SEO, que aparecem no
+Google. Quando o especialista foi
+
+64
+00:01:16,910 --> 00:01:16,920
+Google. Quando o especialista foi
+ 
+
+65
+00:01:16,920 --> 00:01:19,310
+Google. Quando o especialista foi
+cadastrado pelo painel, é só clicar em
+
+66
+00:01:19,310 --> 00:01:19,320
+cadastrado pelo painel, é só clicar em
+ 
+
+67
+00:01:19,320 --> 00:01:21,469
+cadastrado pelo painel, é só clicar em
+publicar e o artigo vai direto para o
+
+68
+00:01:21,469 --> 00:01:21,479
+publicar e o artigo vai direto para o
+ 
+
+69
+00:01:21,479 --> 00:01:24,149
+publicar e o artigo vai direto para o
+ar. Se ele fez o autocadastro, o artigo
+
+70
+00:01:24,149 --> 00:01:24,159
+ar. Se ele fez o autocadastro, o artigo
+ 
+
+71
+00:01:24,159 --> 00:01:26,830
+ar. Se ele fez o autocadastro, o artigo
+fica como rascunho e ele mesmo publica
+
+72
+00:01:26,830 --> 00:01:26,840
+fica como rascunho e ele mesmo publica
+ 
+
+73
+00:01:26,840 --> 00:01:29,350
+fica como rascunho e ele mesmo publica
+pela área dele. Depois de publicado,
+
+74
+00:01:29,350 --> 00:01:29,360
+pela área dele. Depois de publicado,
+ 
+
+75
+00:01:29,360 --> 00:01:31,630
+pela área dele. Depois de publicado,
+você pode abrir o artigo para editar ou
+
+76
+00:01:31,630 --> 00:01:31,640
+você pode abrir o artigo para editar ou
+ 
+
+77
+00:01:31,640 --> 00:01:34,069
+você pode abrir o artigo para editar ou
+clicar em tirar do ar. O texto e a foto
+
+78
+00:01:34,069 --> 00:01:34,079
+clicar em tirar do ar. O texto e a foto
+ 
+
+79
+00:01:34,079 --> 00:01:36,590
+clicar em tirar do ar. O texto e a foto
+continuam salvos. Em cadastro de
+
+80
+00:01:36,590 --> 00:01:36,600
+continuam salvos. Em cadastro de
+ 
+
+81
+00:01:36,600 --> 00:01:38,990
+continuam salvos. Em cadastro de
+especialistas ficam todos os autores com
+
+82
+00:01:38,990 --> 00:01:39,000
+especialistas ficam todos os autores com
+ 
+
+83
+00:01:39,000 --> 00:01:41,149
+especialistas ficam todos os autores com
+a foto, a profissão e a origem.
+
+84
+00:01:41,149 --> 00:01:41,159
+a foto, a profissão e a origem.
+ 
+
+85
+00:01:41,159 --> 00:01:44,149
+a foto, a profissão e a origem.
+Cadastrado pelo painel ou autocadastro.
+
+86
+00:01:44,149 --> 00:01:44,159
+Cadastrado pelo painel ou autocadastro.
+ 
+
+87
+00:01:44,159 --> 00:01:46,270
+Cadastrado pelo painel ou autocadastro.
+Repare no aviso amarelo. Você não
+
+88
+00:01:46,270 --> 00:01:46,280
+Repare no aviso amarelo. Você não
+ 
+
+89
+00:01:46,280 --> 00:01:48,149
+Repare no aviso amarelo. Você não
+precisa cadastrar o especialista por
+
+90
+00:01:48,149 --> 00:01:48,159
+precisa cadastrar o especialista por
+ 
+
+91
+00:01:48,159 --> 00:01:50,709
+precisa cadastrar o especialista por
+aqui. Ele pode se cadastrar sozinho pelo
+
+92
+00:01:50,709 --> 00:01:50,719
+aqui. Ele pode se cadastrar sozinho pelo
+ 
+
+93
+00:01:50,719 --> 00:01:53,389
+aqui. Ele pode se cadastrar sozinho pelo
+portal. Se precisar cadastrar no lugar
+
+94
+00:01:53,389 --> 00:01:53,399
+portal. Se precisar cadastrar no lugar
+ 
+
+95
+00:01:53,399 --> 00:01:55,749
+portal. Se precisar cadastrar no lugar
+dele, clique em novo especialista.
+
+96
+00:01:55,749 --> 00:01:55,759
+dele, clique em novo especialista.
+ 
+
+97
+00:01:55,759 --> 00:01:57,789
+dele, clique em novo especialista.
+Preenche o nome, a foto, o cargo ou
+
+98
+00:01:57,789 --> 00:01:57,799
+Preenche o nome, a foto, o cargo ou
+ 
+
+99
+00:01:57,799 --> 00:02:00,230
+Preenche o nome, a foto, o cargo ou
+especialidade, a descrição breve e as
+
+100
+00:02:00,230 --> 00:02:00,240
+especialidade, a descrição breve e as
+ 
+
+101
+00:02:00,240 --> 00:02:02,870
+especialidade, a descrição breve e as
+redes sociais e clique em salvar. A
+
+102
+00:02:02,870 --> 00:02:02,880
+redes sociais e clique em salvar. A
+ 
+
+103
+00:02:02,880 --> 00:02:05,270
+redes sociais e clique em salvar. A
+chave de cada linha ativa ou desativa o
+
+104
+00:02:05,270 --> 00:02:05,280
+chave de cada linha ativa ou desativa o
+ 
+
+105
+00:02:05,280 --> 00:02:07,429
+chave de cada linha ativa ou desativa o
+especialista. Desativado, ele não
+
+106
+00:02:07,429 --> 00:02:07,439
+especialista. Desativado, ele não
+ 
+
+107
+00:02:07,439 --> 00:02:09,749
+especialista. Desativado, ele não
+escreve artigos novos, mas o que já foi
+
+108
+00:02:09,749 --> 00:02:09,759
+escreve artigos novos, mas o que já foi
+ 
+
+109
+00:02:09,759 --> 00:02:12,430
+escreve artigos novos, mas o que já foi
+publicado continua no ar. Em categorias,
+
+110
+00:02:12,430 --> 00:02:12,440
+publicado continua no ar. Em categorias,
+ 
+
+111
+00:02:12,440 --> 00:02:14,270
+publicado continua no ar. Em categorias,
+você organiza os temas como saúde,
+
+112
+00:02:14,270 --> 00:02:14,280
+você organiza os temas como saúde,
+ 
+
+113
+00:02:14,280 --> 00:02:16,790
+você organiza os temas como saúde,
+cultura, economia e cidade. Clique em
+
+114
+00:02:16,790 --> 00:02:16,800
+cultura, economia e cidade. Clique em
+ 
+
+115
+00:02:16,800 --> 00:02:19,070
+cultura, economia e cidade. Clique em
+nova categoria, dê um nome, escolha uma
+
+116
+00:02:19,070 --> 00:02:19,080
+nova categoria, dê um nome, escolha uma
+ 
+
+117
+00:02:19,080 --> 00:02:22,190
+nova categoria, dê um nome, escolha uma
+cor e salve. E em redes sociais, os
+
+118
+00:02:22,190 --> 00:02:22,200
+cor e salve. E em redes sociais, os
+ 
+
+119
+00:02:22,200 --> 00:02:24,309
+cor e salve. E em redes sociais, os
+artigos dos especialistas também podem
+
+120
+00:02:24,309 --> 00:02:24,319
+artigos dos especialistas também podem
+ 
+
+121
+00:02:24,319 --> 00:02:26,229
+artigos dos especialistas também podem
+ser postados no grupo do WhatsApp do
+
+122
+00:02:26,229 --> 00:02:26,239
+ser postados no grupo do WhatsApp do
+ 
+
+123
+00:02:26,239 --> 00:02:28,550
+ser postados no grupo do WhatsApp do
+portal. Temos um vídeo só sobre essa
+
+124
+00:02:28,550 --> 00:02:28,560
+portal. Temos um vídeo só sobre essa
+ 
+
+125
+00:02:28,560 --> 00:02:31,589
+portal. Temos um vídeo só sobre essa
+tela. No site, a página Especialistas
+
+126
+00:02:31,589 --> 00:02:31,599
+tela. No site, a página Especialistas
+ 
+
+127
+00:02:31,599 --> 00:02:33,509
+tela. No site, a página Especialistas
+mostra os nossos especialistas, as
+
+128
+00:02:33,509 --> 00:02:33,519
+mostra os nossos especialistas, as
+ 
+
+129
+00:02:33,519 --> 00:02:36,110
+mostra os nossos especialistas, as
+categorias e os artigos mais recentes. O
+
+130
+00:02:36,110 --> 00:02:36,120
+categorias e os artigos mais recentes. O
+ 
+
+131
+00:02:36,120 --> 00:02:38,509
+categorias e os artigos mais recentes. O
+endereço antigo de artigos leva para a
+
+132
+00:02:38,509 --> 00:02:38,519
+endereço antigo de artigos leva para a
+ 
+
+133
+00:02:38,519 --> 00:02:41,390
+endereço antigo de artigos leva para a
+página nova sozinho. Cada artigo mostra
+
+134
+00:02:41,390 --> 00:02:41,400
+página nova sozinho. Cada artigo mostra
+ 
+
+135
+00:02:41,400 --> 00:02:43,550
+página nova sozinho. Cada artigo mostra
+o texto completo e o quadro sobre o
+
+136
+00:02:43,550 --> 00:02:43,560
+o texto completo e o quadro sobre o
+ 
+
+137
+00:02:43,560 --> 00:02:46,070
+o texto completo e o quadro sobre o
+autor com a foto, a especialidade e o
+
+138
+00:02:46,070 --> 00:02:46,080
+autor com a foto, a especialidade e o
+ 
+
+139
+00:02:46,080 --> 00:02:49,229
+autor com a foto, a especialidade e o
+contato do especialista. Pronto. Agora o
+
+140
+00:02:49,229 --> 00:02:49,239
+contato do especialista. Pronto. Agora o
+ 
+
+141
+00:02:49,239 --> 00:02:51,070
+contato do especialista. Pronto. Agora o
+seu portal tem conteúdo de quem entende
+
+142
+00:02:51,070 --> 00:02:51,080
+seu portal tem conteúdo de quem entende
+ 
+
+143
+00:02:51,080 --> 00:02:53,350
+seu portal tem conteúdo de quem entende
+do assunto, assinado por especialistas
+
+144
+00:02:53,350 --> 00:02:53,360
+do assunto, assinado por especialistas
+ 
+
+145
+00:02:53,360 --> 00:02:56,680
+do assunto, assinado por especialistas
+da sua cidade.
+

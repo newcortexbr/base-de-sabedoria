@@ -4046,6 +4046,300 @@
         "editar a ficha geral da empresa",
         "pedidos online dos clientes"
       ]
+    },
+    {
+      "id": "AOiw4BbV0tE",
+      "titulo": "Como gerenciar os especialistas",
+      "resumo": "Mostra o menu Especialistas do painel (antes chamado Artigos): a lista de artigos com filtros, como publicar um artigo pelo painel escolhendo o especialista, como cadastrar ou desativar especialistas e como criar categorias. Explica que o especialista também pode se cadastrar sozinho e escrever pela área dele; nesse caso o artigo feito pelo painel fica em rascunho.",
+      "perguntas": [
+        "onde ficou o menu de artigos",
+        "como publicar um artigo de especialista pelo painel",
+        "como cadastrar um especialista",
+        "o especialista pode se cadastrar sozinho",
+        "como desativar um especialista",
+        "o que acontece com os artigos de um especialista desativado",
+        "como criar uma categoria de artigos",
+        "como tirar um artigo do ar",
+        "por que o artigo ficou em rascunho",
+        "como filtrar os artigos por especialista ou status",
+        "como postar os artigos no grupo do WhatsApp",
+        "onde aparecem os especialistas no site"
+      ],
+      "cobre": [
+        "abrir Especialistas no menu lateral",
+        "filtrar a lista de artigos pelos quadros do topo, título, especialista, categoria ou status",
+        "abrir no site, editar ou excluir um artigo",
+        "escrever um novo artigo escolhendo especialista e categoria",
+        "enviar foto de capa com legenda e créditos",
+        "preencher título SEO e descrição SEO",
+        "publicar ou tirar um artigo do ar",
+        "cadastrar um novo especialista",
+        "ativar ou desativar um especialista pela chave",
+        "criar categoria com nome e cor"
+      ],
+      "telas": [
+        "Especialistas › Lista de Artigos",
+        "Especialistas › Novo Artigo",
+        "Especialistas › Cadastro de Especialistas",
+        "Especialistas › Categorias",
+        "Especialistas › Redes sociais"
+      ],
+      "nao_cobre": [
+        "postagem automática no WhatsApp (vídeo Redes sociais)",
+        "como o especialista publica pela área dele",
+        "preço do plano de especialista (Meus Planos)"
+      ]
+    },
+    {
+      "id": "PehCRSOJBzA",
+      "titulo": "Como publicar seus artigos",
+      "resumo": "Para o especialista: mostra como preencher o perfil em Meus dados, contratar o plano de especialista e publicar um artigo pela área dele, com título, subtítulo, chamada, texto formatado, categoria, foto de capa e agendamento. O plano permite um artigo por semana; editar um artigo publicado já atualiza o site.",
+      "perguntas": [
+        "como publicar meu artigo no portal",
+        "como contratar o plano de especialista",
+        "quantos artigos posso publicar por semana",
+        "como agendar a publicação do artigo",
+        "como colocar foto no meio do texto",
+        "por que o botão de imagem não funciona",
+        "como editar um artigo já publicado",
+        "como colocar minha foto e minhas redes no perfil",
+        "o que é a chamada do artigo",
+        "como colocar vídeo do YouTube no artigo",
+        "como aparecer no Google com o artigo",
+        "onde vejo quando a próxima semana fica livre"
+      ],
+      "cobre": [
+        "preencher o perfil de especialista em Meus dados",
+        "salvar perfil",
+        "contratar o plano de especialista",
+        "criar novo artigo",
+        "escrever título, subtítulo, chamada e texto",
+        "usar a barra de formatação, link, imagem e vídeo do YouTube",
+        "escolher a categoria",
+        "agendar a publicação",
+        "enviar foto de capa com legenda e créditos",
+        "preencher o título e a descrição para os buscadores",
+        "publicar e editar o artigo",
+        "acompanhar o contador do plano"
+      ],
+      "telas": [
+        "Meus dados",
+        "Especialistas › Novo artigo",
+        "Especialistas › Seus artigos",
+        "Planos de especialista"
+      ],
+      "nao_cobre": [
+        "como o dono do portal cadastra especialistas",
+        "cancelar o plano",
+        "postar o artigo nas redes sociais"
+      ]
+    },
+    {
+      "id": "jViPEcXZW6I",
+      "titulo": "Automação das redes sociais",
+      "resumo": "Ensina a ligar a postagem automática das notícias e dos artigos no grupo do WhatsApp do portal: conectar o WhatsApp pelo QR Code, escolher o grupo, ligar a chave e marcar onde postar. Mostra os estilos do card, como postar uma matéria na hora, baixar o card e a legenda para o Instagram e reagendar uma postagem que falhou. Só posta o que for publicado depois de ligar a chave, e é preciso ter a conta do ChatGPT conectada.",
+      "perguntas": [
+        "como postar as notícias automaticamente no grupo do WhatsApp",
+        "como conectar o WhatsApp do portal",
+        "como escolher ou trocar o grupo do WhatsApp",
+        "por que as notícias antigas não foram postadas",
+        "o que significa o ícone vermelho na postagem",
+        "como postar uma notícia na hora",
+        "como baixar a imagem da notícia para o Instagram",
+        "como copiar a legenda para o Instagram",
+        "como mudar o estilo do card",
+        "como ajustar a foto do card",
+        "como desconectar o WhatsApp",
+        "dá para postar automático no Instagram e no Facebook",
+        "como conectar a conta do ChatGPT"
+      ],
+      "cobre": [
+        "conectar a conta do ChatGPT em Configurações gerais",
+        "abrir Notícias › Redes sociais",
+        "conectar o WhatsApp lendo o QR Code",
+        "escolher o grupo e salvar",
+        "trocar grupo ou desconectar",
+        "ligar a postagem automática",
+        "marcar onde postar",
+        "escolher o estilo do card",
+        "postar uma matéria na hora",
+        "ajustar o recorte da foto",
+        "baixar card de feed ou story e copiar legenda",
+        "ver o motivo da falha e agendar para amanhã"
+      ],
+      "telas": [
+        "Notícias › Redes sociais",
+        "Especialistas › Redes sociais",
+        "Configurações › Configurações Gerais"
+      ],
+      "nao_cobre": [
+        "postagem automática no Instagram e no Facebook (ainda não liberada no vídeo)",
+        "criar notícias com IA",
+        "publicar notícia à mão"
+      ]
+    },
+    {
+      "id": "qMDgQORHgW4",
+      "titulo": "Como gerenciar as Ofertas Relâmpago",
+      "resumo": "Para o dono do portal: mostra como ligar as Ofertas Relâmpago em Módulos do portal, os planos Pro e Premium, a lista de ofertas com filtros, o detalhe com histórico e como suspender ou reativar uma oferta. Explica a revisão automática por IA (precisa do ChatGPT conectado), a aprovação manual em Aprovações e denúncias e as regras fixas, como desconto mínimo de 50% na queima de estoque.",
+      "perguntas": [
+        "como ligar as ofertas relâmpago no portal",
+        "como suspender uma oferta de uma loja",
+        "como reativar uma oferta suspensa",
+        "por que a oferta não foi aprovada sozinha",
+        "onde aprovo ou recuso uma oferta",
+        "como funciona a revisão automática por IA",
+        "onde vejo as denúncias de ofertas",
+        "quais são os planos das ofertas relâmpago",
+        "quem cria as ofertas",
+        "qual o desconto mínimo da queima de estoque",
+        "pode anunciar remédio ou produto vencido",
+        "como ver o histórico de uma oferta",
+        "como bloquear uma empresa denunciada"
+      ],
+      "cobre": [
+        "ligar Ofertas Relâmpago em Configurações › Módulos do portal",
+        "ver os planos em Meus planos",
+        "listar, buscar e filtrar ofertas",
+        "abrir o detalhe e o histórico de uma oferta",
+        "suspender oferta com motivo",
+        "reativar oferta suspensa",
+        "aprovar ou recusar oferta em Aprovações e denúncias",
+        "tratar denúncia: ignorar, suspender oferta ou bloquear empresa"
+      ],
+      "telas": [
+        "Configurações › Módulos do portal",
+        "Ofertas Relâmpago › Listar Ofertas",
+        "Aprovações e denúncias",
+        "Meus planos"
+      ],
+      "nao_cobre": [
+        "como a loja cria a oferta (vídeo da área da empresa)",
+        "definir o preço dos planos em detalhe (vídeo Meus Planos)",
+        "conectar a conta do ChatGPT"
+      ]
+    },
+    {
+      "id": "SalDMFfPhlM",
+      "titulo": "Como criar uma oferta",
+      "resumo": "Para a loja: mostra como contratar um plano de ofertas (Pro ou Premium) e criar uma oferta relâmpago, começando pela foto, com a IA preenchendo os dados da etiqueta. Explica tipo da oferta, preço, fim da oferta e validade, e que a oferta passa por análise antes de entrar no ar. A empresa precisa estar no Guia Comercial; remédio e produto vencido não podem.",
+      "perguntas": [
+        "como criar uma oferta relâmpago",
+        "como contratar o plano de ofertas",
+        "qual a diferença entre o plano Pro e o Premium",
+        "como a IA preenche a oferta pela foto",
+        "por que alguns campos ficaram amarelos",
+        "qual o desconto mínimo da queima de estoque",
+        "o que é oferta perto da validade",
+        "quanto tempo a oferta leva para entrar no ar",
+        "por que a oferta está em análise",
+        "posso adiar o fim da oferta",
+        "posso anunciar remédio",
+        "como recortar a foto do produto",
+        "preciso ter empresa no guia para fazer ofertas"
+      ],
+      "cobre": [
+        "abrir Ofertas Relâmpago no menu da esquerda",
+        "escolher plano e ir para o pagamento",
+        "criar nova oferta",
+        "enviar e recortar a foto do produto",
+        "preencher pela foto com IA",
+        "escolher categoria e tipo da oferta",
+        "preencher preço normal, preço da oferta e fim da oferta",
+        "preencher a validade do produto",
+        "enviar para análise"
+      ],
+      "telas": [
+        "Ofertas Relâmpago",
+        "Ofertas Relâmpago › Nova oferta"
+      ],
+      "nao_cobre": [
+        "divulgar e gerenciar a oferta depois de no ar (vídeo 02)",
+        "cadastrar a empresa no Guia Comercial",
+        "corrigir oferta recusada"
+      ]
+    },
+    {
+      "id": "rvs1dyiIBBI",
+      "titulo": "Como gerenciar suas ofertas",
+      "resumo": "Para a loja: mostra como divulgar uma oferta no ar (imagens prontas de feed e story, legenda, link para WhatsApp, cartaz A4 com QR Code e alerta em destaque do Premium) e como gerenciar as ofertas: pausar, marcar esgotada, encerrar, duplicar e editar. Explica que editar tira a oferta do ar até nova aprovação e como ver o motivo de uma recusa e reenviar.",
+      "perguntas": [
+        "como divulgar minha oferta no Instagram",
+        "como baixar a imagem da oferta",
+        "como mandar a oferta no WhatsApp para os clientes",
+        "como imprimir o cartaz com QR Code",
+        "como enviar o alerta em destaque",
+        "como pausar uma oferta",
+        "como marcar uma oferta como esgotada",
+        "qual a diferença entre pausar e encerrar",
+        "como duplicar uma oferta",
+        "por que a oferta saiu do ar depois que editei",
+        "como ver o motivo da recusa",
+        "como corrigir e reenviar uma oferta recusada",
+        "onde vejo as visualizações e cliques da oferta"
+      ],
+      "cobre": [
+        "filtrar Minhas ofertas",
+        "abrir Divulgar e ver os resultados",
+        "baixar imagem de feed ou story",
+        "copiar legenda ou link e enviar no WhatsApp",
+        "enviar alerta em destaque",
+        "abrir cartaz A4 com QR Code",
+        "pausar e reativar",
+        "marcar esgotada",
+        "encerrar",
+        "duplicar",
+        "editar",
+        "ver motivo e corrigir e reenviar"
+      ],
+      "telas": [
+        "Ofertas Relâmpago › Minhas ofertas",
+        "Ofertas Relâmpago › Divulgar"
+      ],
+      "nao_cobre": [
+        "criar a oferta e contratar o plano (vídeo 01)",
+        "adiar o fim da oferta",
+        "pagamento feito pelo cliente"
+      ]
+    },
+    {
+      "id": "lrsnzYhnBpQ",
+      "titulo": "Como funcionam os planos",
+      "resumo": "Para o dono do portal: mostra a tela Meus planos, onde se define o que o portal vende e por quanto em cada seção (Vagas, Classificados, Guia Comercial, Eventos, Notícias, Especialistas) e nos espaços de banner. Limites e benefícios de cada plano são fixos; dá para mudar nome e preço, colocar ou tirar de venda e criar o mesmo plano em outra periodicidade pelo botão Mais planos.",
+      "perguntas": [
+        "como mudar o preço de um plano",
+        "como colocar ou tirar um plano de venda",
+        "posso mudar os limites e benefícios de um plano",
+        "como criar um plano semestral ou anual",
+        "como vender banners de publicidade",
+        "como definir o preço de um espaço de banner",
+        "o que o plano grátis do guia inclui",
+        "o que o plano premium do guia inclui",
+        "qual a diferença entre recorrente e pagamento único",
+        "por que não consigo excluir um plano",
+        "como comparar todos os planos",
+        "por que o cliente não consegue contratar um banner"
+      ],
+      "cobre": [
+        "abrir Meus planos no grupo Comercial",
+        "ler os números do topo",
+        "gerenciar os planos de cada seção",
+        "editar nome, preço e venda do plano",
+        "criar plano em outra periodicidade com Mais planos",
+        "excluir plano repetido",
+        "comparar todos os planos",
+        "definir preço dos espaços de banner por periodicidade"
+      ],
+      "telas": [
+        "Comercial › Meus planos",
+        "Meus planos › Gerenciar",
+        "Meus planos › Publicidade"
+      ],
+      "nao_cobre": [
+        "como o cliente paga e as cobranças (Financeiro)",
+        "criar benefícios novos",
+        "cadastrar o banner do anunciante"
+      ]
     }
   ]
 }
