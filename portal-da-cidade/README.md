@@ -2,7 +2,7 @@
 
 status geral: rascunhos documentais. nenhum artigo está pronto para ingestão. não houve validação de interface, navegação, comportamento ou produção.
 
-contagens por público: usuario — 14 artigos; cliente — 47 artigos, dos quais 4 exclusivos para `parceiro-comercial`; admin — 143 artigos. total: 204 artigos. arquivos em `interno/` são relatórios e proposta, não artigos de atendimento. nunca carregar conteúdo de `interno/` no chat.
+contagens por público: usuario — 14 artigos; cliente — 47 artigos, dos quais 4 exclusivos para `parceiro-comercial`; admin — 146 artigos. total: 207 artigos. arquivos em `interno/` são relatórios e proposta, não artigos de atendimento. nunca carregar conteúdo de `interno/` no chat.
 
 admin e cliente: o que existe para os dois tem um artigo de cada; artigo de admin não reusa artigo, caminho nem vídeo da área do cliente (regra da base, ver README da raiz).
 
@@ -83,7 +83,7 @@ escrita dos artigos: o passo a passo deve ser completo no próprio artigo, sem m
 - [entrar na área de parceiro comercial](cliente/acesso/entrar-recuperar-parceiro.md) — exclusivo a `parceiro-comercial`; não carregar para cliente comum.
 - [recuperar a senha da área de parceiro comercial](cliente/acesso/recuperar-senha-parceiro.md) — exclusivo a `parceiro-comercial`; não carregar para cliente comum.
 
-## admin (143)
+## admin (146)
 
 ### acesso
 - [entrar no painel](admin/acesso/entrar-painel.md)
@@ -143,6 +143,8 @@ escrita dos artigos: o passo a passo deve ser completo no próprio artigo, sem m
 - [configurar a página Fale Conosco do portal](admin/comercial/configurar-fale-conosco-do-portal.md)
 - [mudar a aparência (layout) do portal](admin/comercial/configurar-layout-do-portal.md)
 - [configurar planos comerciais](admin/comercial/configurar-planos-comerciais.md)
+- [contratos dos planos: pedir o aceite, ajustar o texto e ver quem aceitou](admin/comercial/contratos-dos-planos.md)
+- [mudar os contratos dos planos pelo Muse, no WhatsApp](admin/comercial/contratos-pelo-muse.md)
 - [gerenciar categorias do Guia](admin/comercial/gerenciar-categorias-do-guia.md)
 - [excluir uma categoria do Guia](admin/comercial/excluir-categoria-do-guia.md)
 - [aprovar o cadastro de empresa feito pelo próprio cliente](admin/comercial/aprovar-cadastro-de-empresa.md)
@@ -210,6 +212,7 @@ escrita dos artigos: o passo a passo deve ser completo no próprio artigo, sem m
 - [tirar do ar o conteúdo de uma denúncia](admin/portal/excluir-item-denunciado.md)
 - [bloquear a empresa ou conta de uma denúncia](admin/portal/bloquear-conta-denunciada.md)
 - [Assistente de IA](admin/portal/assistente-de-ia-do-portal.md)
+- [ver o relatório do Assistente de IA e ligar ou desligar o Assistente pelo Muse](admin/portal/relatorio-do-assistente-pelo-muse.md)
 - [entender os números do tráfego do portal](admin/portal/entender-o-trafego-do-portal.md)
 - [enviar notificações push](admin/portal/enviar-notificacoes-push.md)
 - [agendar uma notificação push para outro dia](admin/portal/agendar-notificacao-push.md)
