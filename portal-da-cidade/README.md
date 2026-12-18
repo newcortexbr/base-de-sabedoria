@@ -2,7 +2,7 @@
 
 status geral: rascunhos documentais. nenhum artigo está pronto para ingestão. não houve validação de interface, navegação, comportamento ou produção.
 
-contagens por público: usuario — 14 artigos; cliente — 47 artigos, dos quais 4 exclusivos para `parceiro-comercial`; admin — 141 artigos. total: 202 artigos. arquivos em `interno/` são relatórios e proposta, não artigos de atendimento. nunca carregar conteúdo de `interno/` no chat.
+contagens por público: usuario — 14 artigos; cliente — 47 artigos, dos quais 4 exclusivos para `parceiro-comercial`; admin — 143 artigos. total: 204 artigos. arquivos em `interno/` são relatórios e proposta, não artigos de atendimento. nunca carregar conteúdo de `interno/` no chat.
 
 admin e cliente: o que existe para os dois tem um artigo de cada; artigo de admin não reusa artigo, caminho nem vídeo da área do cliente (regra da base, ver README da raiz).
 
@@ -83,7 +83,7 @@ escrita dos artigos: o passo a passo deve ser completo no próprio artigo, sem m
 - [entrar na área de parceiro comercial](cliente/acesso/entrar-recuperar-parceiro.md) — exclusivo a `parceiro-comercial`; não carregar para cliente comum.
 - [recuperar a senha da área de parceiro comercial](cliente/acesso/recuperar-senha-parceiro.md) — exclusivo a `parceiro-comercial`; não carregar para cliente comum.
 
-## admin (141)
+## admin (143)
 
 ### acesso
 - [entrar no painel](admin/acesso/entrar-painel.md)
@@ -228,6 +228,8 @@ escrita dos artigos: o passo a passo deve ser completo no próprio artigo, sem m
 - [mudar as categorias do Radar de Preços](admin/portal/radar-categorias.md)
 - [sorteios](admin/portal/sorteios.md)
 - [realizar o sorteio ao vivo e entregar o prêmio](admin/portal/realizar-sorteio-ao-vivo.md)
+- [colocar a rádio e a TV ao vivo na página inicial do portal](admin/portal/radio-e-tv-ao-vivo.md)
+- [mudar a rádio e a TV ao vivo pelo Muse, no WhatsApp](admin/portal/radio-e-tv-pelo-muse.md)
 - [cadastrar telefones úteis](admin/portal/utilidade-telefones-uteis.md)
 - [cadastrar linhas de ônibus](admin/portal/utilidade-linhas-de-onibus.md)
 - [pedir uma função nova (Sugestões de Funções)](admin/portal/sugestoes-de-funcoes.md)
