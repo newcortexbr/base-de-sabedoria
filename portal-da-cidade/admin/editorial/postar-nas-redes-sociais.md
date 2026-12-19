@@ -41,3 +41,6 @@ Acesso de administrador e a conta do ChatGPT conectada em `Configurações Gerai
 
 ## resultado
 Cada notícia ou artigo publicado depois de ligar a chave sai no grupo em poucos minutos. Notícias antigas não saem sozinhas: use `Postar` na linha da matéria. Ícone vermelho = falhou; clique nele para ver o motivo e em `Agendar para amanhã` (nova tentativa às 8h). Para o Instagram, use `Baixar card` e `Copiar legenda`.
+
+## pelo Muse
+Dá para ver as redes, postar, agendar o que falhou, ligar a postagem automática e escolher os grupos de WhatsApp conversando com o Muse. Veja [ver e usar as redes sociais do portal pelo Muse](../portal/redes-sociais-pelo-muse.md).
