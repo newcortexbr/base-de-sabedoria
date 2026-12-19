@@ -44,6 +44,18 @@
       "slug": "paginas-de-vendas",
       "nome": "Vídeos Páginas de Vendas - Conteúdos",
       "produto": "vendas"
+    },
+    {
+      "gid": 2000000001,
+      "slug": "tutoriais-novos-19-12",
+      "nome": "Tutoriais Novos 19-12",
+      "produto": ""
+    },
+    {
+      "gid": 2000000002,
+      "slug": "regravar-tutoriais-19-12",
+      "nome": "Regravar Tutoriais 19-12",
+      "produto": ""
     }
   ]
 }

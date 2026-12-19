@@ -3,13 +3,13 @@
  "planilha": "https://docs.google.com/spreadsheets/d/1T-8uwGcdqZxnH0W3l86UP6S8v5IeeIX7fwVUuH7f5Uc",
  "totais": {
   "geral": {
-   "linhas": 161,
-   "com_topico": 118,
-   "com_link": 115,
+   "linhas": 249,
+   "com_topico": 150,
+   "com_link": 147,
    "publicadas": 115,
    "com_legenda": 115,
    "com_artigo": 114,
-   "ids_distintos": 115
+   "ids_distintos": 147
   },
   "por_aba": {
    "painel-admin": {
@@ -67,6 +67,22 @@
     "publicadas": 0,
     "com_legenda": 0,
     "com_artigo": 0
+   },
+   "tutoriais-novos-19-12": {
+    "linhas": 32,
+    "com_topico": 32,
+    "com_link": 32,
+    "publicadas": 0,
+    "com_legenda": 0,
+    "com_artigo": 0
+   },
+   "regravar-tutoriais-19-12": {
+    "linhas": 56,
+    "com_topico": 0,
+    "com_link": 0,
+    "publicadas": 0,
+    "com_legenda": 0,
+    "com_artigo": 0
    }
   },
   "por_produto": {
@@ -114,6 +130,14 @@
     "linhas": 16,
     "com_topico": 0,
     "com_link": 0,
+    "publicadas": 0,
+    "com_legenda": 0,
+    "com_artigo": 0
+   },
+   "sem-produto": {
+    "linhas": 88,
+    "com_topico": 32,
+    "com_link": 32,
     "publicadas": 0,
     "com_legenda": 0,
     "com_artigo": 0
@@ -4062,6 +4086,1750 @@
    "produto": "vendas",
    "observacao": "linha sem tópico na planilha (reservada).",
    "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 2,
+   "id_planilha": 1,
+   "topico": "Meus Anúncios > Classificados Pessoa Física",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "E3XaLlcC6Yc",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 3,
+   "id_planilha": 2,
+   "topico": "Configurações > Aplicativos Conectados",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "imT4b5ahApo",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 4,
+   "id_planilha": 3,
+   "topico": "Banners Publicitários > Mesmo Banner em Várias Páginas",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "rXJDYXUMF-k",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 5,
+   "id_planilha": 4,
+   "topico": "Banners Publicitários > Outdoor da Página Inicial",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "qNsFubkXC88",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 6,
+   "id_planilha": 5,
+   "topico": "Banners Publicitários > Anunciantes do Turismo",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "GPpLMdxuBUI",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 7,
+   "id_planilha": 6,
+   "topico": "Benefícios Sociais",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "RPTDxJ01WfY",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 8,
+   "id_planilha": 7,
+   "topico": "Classificados > Anunciantes",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "u_a35I6GnAw",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 9,
+   "id_planilha": 8,
+   "topico": "Comercial > Contratos",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "1tBYdXTnjoQ",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 10,
+   "id_planilha": 9,
+   "topico": "Cursos Gratuitos > Cadastrar Curso",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "SulicnC3B3g",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 11,
+   "id_planilha": 10,
+   "topico": "Cursos Gratuitos > Pesquisar com IA",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "9pEGjxkcvGM",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 12,
+   "id_planilha": 11,
+   "topico": "Área do Cliente > Matéria Patrocinada",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "6eeYhks_ID0",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 13,
+   "id_planilha": 12,
+   "topico": "Área do Cliente > Segurança",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "kIpf7SbCWJ0",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 14,
+   "id_planilha": 13,
+   "topico": "Farmácias de Plantão > Farmácias",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "VPF6SHBGVyc",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 15,
+   "id_planilha": 14,
+   "topico": "Farmácias de Plantão > Escala do Mês",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "BAdQB8JhT2Q",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 16,
+   "id_planilha": 15,
+   "topico": "Farmácias de Plantão > Escala com IA",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "pfFCeRmo1PU",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 17,
+   "id_planilha": 16,
+   "topico": "Financeiro",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "dr-rdsfgVEc",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 18,
+   "id_planilha": 17,
+   "topico": "Grupos de WhatsApp > Grupos",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "nrNjvgw6jpc",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 19,
+   "id_planilha": 18,
+   "topico": "Grupos de WhatsApp > Configurações e Envios",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "9PXI874Nsuk",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 20,
+   "id_planilha": 19,
+   "topico": "Guia Comercial > Como Importar Empresas do Maps",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "aHPoQ8s_TYs",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 21,
+   "id_planilha": 20,
+   "topico": "Guia de Saúde > Buscar Unidades",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "s4wD7x1yDUs",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 22,
+   "id_planilha": 21,
+   "topico": "Guia de Saúde > Unidades",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "u2WaEJ6q-rI",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 23,
+   "id_planilha": 22,
+   "topico": "Notícias > Jornalistas",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "VQ2q16IOyf4",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 24,
+   "id_planilha": 23,
+   "topico": "Configurações > Módulos do Portal",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "ZbEb8uWyqEg",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 25,
+   "id_planilha": 24,
+   "topico": "Notícias > Google e Termos Buscados",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "_L1IAaRrI_k",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 26,
+   "id_planilha": 25,
+   "topico": "[Parceiro] - Como Virar Parceiro",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "-x4qrzFCeJU",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 27,
+   "id_planilha": 26,
+   "topico": "[Parceiro] - Meus Clientes",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "OdsmNEVWpFk",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 28,
+   "id_planilha": 27,
+   "topico": "[Parceiro] - Minhas Comissões",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "ug_E-vX-aGg",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 29,
+   "id_planilha": 28,
+   "topico": "Parceiros > Cobrança e Comissões",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "tlHcaaR8amM",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 30,
+   "id_planilha": 29,
+   "topico": "Rádio e TV > Ao Vivo",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "vxqOtyCe4TA",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 31,
+   "id_planilha": 30,
+   "topico": "Painel > Sugestões de Funções",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "8KkJ4AJ4yIg",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 32,
+   "id_planilha": 31,
+   "topico": "Vagas de Emprego > Contratantes",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "FVvyoS5CASc",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "tutoriais-novos-19-12",
+   "gid": 2000000001,
+   "linha": 33,
+   "id_planilha": 32,
+   "topico": "Vagas de Emprego > Insights da Vaga",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "2YYwo-f6MJ0",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 2,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 3,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 4,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 5,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 6,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 7,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 8,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 9,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 10,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 11,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 12,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 13,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 14,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 15,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 16,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 17,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 18,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 19,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 20,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 21,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 22,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 23,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 24,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 25,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 26,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 27,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 28,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 29,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 30,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 31,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 32,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 33,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 34,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 35,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 36,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 37,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 38,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 39,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 40,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 41,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 42,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 43,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 44,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 45,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 46,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 47,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 48,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 49,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 50,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 51,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 52,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 53,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 54,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 55,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 56,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "regravar-tutoriais-19-12",
+   "gid": 2000000002,
+   "linha": 57,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
   }
  ],
  "por_video": [
@@ -6584,6 +8352,582 @@
      "id_planilha": 14,
      "topico": "Pagamentos",
      "produto": "area-do-cliente"
+    }
+   ]
+  },
+  {
+   "youtube_id": "E3XaLlcC6Yc",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 2,
+     "id_planilha": 1,
+     "topico": "Meus Anúncios > Classificados Pessoa Física",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "imT4b5ahApo",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 3,
+     "id_planilha": 2,
+     "topico": "Configurações > Aplicativos Conectados",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "rXJDYXUMF-k",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 4,
+     "id_planilha": 3,
+     "topico": "Banners Publicitários > Mesmo Banner em Várias Páginas",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "qNsFubkXC88",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 5,
+     "id_planilha": 4,
+     "topico": "Banners Publicitários > Outdoor da Página Inicial",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "GPpLMdxuBUI",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 6,
+     "id_planilha": 5,
+     "topico": "Banners Publicitários > Anunciantes do Turismo",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "RPTDxJ01WfY",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 7,
+     "id_planilha": 6,
+     "topico": "Benefícios Sociais",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "u_a35I6GnAw",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 8,
+     "id_planilha": 7,
+     "topico": "Classificados > Anunciantes",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "1tBYdXTnjoQ",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 9,
+     "id_planilha": 8,
+     "topico": "Comercial > Contratos",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "SulicnC3B3g",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 10,
+     "id_planilha": 9,
+     "topico": "Cursos Gratuitos > Cadastrar Curso",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "9pEGjxkcvGM",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 11,
+     "id_planilha": 10,
+     "topico": "Cursos Gratuitos > Pesquisar com IA",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "6eeYhks_ID0",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 12,
+     "id_planilha": 11,
+     "topico": "Área do Cliente > Matéria Patrocinada",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "kIpf7SbCWJ0",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 13,
+     "id_planilha": 12,
+     "topico": "Área do Cliente > Segurança",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "VPF6SHBGVyc",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 14,
+     "id_planilha": 13,
+     "topico": "Farmácias de Plantão > Farmácias",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "BAdQB8JhT2Q",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 15,
+     "id_planilha": 14,
+     "topico": "Farmácias de Plantão > Escala do Mês",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "pfFCeRmo1PU",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 16,
+     "id_planilha": 15,
+     "topico": "Farmácias de Plantão > Escala com IA",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "dr-rdsfgVEc",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 17,
+     "id_planilha": 16,
+     "topico": "Financeiro",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "nrNjvgw6jpc",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 18,
+     "id_planilha": 17,
+     "topico": "Grupos de WhatsApp > Grupos",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "9PXI874Nsuk",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 19,
+     "id_planilha": 18,
+     "topico": "Grupos de WhatsApp > Configurações e Envios",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "aHPoQ8s_TYs",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 20,
+     "id_planilha": 19,
+     "topico": "Guia Comercial > Como Importar Empresas do Maps",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "s4wD7x1yDUs",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 21,
+     "id_planilha": 20,
+     "topico": "Guia de Saúde > Buscar Unidades",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "u2WaEJ6q-rI",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 22,
+     "id_planilha": 21,
+     "topico": "Guia de Saúde > Unidades",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "VQ2q16IOyf4",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 23,
+     "id_planilha": 22,
+     "topico": "Notícias > Jornalistas",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "ZbEb8uWyqEg",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 24,
+     "id_planilha": 23,
+     "topico": "Configurações > Módulos do Portal",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "_L1IAaRrI_k",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 25,
+     "id_planilha": 24,
+     "topico": "Notícias > Google e Termos Buscados",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "-x4qrzFCeJU",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 26,
+     "id_planilha": 25,
+     "topico": "[Parceiro] - Como Virar Parceiro",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "OdsmNEVWpFk",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 27,
+     "id_planilha": 26,
+     "topico": "[Parceiro] - Meus Clientes",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "ug_E-vX-aGg",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 28,
+     "id_planilha": 27,
+     "topico": "[Parceiro] - Minhas Comissões",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "tlHcaaR8amM",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 29,
+     "id_planilha": 28,
+     "topico": "Parceiros > Cobrança e Comissões",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "vxqOtyCe4TA",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 30,
+     "id_planilha": 29,
+     "topico": "Rádio e TV > Ao Vivo",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "8KkJ4AJ4yIg",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 31,
+     "id_planilha": 30,
+     "topico": "Painel > Sugestões de Funções",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "FVvyoS5CASc",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 32,
+     "id_planilha": 31,
+     "topico": "Vagas de Emprego > Contratantes",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "2YYwo-f6MJ0",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "tutoriais-novos-19-12",
+     "linha": 33,
+     "id_planilha": 32,
+     "topico": "Vagas de Emprego > Insights da Vaga",
+     "produto": "sem-produto"
     }
    ]
   },
