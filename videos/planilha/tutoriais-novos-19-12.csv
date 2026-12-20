@@ -1,33 +1,136 @@
-ID,TÓPICO DO VÍDEO,DE ONDE É,ONDE APARECE,Link Youtube (não listado)
-1,Meus Anúncios > Classificados Pessoa Física,Meus Anúncios,Área do cliente (empresa/anunciante),https://youtu.be/E3XaLlcC6Yc
-2,Configurações > Aplicativos Conectados,Configurações,Painel do dono do portal (admin),https://youtu.be/imT4b5ahApo
-3,Banners Publicitários > Mesmo Banner em Várias Páginas,Banners Publicitários,Painel do dono do portal (admin),https://youtu.be/rXJDYXUMF-k
-4,Banners Publicitários > Outdoor da Página Inicial,Banners Publicitários,Painel do dono do portal (admin),https://youtu.be/qNsFubkXC88
-5,Banners Publicitários > Anunciantes do Turismo,Banners Publicitários,Painel do dono do portal (admin),https://youtu.be/GPpLMdxuBUI
-6,Benefícios Sociais,Benefícios Sociais,Painel do dono do portal (admin),https://youtu.be/RPTDxJ01WfY
-7,Classificados > Anunciantes,Classificados,Painel do dono do portal (admin),https://youtu.be/2bHVKE7adOE
-8,Comercial > Contratos,Comercial,Painel do dono do portal (admin),https://youtu.be/1tBYdXTnjoQ
-9,Cursos Gratuitos > Cadastrar Curso,Cursos Gratuitos,Painel do dono do portal (admin),https://youtu.be/SulicnC3B3g
-10,Cursos Gratuitos > Pesquisar com IA,Cursos Gratuitos,Painel do dono do portal (admin),https://youtu.be/9pEGjxkcvGM
-11,Área do Cliente > Matéria Patrocinada,Área do Cliente,Área do cliente (empresa/anunciante),https://youtu.be/6eeYhks_ID0
-12,Área do Cliente > Segurança,Área do Cliente,Área do cliente (empresa/anunciante),https://youtu.be/kIpf7SbCWJ0
-13,Farmácias de Plantão > Farmácias,Farmácias de Plantão,Painel do dono do portal (admin),https://youtu.be/VPF6SHBGVyc
-14,Farmácias de Plantão > Escala do Mês,Farmácias de Plantão,Painel do dono do portal (admin),https://youtu.be/BAdQB8JhT2Q
-15,Farmácias de Plantão > Escala com IA,Farmácias de Plantão,Painel do dono do portal (admin),https://youtu.be/pfFCeRmo1PU
-16,Financeiro,Financeiro,Painel do dono do portal (admin),https://youtu.be/dr-rdsfgVEc
-17,Grupos de WhatsApp > Grupos,Grupos de WhatsApp,Painel do dono do portal (admin),https://youtu.be/nrNjvgw6jpc
-18,Grupos de WhatsApp > Configurações e Envios,Grupos de WhatsApp,Painel do dono do portal (admin),https://youtu.be/9PXI874Nsuk
-19,Guia Comercial > Como Importar Empresas do Maps,Guia Comercial,Painel do dono do portal (admin),https://youtu.be/aHPoQ8s_TYs
-20,Guia de Saúde > Buscar Unidades,Guia de Saúde,Painel do dono do portal (admin),https://youtu.be/s4wD7x1yDUs
-21,Guia de Saúde > Unidades,Guia de Saúde,Painel do dono do portal (admin),https://youtu.be/u2WaEJ6q-rI
-22,Notícias > Jornalistas,Notícias,Painel do dono do portal (admin),https://youtu.be/bfLJEoNsC08
-23,Configurações > Módulos do Portal,Configurações,Painel do dono do portal (admin),https://youtu.be/OkNdYOMOJ0o
-24,Notícias > Google e Termos Buscados,Notícias,Painel do dono do portal (admin),https://youtu.be/_L1IAaRrI_k
-25,[Parceiro] - Como Virar Parceiro,[Parceiro],Painel do parceiro (área do parceiro),https://youtu.be/-x4qrzFCeJU
-26,[Parceiro] - Meus Clientes,[Parceiro],Painel do parceiro (área do parceiro),https://youtu.be/OdsmNEVWpFk
-27,[Parceiro] - Minhas Comissões,[Parceiro],Painel do parceiro (área do parceiro),https://youtu.be/ug_E-vX-aGg
-28,Parceiros > Cobrança e Comissões,Parceiros,Painel do dono do portal (admin),https://youtu.be/tlHcaaR8amM
-29,Rádio e TV > Ao Vivo,Rádio e TV,Painel do dono do portal (admin),https://youtu.be/vxqOtyCe4TA
-30,Painel > Sugestões de Funções,Painel,Painel do dono do portal (admin),https://youtu.be/8KkJ4AJ4yIg
-31,Vagas de Emprego > Contratantes,Vagas de Emprego,Painel do dono do portal (admin),https://youtu.be/PGFIpgWA9uQ
-32,Vagas de Emprego > Insights da Vaga,Vagas de Emprego,Painel do dono do portal (admin),https://youtu.be/2YYwo-f6MJ0
+ID,TÓPICO DO VÍDEO,DE ONDE É,ONDE APARECE,Link Youtube (não listado),ONDE ESTE VÍDEO DEVE FICAR (para o programador). O vídeo que está em cada chave hoje foi conferido na cópia local do portal em 20/12.
+1,Meus Anúncios > Classificados Pessoa Física,Meus Anúncios,Área do cliente (empresa/anunciante),https://youtu.be/E3XaLlcC6Yc,"ÁREA: Conta da pessoa física que anuncia nos Classificados (/minha-conta)
+MENU: Meus Anúncios
+TELA: /minha-conta/classificados (e /minha-conta/classificados/novo)
+CARD NOVO: criar a chave ""classificados_pf"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: mostrar NO LUGAR do card ""classificados"" quando a conta for de PESSOA FÍSICA.
+ATENÇÃO: é a mesma tela da empresa. Empresa continua vendo o vídeo da chave ""classificados""; pessoa física vê este. Não substituir o da empresa."
+2,Configurações > Aplicativos Conectados,Configurações,Painel do dono do portal (admin),https://youtu.be/imT4b5ahApo,"ÁREA: Painel do dono do portal (/painel)
+MENU: Aplicativos conectados
+TELA: /painel/aplicativos-conectados
+CARD NOVO: criar a chave ""painel_aplicativos_conectados"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha em lib/videos-do-painel.ts para ^/painel/aplicativos-conectados$."
+3,Banners Publicitários > Mesmo Banner em Várias Páginas,Banners Publicitários,Painel do dono do portal (admin),https://youtu.be/s-IMda3k-m8,"ÁREA: Painel do dono do portal (/painel)
+MENU: Banners Publicitários › + Novo Banner (cadastro)
+TELA: /painel/guia/banners/cadastrar e /painel/guia/banners/[id]/editar
+CARD NOVO: criar a chave ""painel_banners_varias_paginas"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/guia/banners/(cadastrar|[^/]+/editar)$, com os cards 2, 3 e 4 de Banners nesta ordem.
+ATENÇÃO: série de Banners: o 1 de 4 (Lista e Cadastro) fica na lista /painel/guia/banners; os 2, 3 e 4 ficam na tela de cadastro/edição."
+4,Banners Publicitários > Outdoor da Página Inicial,Banners Publicitários,Painel do dono do portal (admin),https://youtu.be/qNsFubkXC88,"ÁREA: Painel do dono do portal (/painel)
+MENU: Banners Publicitários › + Novo Banner (cadastro), posição Outdoor
+TELA: /painel/guia/banners/cadastrar e /painel/guia/banners/[id]/editar
+CARD NOVO: criar a chave ""painel_banners_outdoor"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: mesma linha do card 2 de Banners (cadastro/edição), logo depois dele."
+5,Banners Publicitários > Anunciantes do Turismo,Banners Publicitários,Painel do dono do portal (admin),https://youtu.be/oy0mMpFIcFo,"ÁREA: Painel do dono do portal (/painel)
+MENU: Banners Publicitários › + Novo Banner (cadastro), Turismo
+TELA: /painel/guia/banners/cadastrar e /painel/guia/banners/[id]/editar
+CARD NOVO: criar a chave ""painel_banners_turismo"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: mesma linha dos cards 2 e 3 de Banners (cadastro/edição), depois deles."
+6,Benefícios Sociais,Benefícios Sociais,Painel do dono do portal (admin),https://youtu.be/QwlfEgWXjpI,"ÁREA: Painel do dono do portal (/painel)
+MENU: Benefícios Sociais
+TELA: /painel/beneficios
+CARD NOVO: criar a chave ""painel_beneficios"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/beneficios$."
+7,Classificados > Anunciantes,Classificados,Painel do dono do portal (admin),https://youtu.be/2bHVKE7adOE,"ÁREA: Painel do dono do portal (/painel)
+MENU: Classificados › Anunciantes
+TELA: /painel/classificados/anunciantes (e /cadastrar, /[id]/editar)
+CARD NOVO: criar a chave ""painel_classificados_anunciantes"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/classificados/anunciantes(/.*)?$ em lib/videos-do-painel.ts, ANTES da regra de /painel/classificados.
+ATENÇÃO: hoje essa tela cai na regra de /painel/classificados e mostra o vídeo geral de Classificados. Este é só de Anunciantes."
+8,Comercial > Contratos,Comercial,Painel do dono do portal (admin),https://youtu.be/1tBYdXTnjoQ,"ÁREA: Painel do dono do portal (/painel)
+MENU: Comercial › Contratos
+TELA: /painel/contratos (e /painel/contratos/[secao], /aceites)
+CARD NOVO: criar a chave ""painel_contratos"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/contratos(/.*)?$."
+9,Cursos Gratuitos > Cadastrar Curso,Cursos Gratuitos,Painel do dono do portal (admin),https://youtu.be/KxzFZwMCm90,"ÁREA: Painel do dono do portal (/painel)
+MENU: Cursos Gratuitos › Cursos (Novo curso)
+TELA: /painel/cursos (lista, 1º card) e /painel/cursos/novo, /painel/cursos/[id]
+CARD NOVO: criar a chave ""painel_cursos"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/cursos(/.*)?$ com [painel_cursos, painel_cursos_ia] na lista; no cadastro (/novo, /[id]) só este."
+10,Cursos Gratuitos > Pesquisar com IA,Cursos Gratuitos,Painel do dono do portal (admin),https://youtu.be/9pEGjxkcvGM,"ÁREA: Painel do dono do portal (/painel)
+MENU: Cursos Gratuitos › Cursos (botão Pesquisar com IA)
+TELA: /painel/cursos (lista, 2º card, abaixo do Cadastrar Curso)
+CARD NOVO: criar a chave ""painel_cursos_ia"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: mesma linha da lista de Cursos, depois de painel_cursos."
+11,Área do Cliente > Matéria Patrocinada,Área do Cliente,Área do cliente (empresa/anunciante),https://youtu.be/6eeYhks_ID0,"ÁREA: Conta da empresa (/minha-conta)
+MENU: Matéria patrocinada
+TELA: /minha-conta/materia-patrocinada
+CARD NOVO: criar a chave ""materia_patrocinada"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: colocar <VideoDaTela tela=""materia_patrocinada"" /> no topo da página."
+12,Área do Cliente > Segurança,Área do Cliente,Área do cliente (empresa/anunciante),https://youtu.be/kIpf7SbCWJ0,"ÁREA: Conta da empresa (/minha-conta)
+MENU: Segurança
+TELA: /minha-conta/seguranca
+CARD NOVO: criar a chave ""seguranca"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: colocar <VideoDaTela tela=""seguranca"" /> no topo da página."
+13,Farmácias de Plantão > Farmácias,Farmácias de Plantão,Painel do dono do portal (admin),https://youtu.be/VPF6SHBGVyc,"ÁREA: Painel do dono do portal (/painel)
+MENU: Farmácias de Plantão › Farmácias
+TELA: /painel/farmacias/cadastro
+CARD NOVO: criar a chave ""painel_farmacias_cadastro"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/farmacias/cadastro$ (antes da de /painel/farmacias).
+ATENÇÃO: série: 1 de 3 = cadastro das farmácias; 2 e 3 de 3 = Escala do mês."
+14,Farmácias de Plantão > Escala do Mês,Farmácias de Plantão,Painel do dono do portal (admin),https://youtu.be/BAdQB8JhT2Q,"ÁREA: Painel do dono do portal (/painel)
+MENU: Farmácias de Plantão › Escala do mês
+TELA: /painel/farmacias (1º card)
+CARD NOVO: criar a chave ""painel_farmacias"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/farmacias$ com [painel_farmacias, painel_farmacias_ia] nesta ordem."
+15,Farmácias de Plantão > Escala com IA,Farmácias de Plantão,Painel do dono do portal (admin),https://youtu.be/pfFCeRmo1PU,"ÁREA: Painel do dono do portal (/painel)
+MENU: Farmácias de Plantão › Escala do mês (Pesquisar com IA)
+TELA: /painel/farmacias (2º card, abaixo da Escala do Mês)
+CARD NOVO: criar a chave ""painel_farmacias_ia"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: mesma linha de /painel/farmacias, depois de painel_farmacias."
+16,Financeiro,Financeiro,Painel do dono do portal (admin),https://youtu.be/TtDuhA7F148,"ÁREA: Painel do dono do portal (/painel)
+MENU: Comercial › Financeiro
+TELA: /painel/financeiro
+CARD: chave ""painel_financeiro"" (já existe). SUBSTITUIR o vídeo que está nela hoje (1RHf0fcXgyE) por este (confirmado pelo Rafael em 20/12)."
+17,Grupos de WhatsApp > Grupos,Grupos de WhatsApp,Painel do dono do portal (admin),https://youtu.be/nrNjvgw6jpc,"ÁREA: Painel do dono do portal (/painel)
+MENU: Grupos de WhatsApp › Grupos
+TELA: /painel/grupos (e /painel/grupos/novo, /painel/grupos/[id])
+CARD NOVO: criar a chave ""painel_grupos"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/grupos(/(novo|[0-9]+))?$."
+18,Grupos de WhatsApp > Configurações e Envios,Grupos de WhatsApp,Painel do dono do portal (admin),https://youtu.be/9PXI874Nsuk,"ÁREA: Painel do dono do portal (/painel)
+MENU: Grupos de WhatsApp › Configurações dos Grupos
+TELA: /painel/grupos/configuracoes
+CARD NOVO: criar a chave ""painel_grupos_config"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/grupos/configuracoes$ ANTES da de /painel/grupos."
+19,Guia Comercial > Como Importar Empresas do Maps,Guia Comercial,Painel do dono do portal (admin),https://youtu.be/aHPoQ8s_TYs,"ÁREA: Painel do dono do portal (/painel)
+MENU: Guia Comercial › Listar Empresas › Importar do Google Maps
+TELA: /painel/guia/empresas/importar
+CARD: chave ""painel_guia_importar"" (já existe). SUBSTITUIR o vídeo que está nela hoje (jl7GHmHVJcM) por este (confirmado pelo Rafael em 20/12)."
+20,Guia de Saúde > Buscar Unidades,Guia de Saúde,Painel do dono do portal (admin),https://youtu.be/s4wD7x1yDUs,"ÁREA: Painel do dono do portal (/painel)
+MENU: Guia de Saúde › Buscar unidades
+TELA: /painel/saude/buscar
+CARD NOVO: criar a chave ""painel_saude_buscar"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/saude/buscar$."
+21,Guia de Saúde > Unidades,Guia de Saúde,Painel do dono do portal (admin),https://youtu.be/slH9odEiPjU,"ÁREA: Painel do dono do portal (/painel)
+MENU: Guia de Saúde › Unidades
+TELA: /painel/saude
+CARD NOVO: criar a chave ""painel_saude"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/saude$."
+22,Notícias > Jornalistas,Notícias,Painel do dono do portal (admin),https://youtu.be/bfLJEoNsC08,"ÁREA: Painel do dono do portal (/painel)
+MENU: Notícias › Jornalistas
+TELA: /painel/noticias/jornalistas
+CARD NOVO: criar a chave ""painel_noticias_jornalistas"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/noticias/jornalistas$ em lib/videos-do-painel.ts, ANTES da regra de /painel/noticias.
+ATENÇÃO: hoje essa tela cai na regra geral de Notícias e mostra o vídeo de Notícias."
+23,Configurações > Módulos do Portal,Configurações,Painel do dono do portal (admin),https://youtu.be/OkNdYOMOJ0o,"ÁREA: Painel do dono do portal (/painel)
+MENU: Configurações › Módulos do Portal
+TELA: /painel/configuracoes/modulos
+CARD NOVO: criar a chave ""painel_modulos"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/configuracoes/modulos$."
+24,Notícias > Google e Termos Buscados,Notícias,Painel do dono do portal (admin),https://youtu.be/_L1IAaRrI_k,"ÁREA: Painel do dono do portal (/painel)
+MENU: Painel (tela inicial: Tráfego do portal e Termos mais buscados)
+TELA: /painel (2º card, abaixo da Visão Geral)
+CARD NOVO: criar a chave ""painel_trafego"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: na linha ^/painel$ usar [painel_inicio, painel_trafego].
+ATENÇÃO: apesar do nome ""Notícias"", o vídeo é da TELA INICIAL do painel (tráfego, Google e termos buscados). Não colocar em Notícias."
+25,[Parceiro] - Como Virar Parceiro,[Parceiro],Painel do parceiro (área do parceiro),https://youtu.be/-x4qrzFCeJU,"ÁREA: Painel do parceiro, por dentro, depois que ele faz login (/parceiro)
+MENU: Início do painel do parceiro
+TELA: /parceiro (início)
+CARD NOVO: criar a chave ""parceiro_como_virar"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e mostrar na tela /parceiro, junto do vídeo atual da chave ""parceiro_inicio"" (-Krm1tXfeig), que continua.
+ATENÇÃO: NÃO colocar na página pública /seja-parceiro: ela já tem vídeo próprio (decisão do Rafael, 20/12)."
+26,[Parceiro] - Meus Clientes,[Parceiro],Painel do parceiro (área do parceiro),https://youtu.be/OdsmNEVWpFk,"ÁREA: Painel do parceiro (/parceiro)
+MENU: Meus clientes
+TELA: /parceiro/clientes
+CARD NOVO: criar a chave ""parceiro_clientes"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: colocar <VideoDaTela tela=""parceiro_clientes"" /> no topo da página."
+27,[Parceiro] - Minhas Comissões,[Parceiro],Painel do parceiro (área do parceiro),https://youtu.be/ug_E-vX-aGg,"ÁREA: Painel do parceiro (/parceiro)
+MENU: Minhas comissões
+TELA: /parceiro/comissoes
+CARD NOVO: criar a chave ""parceiro_comissoes"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: colocar <VideoDaTela tela=""parceiro_comissoes"" /> no topo da página."
+28,Parceiros > Cobrança e Comissões,Parceiros,Painel do dono do portal (admin),https://youtu.be/tlHcaaR8amM,"NÃO MEXER (decisão do Rafael, 20/12): este vídeo fica como estava antes. Link certo: tlHcaaR8amM, a versão original, que continua no ar. As versões novas (L3zP-rpGIyc, zgSch6vd_sA, 77vY1vrfxmg) foram removidas pelo YouTube: NÃO usar.
+No portal: deixar a tela /painel/parceiros exatamente como está hoje, sem card novo e sem trocar vídeo."
+29,Rádio e TV > Ao Vivo,Rádio e TV,Painel do dono do portal (admin),https://youtu.be/sq4GeEZ08so,"ÁREA: Painel do dono do portal (/painel)
+MENU: Rádio e TV
+TELA: /painel/ao-vivo
+CARD NOVO: criar a chave ""painel_ao_vivo"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/ao-vivo$."
+30,Painel > Sugestões de Funções,Painel,Painel do dono do portal (admin),https://youtu.be/8KkJ4AJ4yIg,"ÁREA: Painel do dono do portal (/painel)
+MENU: Sugestões de Funções (rodapé do menu)
+TELA: /painel/sugestoes
+CARD NOVO: criar a chave ""painel_sugestoes"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/sugestoes$."
+31,Vagas de Emprego > Contratantes,Vagas de Emprego,Painel do dono do portal (admin),https://youtu.be/PGFIpgWA9uQ,"ÁREA: Painel do dono do portal (/painel)
+MENU: Vagas de Emprego › Contratantes
+TELA: /painel/vagas/contratantes (e /cadastrar, /[id]/editar)
+CARD NOVO: criar a chave ""painel_vagas_contratantes"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/vagas/contratantes(/.*)?$ em lib/videos-do-painel.ts, ANTES da regra ^/painel/vagas/.+$.
+ATENÇÃO: hoje essa tela cai na regra geral de Vagas e mostra o vídeo ""Vagas de Emprego > Geral""."
+32,Vagas de Emprego > Insights da Vaga,Vagas de Emprego,Painel do dono do portal (admin),https://youtu.be/2YYwo-f6MJ0,"ÁREA: Painel do dono do portal (/painel)
+MENU: Vagas de Emprego › Listar Vagas › (vaga) › Insights
+TELA: /painel/vagas/[id]/insights
+CARD NOVO: criar a chave ""painel_vagas_insights"" (backend VideoExplicativo.TELAS + frontend TELAS_DO_VIDEO), cadastrar este vídeo nela no Master e ligar a chave à tela: nova linha para ^/painel/vagas/[^/]+/insights$ em lib/videos-do-painel.ts, ANTES da regra ^/painel/vagas/.+$.
+ATENÇÃO: hoje essa tela cai na regra geral de Vagas."

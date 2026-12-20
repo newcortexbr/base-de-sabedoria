@@ -3,13 +3,13 @@
  "planilha": "https://docs.google.com/spreadsheets/d/1T-8uwGcdqZxnH0W3l86UP6S8v5IeeIX7fwVUuH7f5Uc",
  "totais": {
   "geral": {
-   "linhas": 291,
-   "com_topico": 192,
-   "com_link": 189,
+   "linhas": 294,
+   "com_topico": 195,
+   "com_link": 192,
    "publicadas": 115,
-   "com_legenda": 115,
-   "com_artigo": 114,
-   "ids_distintos": 185
+   "com_legenda": 116,
+   "com_artigo": 115,
+   "ids_distintos": 179
   },
   "por_aba": {
    "painel-admin": {
@@ -85,12 +85,12 @@
     "com_artigo": 0
    },
    "correcoes-e-novos-19-12": {
-    "linhas": 42,
-    "com_topico": 42,
-    "com_link": 42,
+    "linhas": 45,
+    "com_topico": 45,
+    "com_link": 45,
     "publicadas": 0,
-    "com_legenda": 0,
-    "com_artigo": 0
+    "com_legenda": 1,
+    "com_artigo": 1
    }
   },
   "por_produto": {
@@ -143,12 +143,12 @@
     "com_artigo": 0
    },
    "sem-produto": {
-    "linhas": 130,
-    "com_topico": 74,
-    "com_link": 74,
+    "linhas": 133,
+    "com_topico": 77,
+    "com_link": 77,
     "publicadas": 0,
-    "com_legenda": 0,
-    "com_artigo": 0
+    "com_legenda": 1,
+    "com_artigo": 1
    }
   }
  },
@@ -4153,7 +4153,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "rXJDYXUMF-k",
+   "youtube_id": "s-IMda3k-m8",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -4199,7 +4199,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "GPpLMdxuBUI",
+   "youtube_id": "oy0mMpFIcFo",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -4222,7 +4222,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "RPTDxJ01WfY",
+   "youtube_id": "QwlfEgWXjpI",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -4291,7 +4291,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "SulicnC3B3g",
+   "youtube_id": "KxzFZwMCm90",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -4452,7 +4452,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "dr-rdsfgVEc",
+   "youtube_id": "TtDuhA7F148",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -4567,7 +4567,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "u2WaEJ6q-rI",
+   "youtube_id": "slH9odEiPjU",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -4751,7 +4751,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "vxqOtyCe4TA",
+   "youtube_id": "sq4GeEZ08so",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -5989,7 +5989,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "L3zP-rpGIyc",
+   "youtube_id": "tlHcaaR8amM",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -6403,16 +6403,19 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "bi7O1udccmI",
+   "youtube_id": "viWXA8_mZf4",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
-   "artigos": []
+   "upload_date": "20261021",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/viWXA8_mZf4.md",
+   "artigos": [
+    "cliente-cancelar-pedido-delivery",
+    "cliente-consultar-pedidos-delivery"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6656,7 +6659,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "cpHTS5F3XmY",
+   "youtube_id": "fL4Hwe1ayeg",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -6679,7 +6682,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "urBm4OabQUk",
+   "youtube_id": "lHng_RFlgVM",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -6702,7 +6705,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "VHxAAGapv4A",
+   "youtube_id": "-U6-I9MVkIU",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -6748,7 +6751,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "PH7mfG0ZZqQ",
+   "youtube_id": "PexZ9Jt3AzQ",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -6771,7 +6774,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "OG0sB6aRrXM",
+   "youtube_id": "RM8dbA78CVM",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -6794,7 +6797,76 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "hak79DdJF5A",
+   "youtube_id": "JGeFmFYkf6A",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 44,
+   "id_planilha": 43,
+   "topico": "Área do Cliente > Cardápio com IA",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "zeSCcdUeypM",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 45,
+   "id_planilha": 44,
+   "topico": "Área do Cliente > Delivery com IA",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "UILeKz7VCpw",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 46,
+   "id_planilha": 45,
+   "topico": "Área do Jornalista > Publicar Notícia",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "9fhOPKbbtHg",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -8842,6 +8914,13 @@
      "id_planilha": 16,
      "topico": "Guia > Delivery: recebendo pedidos",
      "produto": "portal-da-cidade"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 26,
+     "id_planilha": 25,
+     "topico": "Área do Cliente > Delivery: Recebendo Pedidos",
+     "produto": "sem-produto"
     }
    ]
   },
@@ -9366,7 +9445,7 @@
    ]
   },
   {
-   "youtube_id": "rXJDYXUMF-k",
+   "youtube_id": "s-IMda3k-m8",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -9378,6 +9457,13 @@
      "aba": "tutoriais-novos-19-12",
      "linha": 4,
      "id_planilha": 3,
+     "topico": "Banners Publicitários > Mesmo Banner em Várias Páginas",
+     "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 2,
+     "id_planilha": 1,
      "topico": "Banners Publicitários > Mesmo Banner em Várias Páginas",
      "produto": "sem-produto"
     }
@@ -9402,7 +9488,7 @@
    ]
   },
   {
-   "youtube_id": "GPpLMdxuBUI",
+   "youtube_id": "oy0mMpFIcFo",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -9416,11 +9502,18 @@
      "id_planilha": 5,
      "topico": "Banners Publicitários > Anunciantes do Turismo",
      "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 3,
+     "id_planilha": 2,
+     "topico": "Banners Publicitários > Anunciantes do Turismo",
+     "produto": "sem-produto"
     }
    ]
   },
   {
-   "youtube_id": "RPTDxJ01WfY",
+   "youtube_id": "QwlfEgWXjpI",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -9432,6 +9525,13 @@
      "aba": "tutoriais-novos-19-12",
      "linha": 7,
      "id_planilha": 6,
+     "topico": "Benefícios Sociais",
+     "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 4,
+     "id_planilha": 3,
      "topico": "Benefícios Sociais",
      "produto": "sem-produto"
     }
@@ -9481,7 +9581,7 @@
    ]
   },
   {
-   "youtube_id": "SulicnC3B3g",
+   "youtube_id": "KxzFZwMCm90",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -9493,6 +9593,13 @@
      "aba": "tutoriais-novos-19-12",
      "linha": 10,
      "id_planilha": 9,
+     "topico": "Cursos Gratuitos > Cadastrar Curso",
+     "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 5,
+     "id_planilha": 4,
      "topico": "Cursos Gratuitos > Cadastrar Curso",
      "produto": "sem-produto"
     }
@@ -9607,7 +9714,7 @@
    ]
   },
   {
-   "youtube_id": "dr-rdsfgVEc",
+   "youtube_id": "TtDuhA7F148",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -9619,6 +9726,13 @@
      "aba": "tutoriais-novos-19-12",
      "linha": 17,
      "id_planilha": 16,
+     "topico": "Financeiro",
+     "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 6,
+     "id_planilha": 5,
      "topico": "Financeiro",
      "produto": "sem-produto"
     }
@@ -9697,7 +9811,7 @@
    ]
   },
   {
-   "youtube_id": "u2WaEJ6q-rI",
+   "youtube_id": "slH9odEiPjU",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -9709,6 +9823,13 @@
      "aba": "tutoriais-novos-19-12",
      "linha": 22,
      "id_planilha": 21,
+     "topico": "Guia de Saúde > Unidades",
+     "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 7,
+     "id_planilha": 6,
      "topico": "Guia de Saúde > Unidades",
      "produto": "sem-produto"
     }
@@ -9851,11 +9972,18 @@
      "id_planilha": 28,
      "topico": "Parceiros > Cobrança e Comissões",
      "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 8,
+     "id_planilha": 7,
+     "topico": "Parceiros > Cobrança e Comissões",
+     "produto": "sem-produto"
     }
    ]
   },
   {
-   "youtube_id": "vxqOtyCe4TA",
+   "youtube_id": "sq4GeEZ08so",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -9867,6 +9995,13 @@
      "aba": "tutoriais-novos-19-12",
      "linha": 30,
      "id_planilha": 29,
+     "topico": "Rádio e TV > Ao Vivo",
+     "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 9,
+     "id_planilha": 8,
      "topico": "Rádio e TV > Ao Vivo",
      "produto": "sem-produto"
     }
@@ -9929,150 +10064,6 @@
      "linha": 33,
      "id_planilha": 32,
      "topico": "Vagas de Emprego > Insights da Vaga",
-     "produto": "sem-produto"
-    }
-   ]
-  },
-  {
-   "youtube_id": "s-IMda3k-m8",
-   "titulo_youtube": null,
-   "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
-   "artigos": [],
-   "linhas": [
-    {
-     "aba": "correcoes-e-novos-19-12",
-     "linha": 2,
-     "id_planilha": 1,
-     "topico": "Banners Publicitários > Mesmo Banner em Várias Páginas",
-     "produto": "sem-produto"
-    }
-   ]
-  },
-  {
-   "youtube_id": "oy0mMpFIcFo",
-   "titulo_youtube": null,
-   "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
-   "artigos": [],
-   "linhas": [
-    {
-     "aba": "correcoes-e-novos-19-12",
-     "linha": 3,
-     "id_planilha": 2,
-     "topico": "Banners Publicitários > Anunciantes do Turismo",
-     "produto": "sem-produto"
-    }
-   ]
-  },
-  {
-   "youtube_id": "QwlfEgWXjpI",
-   "titulo_youtube": null,
-   "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
-   "artigos": [],
-   "linhas": [
-    {
-     "aba": "correcoes-e-novos-19-12",
-     "linha": 4,
-     "id_planilha": 3,
-     "topico": "Benefícios Sociais",
-     "produto": "sem-produto"
-    }
-   ]
-  },
-  {
-   "youtube_id": "KxzFZwMCm90",
-   "titulo_youtube": null,
-   "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
-   "artigos": [],
-   "linhas": [
-    {
-     "aba": "correcoes-e-novos-19-12",
-     "linha": 5,
-     "id_planilha": 4,
-     "topico": "Cursos Gratuitos > Cadastrar Curso",
-     "produto": "sem-produto"
-    }
-   ]
-  },
-  {
-   "youtube_id": "TtDuhA7F148",
-   "titulo_youtube": null,
-   "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
-   "artigos": [],
-   "linhas": [
-    {
-     "aba": "correcoes-e-novos-19-12",
-     "linha": 6,
-     "id_planilha": 5,
-     "topico": "Financeiro",
-     "produto": "sem-produto"
-    }
-   ]
-  },
-  {
-   "youtube_id": "slH9odEiPjU",
-   "titulo_youtube": null,
-   "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
-   "artigos": [],
-   "linhas": [
-    {
-     "aba": "correcoes-e-novos-19-12",
-     "linha": 7,
-     "id_planilha": 6,
-     "topico": "Guia de Saúde > Unidades",
-     "produto": "sem-produto"
-    }
-   ]
-  },
-  {
-   "youtube_id": "L3zP-rpGIyc",
-   "titulo_youtube": null,
-   "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
-   "artigos": [],
-   "linhas": [
-    {
-     "aba": "correcoes-e-novos-19-12",
-     "linha": 8,
-     "id_planilha": 7,
-     "topico": "Parceiros > Cobrança e Comissões",
-     "produto": "sem-produto"
-    }
-   ]
-  },
-  {
-   "youtube_id": "sq4GeEZ08so",
-   "titulo_youtube": null,
-   "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
-   "artigos": [],
-   "linhas": [
-    {
-     "aba": "correcoes-e-novos-19-12",
-     "linha": 9,
-     "id_planilha": 8,
-     "topico": "Rádio e TV > Ao Vivo",
      "produto": "sem-produto"
     }
    ]
@@ -10294,24 +10285,6 @@
    ]
   },
   {
-   "youtube_id": "bi7O1udccmI",
-   "titulo_youtube": null,
-   "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
-   "artigos": [],
-   "linhas": [
-    {
-     "aba": "correcoes-e-novos-19-12",
-     "linha": 26,
-     "id_planilha": 25,
-     "topico": "Área do Cliente > Delivery: Recebendo Pedidos",
-     "produto": "sem-produto"
-    }
-   ]
-  },
-  {
    "youtube_id": "ErJlF43Pu4Y",
    "titulo_youtube": null,
    "duracao_s": null,
@@ -10492,7 +10465,7 @@
    ]
   },
   {
-   "youtube_id": "cpHTS5F3XmY",
+   "youtube_id": "fL4Hwe1ayeg",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -10510,7 +10483,7 @@
    ]
   },
   {
-   "youtube_id": "urBm4OabQUk",
+   "youtube_id": "lHng_RFlgVM",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -10528,7 +10501,7 @@
    ]
   },
   {
-   "youtube_id": "VHxAAGapv4A",
+   "youtube_id": "-U6-I9MVkIU",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -10564,7 +10537,7 @@
    ]
   },
   {
-   "youtube_id": "PH7mfG0ZZqQ",
+   "youtube_id": "PexZ9Jt3AzQ",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -10582,7 +10555,7 @@
    ]
   },
   {
-   "youtube_id": "OG0sB6aRrXM",
+   "youtube_id": "RM8dbA78CVM",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -10600,7 +10573,7 @@
    ]
   },
   {
-   "youtube_id": "hak79DdJF5A",
+   "youtube_id": "JGeFmFYkf6A",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -10613,6 +10586,60 @@
      "linha": 43,
      "id_planilha": 42,
      "topico": "Área do Cliente > Banco de Currículos",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "zeSCcdUeypM",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 44,
+     "id_planilha": 43,
+     "topico": "Área do Cliente > Cardápio com IA",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "UILeKz7VCpw",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 45,
+     "id_planilha": 44,
+     "topico": "Área do Cliente > Delivery com IA",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "9fhOPKbbtHg",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 46,
+     "id_planilha": 45,
+     "topico": "Área do Jornalista > Publicar Notícia",
      "produto": "sem-produto"
     }
    ]

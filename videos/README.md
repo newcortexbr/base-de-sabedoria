@@ -16,7 +16,7 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 | paginas-de-vendas | vendas | 16 | 0 | 0 | 0 | 0 | 0 |
 | tutoriais-novos-19-12 | sem-produto | 32 | 32 | 32 | 0 | 0 | 0 |
 | regravar-tutoriais-19-12 | sem-produto | 56 | 0 | 0 | 0 | 0 | 0 |
-| correcoes-e-novos-19-12 | sem-produto | 42 | 42 | 42 | 0 | 0 | 0 |
+| correcoes-e-novos-19-12 | sem-produto | 45 | 45 | 45 | 0 | 1 | 1 |
 
 ## por produto
 
@@ -28,9 +28,9 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 | area-do-cliente | 15 | 13 | 11 | 11 | 11 | 11 |
 | treinamento-do-franqueado | 16 | 1 | 0 | 0 | 0 | 0 |
 | vendas | 16 | 0 | 0 | 0 | 0 | 0 |
-| sem-produto | 130 | 74 | 74 | 0 | 0 | 0 |
+| sem-produto | 133 | 77 | 77 | 0 | 1 | 1 |
 
-total: 291 linhas, 192 com tópico, 189 com link (185 ids distintos), 115 publicadas, 115 com legenda, 114 com artigo.
+total: 294 linhas, 195 com tópico, 192 com link (179 ids distintos), 115 publicadas, 116 com legenda, 115 com artigo.
 
 ## tópicos sem link
 
@@ -45,25 +45,25 @@ total: 291 linhas, 192 com tópico, 189 com link (185 ids distintos), 115 public
 - painel-admin #null `L34LwSBIE_o`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #1 `E3XaLlcC6Yc`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #2 `imT4b5ahApo`: publicado, sem artigo vinculado.
-- tutoriais-novos-19-12 #3 `rXJDYXUMF-k`: publicado, sem artigo vinculado.
+- tutoriais-novos-19-12 #3 `s-IMda3k-m8`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #4 `qNsFubkXC88`: publicado, sem artigo vinculado.
-- tutoriais-novos-19-12 #5 `GPpLMdxuBUI`: publicado, sem artigo vinculado.
-- tutoriais-novos-19-12 #6 `RPTDxJ01WfY`: publicado, sem artigo vinculado.
+- tutoriais-novos-19-12 #5 `oy0mMpFIcFo`: publicado, sem artigo vinculado.
+- tutoriais-novos-19-12 #6 `QwlfEgWXjpI`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #7 `2bHVKE7adOE`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #8 `1tBYdXTnjoQ`: publicado, sem artigo vinculado.
-- tutoriais-novos-19-12 #9 `SulicnC3B3g`: publicado, sem artigo vinculado.
+- tutoriais-novos-19-12 #9 `KxzFZwMCm90`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #10 `9pEGjxkcvGM`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #11 `6eeYhks_ID0`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #12 `kIpf7SbCWJ0`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #13 `VPF6SHBGVyc`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #14 `BAdQB8JhT2Q`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #15 `pfFCeRmo1PU`: publicado, sem artigo vinculado.
-- tutoriais-novos-19-12 #16 `dr-rdsfgVEc`: publicado, sem artigo vinculado.
+- tutoriais-novos-19-12 #16 `TtDuhA7F148`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #17 `nrNjvgw6jpc`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #18 `9PXI874Nsuk`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #19 `aHPoQ8s_TYs`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #20 `s4wD7x1yDUs`: publicado, sem artigo vinculado.
-- tutoriais-novos-19-12 #21 `u2WaEJ6q-rI`: publicado, sem artigo vinculado.
+- tutoriais-novos-19-12 #21 `slH9odEiPjU`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #22 `bfLJEoNsC08`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #23 `OkNdYOMOJ0o`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #24 `_L1IAaRrI_k`: publicado, sem artigo vinculado.
@@ -71,7 +71,7 @@ total: 291 linhas, 192 com tópico, 189 com link (185 ids distintos), 115 public
 - tutoriais-novos-19-12 #26 `OdsmNEVWpFk`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #27 `ug_E-vX-aGg`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #28 `tlHcaaR8amM`: publicado, sem artigo vinculado.
-- tutoriais-novos-19-12 #29 `vxqOtyCe4TA`: publicado, sem artigo vinculado.
+- tutoriais-novos-19-12 #29 `sq4GeEZ08so`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #30 `8KkJ4AJ4yIg`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #31 `PGFIpgWA9uQ`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #32 `2YYwo-f6MJ0`: publicado, sem artigo vinculado.
@@ -81,7 +81,7 @@ total: 291 linhas, 192 com tópico, 189 com link (185 ids distintos), 115 public
 - correcoes-e-novos-19-12 #4 `KxzFZwMCm90`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #5 `TtDuhA7F148`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #6 `slH9odEiPjU`: publicado, sem artigo vinculado.
-- correcoes-e-novos-19-12 #7 `L3zP-rpGIyc`: publicado, sem artigo vinculado.
+- correcoes-e-novos-19-12 #7 `tlHcaaR8amM`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #8 `sq4GeEZ08so`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #9 `qwih3dwknig`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #10 `Pm6F4zYgzAQ`: publicado, sem artigo vinculado.
@@ -99,7 +99,6 @@ total: 291 linhas, 192 com tópico, 189 com link (185 ids distintos), 115 public
 - correcoes-e-novos-19-12 #22 `KTG_cdg_2uo`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #23 `XPyjP9eMIuM`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #24 `f7L9Du8LFQ0`: publicado, sem artigo vinculado.
-- correcoes-e-novos-19-12 #25 `bi7O1udccmI`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #26 `ErJlF43Pu4Y`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #27 `ycgkdA-k22g`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #28 `rDvggObdKt8`: publicado, sem artigo vinculado.
@@ -110,10 +109,13 @@ total: 291 linhas, 192 com tópico, 189 com link (185 ids distintos), 115 public
 - correcoes-e-novos-19-12 #33 `2aUtqmYO8cM`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #34 `S51tUtuKiBs`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #35 `qo068pur5VA`: publicado, sem artigo vinculado.
-- correcoes-e-novos-19-12 #36 `cpHTS5F3XmY`: publicado, sem artigo vinculado.
-- correcoes-e-novos-19-12 #37 `urBm4OabQUk`: publicado, sem artigo vinculado.
-- correcoes-e-novos-19-12 #38 `VHxAAGapv4A`: publicado, sem artigo vinculado.
+- correcoes-e-novos-19-12 #36 `fL4Hwe1ayeg`: publicado, sem artigo vinculado.
+- correcoes-e-novos-19-12 #37 `lHng_RFlgVM`: publicado, sem artigo vinculado.
+- correcoes-e-novos-19-12 #38 `-U6-I9MVkIU`: publicado, sem artigo vinculado.
 - correcoes-e-novos-19-12 #39 `Jorigf6zeMg`: publicado, sem artigo vinculado.
-- correcoes-e-novos-19-12 #40 `PH7mfG0ZZqQ`: publicado, sem artigo vinculado.
-- correcoes-e-novos-19-12 #41 `OG0sB6aRrXM`: publicado, sem artigo vinculado.
-- correcoes-e-novos-19-12 #42 `hak79DdJF5A`: publicado, sem artigo vinculado.
+- correcoes-e-novos-19-12 #40 `PexZ9Jt3AzQ`: publicado, sem artigo vinculado.
+- correcoes-e-novos-19-12 #41 `RM8dbA78CVM`: publicado, sem artigo vinculado.
+- correcoes-e-novos-19-12 #42 `JGeFmFYkf6A`: publicado, sem artigo vinculado.
+- correcoes-e-novos-19-12 #43 `zeSCcdUeypM`: publicado, sem artigo vinculado.
+- correcoes-e-novos-19-12 #44 `UILeKz7VCpw`: publicado, sem artigo vinculado.
+- correcoes-e-novos-19-12 #45 `9fhOPKbbtHg`: publicado, sem artigo vinculado.
