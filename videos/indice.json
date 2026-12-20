@@ -3,13 +3,13 @@
  "planilha": "https://docs.google.com/spreadsheets/d/1T-8uwGcdqZxnH0W3l86UP6S8v5IeeIX7fwVUuH7f5Uc",
  "totais": {
   "geral": {
-   "linhas": 273,
-   "com_topico": 174,
-   "com_link": 171,
+   "linhas": 291,
+   "com_topico": 192,
+   "com_link": 189,
    "publicadas": 115,
    "com_legenda": 115,
    "com_artigo": 114,
-   "ids_distintos": 167
+   "ids_distintos": 185
   },
   "por_aba": {
    "painel-admin": {
@@ -85,9 +85,9 @@
     "com_artigo": 0
    },
    "correcoes-e-novos-19-12": {
-    "linhas": 24,
-    "com_topico": 24,
-    "com_link": 24,
+    "linhas": 42,
+    "com_topico": 42,
+    "com_link": 42,
     "publicadas": 0,
     "com_legenda": 0,
     "com_artigo": 0
@@ -143,9 +143,9 @@
     "com_artigo": 0
    },
    "sem-produto": {
-    "linhas": 112,
-    "com_topico": 56,
-    "com_link": 56,
+    "linhas": 130,
+    "com_topico": 74,
+    "com_link": 74,
     "publicadas": 0,
     "com_legenda": 0,
     "com_artigo": 0
@@ -6311,7 +6311,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "hGexOyJFfHE",
+   "youtube_id": "M1NI024z54U",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -6381,6 +6381,420 @@
     "publicacao": null
    },
    "youtube_id": "f7L9Du8LFQ0",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 26,
+   "id_planilha": 25,
+   "topico": "Área do Cliente > Delivery: Recebendo Pedidos",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "bi7O1udccmI",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 27,
+   "id_planilha": 26,
+   "topico": "Guia Comercial > Categorias e Subcategorias",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "ErJlF43Pu4Y",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 28,
+   "id_planilha": 27,
+   "topico": "Radar de Preço > Fotos Enviadas",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "ycgkdA-k22g",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 29,
+   "id_planilha": 28,
+   "topico": "Banners Publicitários > Lista e Cadastro",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "rDvggObdKt8",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 30,
+   "id_planilha": 29,
+   "topico": "Notícias (1 de 3): Listar Notícias",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "5GgfnP3k_tk",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 31,
+   "id_planilha": 30,
+   "topico": "Notícias (2 de 3): Cadastrar Notícia",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "byLIFX_KEJY",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 32,
+   "id_planilha": 31,
+   "topico": "Notícias (3 de 3): Categorias e Autor",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "lfAey02e_3k",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 33,
+   "id_planilha": 32,
+   "topico": "Painel Admin > Visão Geral",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "ScWVALatALE",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 34,
+   "id_planilha": 33,
+   "topico": "Redes Sociais (1 de 2): Conectar e Grupos",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "2aUtqmYO8cM",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 35,
+   "id_planilha": 34,
+   "topico": "Vagas de Emprego > Banco de Currículos",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "S51tUtuKiBs",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 36,
+   "id_planilha": 35,
+   "topico": "Redes Sociais (2 de 2): Postar e Acompanhar",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "qo068pur5VA",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 37,
+   "id_planilha": 36,
+   "topico": "Guia Comercial > Gerenciar Cardápio",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "cpHTS5F3XmY",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 38,
+   "id_planilha": 37,
+   "topico": "Guia Comercial > Cardápio com IA",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "urBm4OabQUk",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 39,
+   "id_planilha": 38,
+   "topico": "Guia Comercial > Delivery com IA",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "VHxAAGapv4A",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 40,
+   "id_planilha": 39,
+   "topico": "Eventos (1 de 3): Cadastrar Evento",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "Jorigf6zeMg",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 41,
+   "id_planilha": 40,
+   "topico": "Eventos (2 de 3): Agenda do Painel",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "PH7mfG0ZZqQ",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 42,
+   "id_planilha": 41,
+   "topico": "Eventos (3 de 3): Categorias e Organizadores",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "OG0sB6aRrXM",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 43,
+   "id_planilha": 42,
+   "topico": "Área do Cliente > Banco de Currículos",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "hak79DdJF5A",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -9808,7 +10222,7 @@
    ]
   },
   {
-   "youtube_id": "hGexOyJFfHE",
+   "youtube_id": "M1NI024z54U",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -9875,6 +10289,330 @@
      "linha": 25,
      "id_planilha": 24,
      "topico": "Área do Cliente > Classificados",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "bi7O1udccmI",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 26,
+     "id_planilha": 25,
+     "topico": "Área do Cliente > Delivery: Recebendo Pedidos",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "ErJlF43Pu4Y",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 27,
+     "id_planilha": 26,
+     "topico": "Guia Comercial > Categorias e Subcategorias",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "ycgkdA-k22g",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 28,
+     "id_planilha": 27,
+     "topico": "Radar de Preço > Fotos Enviadas",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "rDvggObdKt8",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 29,
+     "id_planilha": 28,
+     "topico": "Banners Publicitários > Lista e Cadastro",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "5GgfnP3k_tk",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 30,
+     "id_planilha": 29,
+     "topico": "Notícias (1 de 3): Listar Notícias",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "byLIFX_KEJY",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 31,
+     "id_planilha": 30,
+     "topico": "Notícias (2 de 3): Cadastrar Notícia",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "lfAey02e_3k",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 32,
+     "id_planilha": 31,
+     "topico": "Notícias (3 de 3): Categorias e Autor",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "ScWVALatALE",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 33,
+     "id_planilha": 32,
+     "topico": "Painel Admin > Visão Geral",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "2aUtqmYO8cM",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 34,
+     "id_planilha": 33,
+     "topico": "Redes Sociais (1 de 2): Conectar e Grupos",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "S51tUtuKiBs",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 35,
+     "id_planilha": 34,
+     "topico": "Vagas de Emprego > Banco de Currículos",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "qo068pur5VA",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 36,
+     "id_planilha": 35,
+     "topico": "Redes Sociais (2 de 2): Postar e Acompanhar",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "cpHTS5F3XmY",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 37,
+     "id_planilha": 36,
+     "topico": "Guia Comercial > Gerenciar Cardápio",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "urBm4OabQUk",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 38,
+     "id_planilha": 37,
+     "topico": "Guia Comercial > Cardápio com IA",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "VHxAAGapv4A",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 39,
+     "id_planilha": 38,
+     "topico": "Guia Comercial > Delivery com IA",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "Jorigf6zeMg",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 40,
+     "id_planilha": 39,
+     "topico": "Eventos (1 de 3): Cadastrar Evento",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "PH7mfG0ZZqQ",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 41,
+     "id_planilha": 40,
+     "topico": "Eventos (2 de 3): Agenda do Painel",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "OG0sB6aRrXM",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 42,
+     "id_planilha": 41,
+     "topico": "Eventos (3 de 3): Categorias e Organizadores",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "hak79DdJF5A",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 43,
+     "id_planilha": 42,
+     "topico": "Área do Cliente > Banco de Currículos",
      "produto": "sem-produto"
     }
    ]
