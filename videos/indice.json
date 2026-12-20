@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-19",
+ "gerado_em": "2026-12-20",
  "planilha": "https://docs.google.com/spreadsheets/d/1T-8uwGcdqZxnH0W3l86UP6S8v5IeeIX7fwVUuH7f5Uc",
  "totais": {
   "geral": {
-   "linhas": 249,
-   "com_topico": 150,
-   "com_link": 147,
+   "linhas": 273,
+   "com_topico": 174,
+   "com_link": 171,
    "publicadas": 115,
    "com_legenda": 115,
    "com_artigo": 114,
-   "ids_distintos": 147
+   "ids_distintos": 167
   },
   "por_aba": {
    "painel-admin": {
@@ -83,6 +83,14 @@
     "publicadas": 0,
     "com_legenda": 0,
     "com_artigo": 0
+   },
+   "correcoes-e-novos-19-12": {
+    "linhas": 24,
+    "com_topico": 24,
+    "com_link": 24,
+    "publicadas": 0,
+    "com_legenda": 0,
+    "com_artigo": 0
    }
   },
   "por_produto": {
@@ -135,9 +143,9 @@
     "com_artigo": 0
    },
    "sem-produto": {
-    "linhas": 88,
-    "com_topico": 32,
-    "com_link": 32,
+    "linhas": 112,
+    "com_topico": 56,
+    "com_link": 56,
     "publicadas": 0,
     "com_legenda": 0,
     "com_artigo": 0
@@ -4237,7 +4245,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "u_a35I6GnAw",
+   "youtube_id": "2bHVKE7adOE",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -4582,7 +4590,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "VQ2q16IOyf4",
+   "youtube_id": "bfLJEoNsC08",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -4605,7 +4613,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "ZbEb8uWyqEg",
+   "youtube_id": "OkNdYOMOJ0o",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -4789,7 +4797,7 @@
     "thumbnail": null,
     "publicacao": null
    },
-   "youtube_id": "FVvyoS5CASc",
+   "youtube_id": "PGFIpgWA9uQ",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "publicado, sem artigo vinculado.",
@@ -5829,6 +5837,558 @@
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
    "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 2,
+   "id_planilha": 1,
+   "topico": "Banners Publicitários > Mesmo Banner em Várias Páginas",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "s-IMda3k-m8",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 3,
+   "id_planilha": 2,
+   "topico": "Banners Publicitários > Anunciantes do Turismo",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "oy0mMpFIcFo",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 4,
+   "id_planilha": 3,
+   "topico": "Benefícios Sociais",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "QwlfEgWXjpI",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 5,
+   "id_planilha": 4,
+   "topico": "Cursos Gratuitos > Cadastrar Curso",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "KxzFZwMCm90",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 6,
+   "id_planilha": 5,
+   "topico": "Financeiro",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "TtDuhA7F148",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 7,
+   "id_planilha": 6,
+   "topico": "Guia de Saúde > Unidades",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "slH9odEiPjU",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 8,
+   "id_planilha": 7,
+   "topico": "Parceiros > Cobrança e Comissões",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "L3zP-rpGIyc",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 9,
+   "id_planilha": 8,
+   "topico": "Rádio e TV > Ao Vivo",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "sq4GeEZ08so",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 10,
+   "id_planilha": 9,
+   "topico": "Configurações > Layout > Tela Início",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "qwih3dwknig",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 11,
+   "id_planilha": 10,
+   "topico": "Planos > Publicidade / Banners",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "Pm6F4zYgzAQ",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 12,
+   "id_planilha": 11,
+   "topico": "Vagas de Emprego > Geral",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "d09mtcmKor4",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 13,
+   "id_planilha": 12,
+   "topico": "A Voz do Povo > Denúncias",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "vX45ik1IydE",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 14,
+   "id_planilha": 13,
+   "topico": "Vagas de Emprego > Listar Vagas",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "E5JyloSoeHE",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 15,
+   "id_planilha": 14,
+   "topico": "Classificados > Anunciantes",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "2bHVKE7adOE",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 16,
+   "id_planilha": 15,
+   "topico": "Notícias > Jornalistas",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "bfLJEoNsC08",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 17,
+   "id_planilha": 16,
+   "topico": "Configurações > Módulos do Portal",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "OkNdYOMOJ0o",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 18,
+   "id_planilha": 17,
+   "topico": "Vagas de Emprego > Contratantes",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "PGFIpgWA9uQ",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 19,
+   "id_planilha": 18,
+   "topico": "Classificados > Geral",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "TUnkZccJj1k",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 20,
+   "id_planilha": 19,
+   "topico": "Guia Comercial > Listar Empresas (1 de 2): Lista e Plano",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "5STZpXrUXi0",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 21,
+   "id_planilha": 20,
+   "topico": "Área do Cliente > Visão Geral",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "KvsQI6GqaG4",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 22,
+   "id_planilha": 21,
+   "topico": "Sorteios > Configurações",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "hGexOyJFfHE",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 23,
+   "id_planilha": 22,
+   "topico": "Área do Cliente > Banner Publicitário",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "KTG_cdg_2uo",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 24,
+   "id_planilha": 23,
+   "topico": "Guia Comercial > Listar Empresas (2 de 2): Ficha Completa",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "XPyjP9eMIuM",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "correcoes-e-novos-19-12",
+   "gid": 2000000077,
+   "linha": 25,
+   "id_planilha": 24,
+   "topico": "Área do Cliente > Classificados",
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": "f7L9Du8LFQ0",
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
    "artigos": []
   }
  ],
@@ -8464,7 +9024,7 @@
    ]
   },
   {
-   "youtube_id": "u_a35I6GnAw",
+   "youtube_id": "2bHVKE7adOE",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -8476,6 +9036,13 @@
      "aba": "tutoriais-novos-19-12",
      "linha": 8,
      "id_planilha": 7,
+     "topico": "Classificados > Anunciantes",
+     "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 15,
+     "id_planilha": 14,
      "topico": "Classificados > Anunciantes",
      "produto": "sem-produto"
     }
@@ -8734,7 +9301,7 @@
    ]
   },
   {
-   "youtube_id": "VQ2q16IOyf4",
+   "youtube_id": "bfLJEoNsC08",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -8748,11 +9315,18 @@
      "id_planilha": 22,
      "topico": "Notícias > Jornalistas",
      "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 16,
+     "id_planilha": 15,
+     "topico": "Notícias > Jornalistas",
+     "produto": "sem-produto"
     }
    ]
   },
   {
-   "youtube_id": "ZbEb8uWyqEg",
+   "youtube_id": "OkNdYOMOJ0o",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -8764,6 +9338,13 @@
      "aba": "tutoriais-novos-19-12",
      "linha": 24,
      "id_planilha": 23,
+     "topico": "Configurações > Módulos do Portal",
+     "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 17,
+     "id_planilha": 16,
      "topico": "Configurações > Módulos do Portal",
      "produto": "sem-produto"
     }
@@ -8896,7 +9477,7 @@
    ]
   },
   {
-   "youtube_id": "FVvyoS5CASc",
+   "youtube_id": "PGFIpgWA9uQ",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": null,
@@ -8908,6 +9489,13 @@
      "aba": "tutoriais-novos-19-12",
      "linha": 32,
      "id_planilha": 31,
+     "topico": "Vagas de Emprego > Contratantes",
+     "produto": "sem-produto"
+    },
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 18,
+     "id_planilha": 17,
      "topico": "Vagas de Emprego > Contratantes",
      "produto": "sem-produto"
     }
@@ -8927,6 +9515,366 @@
      "linha": 33,
      "id_planilha": 32,
      "topico": "Vagas de Emprego > Insights da Vaga",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "s-IMda3k-m8",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 2,
+     "id_planilha": 1,
+     "topico": "Banners Publicitários > Mesmo Banner em Várias Páginas",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "oy0mMpFIcFo",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 3,
+     "id_planilha": 2,
+     "topico": "Banners Publicitários > Anunciantes do Turismo",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "QwlfEgWXjpI",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 4,
+     "id_planilha": 3,
+     "topico": "Benefícios Sociais",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "KxzFZwMCm90",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 5,
+     "id_planilha": 4,
+     "topico": "Cursos Gratuitos > Cadastrar Curso",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "TtDuhA7F148",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 6,
+     "id_planilha": 5,
+     "topico": "Financeiro",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "slH9odEiPjU",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 7,
+     "id_planilha": 6,
+     "topico": "Guia de Saúde > Unidades",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "L3zP-rpGIyc",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 8,
+     "id_planilha": 7,
+     "topico": "Parceiros > Cobrança e Comissões",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "sq4GeEZ08so",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 9,
+     "id_planilha": 8,
+     "topico": "Rádio e TV > Ao Vivo",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "qwih3dwknig",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 10,
+     "id_planilha": 9,
+     "topico": "Configurações > Layout > Tela Início",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "Pm6F4zYgzAQ",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 11,
+     "id_planilha": 10,
+     "topico": "Planos > Publicidade / Banners",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "d09mtcmKor4",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 12,
+     "id_planilha": 11,
+     "topico": "Vagas de Emprego > Geral",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "vX45ik1IydE",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 13,
+     "id_planilha": 12,
+     "topico": "A Voz do Povo > Denúncias",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "E5JyloSoeHE",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 14,
+     "id_planilha": 13,
+     "topico": "Vagas de Emprego > Listar Vagas",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "TUnkZccJj1k",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 19,
+     "id_planilha": 18,
+     "topico": "Classificados > Geral",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "5STZpXrUXi0",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 20,
+     "id_planilha": 19,
+     "topico": "Guia Comercial > Listar Empresas (1 de 2): Lista e Plano",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "KvsQI6GqaG4",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 21,
+     "id_planilha": 20,
+     "topico": "Área do Cliente > Visão Geral",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "hGexOyJFfHE",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 22,
+     "id_planilha": 21,
+     "topico": "Sorteios > Configurações",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "KTG_cdg_2uo",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 23,
+     "id_planilha": 22,
+     "topico": "Área do Cliente > Banner Publicitário",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "XPyjP9eMIuM",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 24,
+     "id_planilha": 23,
+     "topico": "Guia Comercial > Listar Empresas (2 de 2): Ficha Completa",
+     "produto": "sem-produto"
+    }
+   ]
+  },
+  {
+   "youtube_id": "f7L9Du8LFQ0",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": null,
+   "legenda_fonte": null,
+   "conteudo": null,
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "correcoes-e-novos-19-12",
+     "linha": 25,
+     "id_planilha": 24,
+     "topico": "Área do Cliente > Classificados",
      "produto": "sem-produto"
     }
    ]
