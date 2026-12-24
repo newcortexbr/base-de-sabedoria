@@ -3,7 +3,7 @@
  "planilha": "https://docs.google.com/spreadsheets/d/1T-8uwGcdqZxnH0W3l86UP6S8v5IeeIX7fwVUuH7f5Uc",
  "totais": {
   "geral": {
-   "linhas": 294,
+   "linhas": 306,
    "com_topico": 195,
    "com_link": 192,
    "publicadas": 115,
@@ -91,6 +91,14 @@
     "publicadas": 0,
     "com_legenda": 1,
     "com_artigo": 1
+   },
+   "aulas-de-treinamento": {
+    "linhas": 12,
+    "com_topico": 0,
+    "com_link": 0,
+    "publicadas": 0,
+    "com_legenda": 0,
+    "com_artigo": 0
    }
   },
   "por_produto": {
@@ -143,7 +151,7 @@
     "com_artigo": 0
    },
    "sem-produto": {
-    "linhas": 133,
+    "linhas": 145,
     "com_topico": 77,
     "com_link": 77,
     "publicadas": 0,
@@ -6875,6 +6883,222 @@
    "upload_date": null,
    "legenda_fonte": null,
    "conteudo": null,
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 2,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 3,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 4,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 5,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 6,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 7,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 8,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 9,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 10,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 11,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 12,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
+   "artigos": []
+  },
+  {
+   "aba": "aulas-de-treinamento",
+   "gid": 2000000100,
+   "linha": 13,
+   "id_planilha": null,
+   "topico": null,
+   "status": {
+    "gravacao": null,
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": null
+   },
+   "youtube_id": null,
+   "link_drive_ou_pagina": null,
+   "produto": "sem-produto",
+   "observacao": "linha sem tópico na planilha (reservada).",
    "artigos": []
   }
  ],
