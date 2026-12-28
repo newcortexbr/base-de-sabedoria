@@ -1,0 +1,232 @@
+1
+00:00:00,079 --> 00:00:04,519
+Em contratantes ficam as empresas que
+
+2
+00:00:02,000 --> 00:00:06,720
+oferecem vagas no seu portal. É de lá
+
+3
+00:00:04,519 --> 00:00:09,479
+que cada vaga puxa logo e o nome da
+
+4
+00:00:06,720 --> 00:00:12,159
+empresa. No menu lateral, abra vagas de
+
+5
+00:00:09,479 --> 00:00:14,119
+emprego e clique em contratantes.
+
+6
+00:00:12,159 --> 00:00:16,799
+No topo aparece quantos contratantes
+
+7
+00:00:14,119 --> 00:00:19,280
+estão cadastrados. Busque pelo nome ou
+
+8
+00:00:16,799 --> 00:00:21,799
+pelo e-mail e filtre por verificado ou
+
+9
+00:00:19,280 --> 00:00:24,159
+não verificado. Cada linha mostra a
+
+10
+00:00:21,799 --> 00:00:26,280
+empresa, o proprietário que tem acesso e
+
+11
+00:00:24,159 --> 00:00:29,879
+o selo verificado. Quem ainda não tem
+
+12
+00:00:26,280 --> 00:00:32,000
+login aparece como sem acesso. Lembre, a
+
+13
+00:00:29,879 --> 00:00:34,520
+empresa pode se cadastrar de graça pelo
+
+14
+00:00:32,000 --> 00:00:36,560
+portal e publicar as próprias vagas.
+
+15
+00:00:34,520 --> 00:00:37,560
+Cadastre por aqui quando for ajudar o
+
+16
+00:00:36,560 --> 00:00:39,520
+cliente.
+
+17
+00:00:37,560 --> 00:00:42,439
+Para cadastrar, clique em criar
+
+18
+00:00:39,520 --> 00:00:44,360
+contratante. Escreva o nome da empresa e
+
+19
+00:00:42,439 --> 00:00:47,619
+uma descrição curta contando o que ela
+
+20
+00:00:44,360 --> 00:00:50,099
+faz. Em logo, envia a imagem da empresa.
+
+21
+00:00:47,619 --> 00:00:52,580
+Sem logo, o portal mostra as iniciais na
+
+22
+00:00:50,099 --> 00:00:54,740
+cor do logo que você escolher. Marque
+
+23
+00:00:52,580 --> 00:00:57,779
+verificado quando tiver certeza de que a
+
+24
+00:00:54,740 --> 00:00:59,659
+empresa é de verdade. O selo passa mais
+
+25
+00:00:57,779 --> 00:01:02,020
+confiança para o candidato.
+
+26
+00:00:59,659 --> 00:01:04,500
+Em localização, escolha a cidade e o
+
+27
+00:01:02,020 --> 00:01:06,419
+bairro onde a empresa fica. Em redes
+
+28
+00:01:04,500 --> 00:01:08,580
+sociais e contato, preencha o que a
+
+29
+00:01:06,419 --> 00:01:11,400
+empresa tiver, LinkedIn, Instagram,
+
+30
+00:01:08,580 --> 00:01:13,779
+site, YouTube, WhatsApp e e-mail.
+
+31
+00:01:11,400 --> 00:01:16,660
+Em áreas de atuação, clique nos ramos em
+
+32
+00:01:13,779 --> 00:01:18,739
+que a empresa trabalha. Agora, o acesso
+
+33
+00:01:16,660 --> 00:01:20,980
+do proprietário, que é opcional. Ele
+
+34
+00:01:18,739 --> 00:01:23,339
+cria o login do responsável para ele
+
+35
+00:01:20,980 --> 00:01:24,540
+entrar pela área do cliente e cuidar das
+
+36
+00:01:23,339 --> 00:01:26,500
+vagas dele.
+
+37
+00:01:24,540 --> 00:01:28,779
+Preencha o nome do responsável e o
+
+38
+00:01:26,500 --> 00:01:31,699
+e-mail de login. Em senha inicial,
+
+39
+00:01:28,779 --> 00:01:33,819
+clique em gerar senha. Confira tudo e
+
+40
+00:01:31,699 --> 00:01:36,300
+clique em criar contratante.
+
+41
+00:01:33,819 --> 00:01:37,980
+Pronto, o quadro painel do proprietário
+
+42
+00:01:36,300 --> 00:01:40,099
+mostra os dados de acesso e o
+
+43
+00:01:37,980 --> 00:01:42,699
+responsável recebe tudo por e-mail.
+
+44
+00:01:40,099 --> 00:01:45,260
+Clique em anote os dados. Deixou o
+
+45
+00:01:42,699 --> 00:01:48,099
+acesso em branco? Dá para criar depois.
+
+46
+00:01:45,260 --> 00:01:50,220
+Na lista, clique em editar. Na edição,
+
+47
+00:01:48,099 --> 00:01:52,379
+você muda qualquer dado. Em acesso do
+
+48
+00:01:50,220 --> 00:01:55,099
+proprietário, ficam redefinir senha e
+
+49
+00:01:52,379 --> 00:01:56,620
+remover acesso ou criar acesso, se ainda
+
+50
+00:01:55,099 --> 00:01:58,940
+não houver login.
+
+51
+00:01:56,620 --> 00:02:01,452
+Excluir apaga o contratante. As vagas
+
+52
+00:01:58,940 --> 00:02:04,092
+ligadas a ele ficam contratante, por
+
+53
+00:02:01,452 --> 00:02:06,292
+isso o portal pede confirmação. Na hora
+
+54
+00:02:04,092 --> 00:02:08,992
+de cadastrar uma vaga, é só escolher a
+
+55
+00:02:06,292 --> 00:02:11,572
+empresa em empresa contratante.
+
+56
+00:02:08,992 --> 00:02:13,612
+Pronto. Com os contratantes em ordem,
+
+57
+00:02:11,572 --> 00:02:16,172
+cada vaga do portal mostra quem está
+
+58
+00:02:13,612 --> 00:02:16,172
+contratando.
+

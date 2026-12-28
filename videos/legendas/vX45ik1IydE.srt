@@ -1,0 +1,304 @@
+1
+00:00:00,079 --> 00:00:04,440
+A voz do povo é o canal do cidadão. O
+
+2
+00:00:02,720 --> 00:00:06,720
+morador conta o que está acontecendo no
+
+3
+00:00:04,440 --> 00:00:09,840
+bairro e você decide o que fazer com
+
+4
+00:00:06,720 --> 00:00:12,000
+cada relato. No site, ele clica em fazer
+
+5
+00:00:09,840 --> 00:00:14,520
+uma denúncia, escolhe a categoria, conta
+
+6
+00:00:12,000 --> 00:00:17,319
+o que aconteceu por texto ou áudio e diz
+
+7
+00:00:14,520 --> 00:00:20,000
+onde e quando. Pode até ser anônima. No
+
+8
+00:00:17,319 --> 00:00:22,239
+menu lateral, abra a voz do povo e
+
+9
+00:00:20,000 --> 00:00:24,159
+clique em denúncias. O número no menu
+
+10
+00:00:22,239 --> 00:00:26,559
+mostra os relatos que ainda esperam ir
+
+11
+00:00:24,159 --> 00:00:28,959
+para o mural. O menu agora traz só
+
+12
+00:00:26,559 --> 00:00:30,440
+denúncias. Os telefones úteis e as
+
+13
+00:00:28,959 --> 00:00:33,000
+linhas de ônibus mudaram para
+
+14
+00:00:30,440 --> 00:00:35,279
+informações úteis. A lista abre nas
+
+15
+00:00:33,000 --> 00:00:37,080
+denúncias em aberto. No filtro, veja
+
+16
+00:00:35,279 --> 00:00:39,240
+também as recebidas, em análise,
+
+17
+00:00:37,080 --> 00:00:40,520
+resolvidas, arquivadas ou todos os
+
+18
+00:00:39,240 --> 00:00:42,880
+status.
+
+19
+00:00:40,520 --> 00:00:45,479
+Cada linha mostra a categoria, o local,
+
+20
+00:00:42,880 --> 00:00:47,840
+quando chegou e o status. A etiqueta diz
+
+21
+00:00:45,479 --> 00:00:50,319
+se o relato está no mural com os apoios
+
+22
+00:00:47,840 --> 00:00:52,520
+ou aguardando aprovação. Os botões em
+
+23
+00:00:50,319 --> 00:00:55,159
+análise, resolvida e arquivar mudam o
+
+24
+00:00:52,520 --> 00:00:57,599
+status na hora. Clicou errado? Use
+
+25
+00:00:55,159 --> 00:01:00,560
+desfazer logo acima da lista. Clique em
+
+26
+00:00:57,599 --> 00:01:02,680
+ver detalhes para abrir a denúncia. Em o
+
+27
+00:01:00,560 --> 00:01:05,120
+que foi relatado, você lê o texto ou
+
+28
+00:01:02,680 --> 00:01:07,680
+ouve o áudio. Em fotos e vídeo, vê o que
+
+29
+00:01:05,120 --> 00:01:10,519
+o morador enviou. Em onde, quando ficam
+
+30
+00:01:07,680 --> 00:01:13,199
+a cidade, o bairro, quando aconteceu e o
+
+31
+00:01:10,519 --> 00:01:15,199
+ponto de referência. Em quem enviou,
+
+32
+00:01:13,199 --> 00:01:17,800
+aparece o nome com o botão chamar no
+
+33
+00:01:15,199 --> 00:01:20,279
+WhatsApp. O WhatsApp é só para redação e
+
+34
+00:01:17,800 --> 00:01:22,360
+nunca aparece no mural. Se quiser,
+
+35
+00:01:20,279 --> 00:01:24,760
+clique em editar título para deixar o
+
+36
+00:01:22,360 --> 00:01:25,919
+assunto mais claro e depois em salvar
+
+37
+00:01:24,760 --> 00:01:28,120
+título.
+
+38
+00:01:25,919 --> 00:01:30,160
+Agora, a decisão. Em o que fazer com
+
+39
+00:01:28,120 --> 00:01:32,279
+esta denúncia, clique em aprovar e
+
+40
+00:01:30,160 --> 00:01:34,839
+publicar no mural. Com a revisão
+
+41
+00:01:32,279 --> 00:01:37,279
+automática por IA ligada, em aprovações
+
+42
+00:01:34,839 --> 00:01:38,800
+e denúncias, a IA já publica sozinha os
+
+43
+00:01:37,279 --> 00:01:40,959
+relatos simples.
+
+44
+00:01:38,800 --> 00:01:42,680
+No site, o post aparece no mural do
+
+45
+00:01:40,959 --> 00:01:45,400
+bairro com o nome de quem enviou, o
+
+46
+00:01:42,680 --> 00:01:47,839
+bairro, a categoria e o relato. O
+
+47
+00:01:45,400 --> 00:01:49,919
+visitante abre o cartão, vê as fotos e
+
+48
+00:01:47,839 --> 00:01:50,959
+pode clicar em também me afeta ou não
+
+49
+00:01:49,919 --> 00:01:53,239
+concordo.
+
+50
+00:01:50,959 --> 00:01:55,519
+E agora, ele também pode comentar sem
+
+51
+00:01:53,239 --> 00:01:57,839
+criar conta. Basta preencher seu nome e
+
+52
+00:01:55,519 --> 00:02:00,492
+seu WhatsApp, escolher uma foto se
+
+53
+00:01:57,839 --> 00:02:02,532
+quiser e clicar em comentar. O WhatsApp
+
+54
+00:02:00,492 --> 00:02:04,772
+do comentário não aparece para ninguém.
+
+55
+00:02:02,532 --> 00:02:07,572
+E o portal barra sozinho palavrão,
+
+56
+00:02:04,772 --> 00:02:10,451
+ofensa, telefone e link. Com a IA
+
+57
+00:02:07,572 --> 00:02:11,932
+ligada, o comentário passa pela revisão
+
+58
+00:02:10,451 --> 00:02:13,392
+antes de aparecer para os outros
+
+59
+00:02:11,932 --> 00:02:15,532
+visitantes.
+
+60
+00:02:13,392 --> 00:02:17,492
+No painel, os comentários ficam em
+
+61
+00:02:15,532 --> 00:02:19,532
+comentários do mural, no detalhe da
+
+62
+00:02:17,492 --> 00:02:22,412
+denúncia, com o nome e o WhatsApp de
+
+63
+00:02:19,532 --> 00:02:24,892
+quem comentou. Cada comentário mostra se
+
+64
+00:02:22,412 --> 00:02:27,372
+está publicado, em análise ou oculto.
+
+65
+00:02:24,892 --> 00:02:29,892
+Use ocultar ou mostrar, ou excluir para
+
+66
+00:02:27,372 --> 00:02:32,492
+apagar de vez. Mudou de ideia sobre o
+
+67
+00:02:29,892 --> 00:02:35,052
+relato? O botão tirar do mural esconde o
+
+68
+00:02:32,492 --> 00:02:37,412
+post para todos. Na mesma área fica
+
+69
+00:02:35,052 --> 00:02:39,732
+gerar notícia com IA, que transforma o
+
+70
+00:02:37,412 --> 00:02:42,332
+relato em matéria. Temos um vídeo só
+
+71
+00:02:39,732 --> 00:02:44,452
+sobre isso. E a situação interna serve
+
+72
+00:02:42,332 --> 00:02:47,812
+para sua organização. Recebida, em
+
+73
+00:02:44,452 --> 00:02:49,692
+análise, resolvida ou arquivada. Pronto!
+
+74
+00:02:47,812 --> 00:02:52,092
+Com a voz do povo, os moradores têm
+
+75
+00:02:49,692 --> 00:02:55,732
+espaço, conversam entre si e o seu
+
+76
+00:02:52,092 --> 00:02:55,732
+portal ganha assunto todos os dias.
+

@@ -1,0 +1,356 @@
+1
+00:00:00,119 --> 00:00:04,599
+A página Informações úteis reúne, num
+
+2
+00:00:02,360 --> 00:00:07,360
+lugar só, o que o morador consulta todo
+
+3
+00:00:04,599 --> 00:00:09,359
+dia: o tempo, as cotações, o futebol, o
+
+4
+00:00:07,360 --> 00:00:11,920
+horóscopo, as linhas de ônibus e os
+
+5
+00:00:09,359 --> 00:00:13,840
+telefones úteis da cidade. No painel,
+
+6
+00:00:11,920 --> 00:00:15,600
+você escolhe o que aparece e em que
+
+7
+00:00:13,840 --> 00:00:16,520
+ordem e cadastra os ônibus e os
+
+8
+00:00:15,600 --> 00:00:19,319
+telefones.
+
+9
+00:00:16,520 --> 00:00:21,920
+Vamos ver tudo, passo a passo. No menu
+
+10
+00:00:19,319 --> 00:00:24,399
+lateral, abra Informações úteis e clique
+
+11
+00:00:21,920 --> 00:00:26,879
+em Blocos da página. No topo fica o
+
+12
+00:00:24,399 --> 00:00:28,799
+impostômetro, a faixa que mostra ao vivo
+
+13
+00:00:26,879 --> 00:00:29,520
+quanto a cidade já arrecadou de impostos
+
+14
+00:00:28,799 --> 00:00:32,040
+no ano.
+
+15
+00:00:29,520 --> 00:00:34,799
+Ele é automático e a chave no site liga
+
+16
+00:00:32,040 --> 00:00:37,159
+ou desliga. Embaixo ficam os blocos da
+
+17
+00:00:34,799 --> 00:00:39,979
+página: previsão do tempo, cotações,
+
+18
+00:00:37,159 --> 00:00:42,060
+horóscopo do dia e Brasileirão Série A.
+
+19
+00:00:39,979 --> 00:00:44,740
+Esses quatro são automáticos, o portal
+
+20
+00:00:42,060 --> 00:00:47,139
+atualiza sozinho. Linhas de ônibus e
+
+21
+00:00:44,740 --> 00:00:48,860
+telefones úteis você mesmo cadastra. O
+
+22
+00:00:47,139 --> 00:00:51,459
+bloco mostra quantos já estão
+
+23
+00:00:48,860 --> 00:00:53,020
+cadastrados e o botão Gerenciar leva
+
+24
+00:00:51,459 --> 00:00:55,180
+direto para a lista.
+
+25
+00:00:53,020 --> 00:00:57,979
+Para tirar um bloco do site, desligue a
+
+26
+00:00:55,180 --> 00:01:00,139
+chave no site. Tudo salva na hora. Para
+
+27
+00:00:57,979 --> 00:01:02,700
+mudar a ordem, segure os pontinhos do
+
+28
+00:01:00,139 --> 00:01:04,860
+lado esquerdo e arraste o bloco ou use
+
+29
+00:01:02,700 --> 00:01:07,180
+as setas para subir e descer.
+
+30
+00:01:04,860 --> 00:01:09,779
+Agora os telefones. No menu, clique em
+
+31
+00:01:07,180 --> 00:01:11,500
+Telefones. A forma mais rápida é com a
+
+32
+00:01:09,779 --> 00:01:14,019
+inteligência artificial. Clique em
+
+33
+00:01:11,500 --> 00:01:16,800
+Buscar com IA. Para isso, a conta do
+
+34
+00:01:14,019 --> 00:01:18,980
+ChatGPT precisa estar conectada.
+
+35
+00:01:16,800 --> 00:01:21,419
+Escolha a cidade e clique em Buscar
+
+36
+00:01:18,980 --> 00:01:24,180
+telefones. A IA pesquisa na internet e
+
+37
+00:01:21,419 --> 00:01:26,660
+separa os números em emergência, saúde,
+
+38
+00:01:24,180 --> 00:01:27,760
+farmácias 24 horas e prefeitura e
+
+39
+00:01:26,660 --> 00:01:29,639
+serviço.
+
+40
+00:01:27,760 --> 00:01:32,080
+Cada telefone mostra o endereço e a
+
+41
+00:01:29,639 --> 00:01:35,080
+fonte, ou seja, o site onde a IA achou o
+
+42
+00:01:32,080 --> 00:01:37,400
+número. Confira antes de adicionar. Tudo
+
+43
+00:01:35,080 --> 00:01:39,440
+vem marcado. Desmarque o que você não
+
+44
+00:01:37,400 --> 00:01:42,279
+quer. O que já está na sua lista aparece
+
+45
+00:01:39,440 --> 00:01:44,559
+apagado e não entra de novo. Clique em
+
+46
+00:01:42,279 --> 00:01:47,080
+Adicionar telefones. Eles entram na
+
+47
+00:01:44,559 --> 00:01:49,519
+lista na hora. Para cadastrar à mão,
+
+48
+00:01:47,080 --> 00:01:52,160
+clique em Cadastrar telefone. Preencha o
+
+49
+00:01:49,519 --> 00:01:55,040
+órgão ou serviço, o telefone ou número
+
+50
+00:01:52,160 --> 00:01:57,080
+curto de emergência, como 190, o
+
+51
+00:01:55,040 --> 00:01:59,879
+endereço e o horário de atendimento e
+
+52
+00:01:57,080 --> 00:02:01,892
+clique em Salvar. Na lista, a chave de
+
+53
+00:01:59,879 --> 00:02:05,092
+status mostra se o telefone aparece no
+
+54
+00:02:01,892 --> 00:02:07,212
+site, o lápis edita e a lixeira exclui.
+
+55
+00:02:05,092 --> 00:02:08,972
+Agora, os ônibus. No menu, clique em
+
+56
+00:02:07,212 --> 00:02:10,292
+linhas de ônibus e depois em buscar com
+
+57
+00:02:08,972 --> 00:02:12,332
+IA.
+
+58
+00:02:10,292 --> 00:02:14,732
+Escolha a cidade e clique em buscar
+
+59
+00:02:12,332 --> 00:02:17,092
+linhas e horários. A IA descobre quais
+
+60
+00:02:14,732 --> 00:02:19,212
+empresas de ônibus atendem a cidade,
+
+61
+00:02:17,092 --> 00:02:20,892
+entra no site de cada uma e traz as
+
+62
+00:02:19,212 --> 00:02:22,572
+linhas com os horários.
+
+63
+00:02:20,892 --> 00:02:25,092
+Cada empresa aparece com as linhas
+
+64
+00:02:22,572 --> 00:02:27,652
+encontradas, o número, o nome e os
+
+65
+00:02:25,092 --> 00:02:29,852
+horários. Embaixo, você vê de qual site
+
+66
+00:02:27,652 --> 00:02:32,052
+os horários foram lidos. Nada é
+
+67
+00:02:29,852 --> 00:02:34,972
+inventado. Se a linha não tem horário no
+
+68
+00:02:32,052 --> 00:02:37,172
+site, ela vem sem horário. Se a IA achar
+
+69
+00:02:34,972 --> 00:02:39,212
+a empresa, mas não achar os horários,
+
+70
+00:02:37,172 --> 00:02:41,552
+cole o link da página de horários e
+
+71
+00:02:39,212 --> 00:02:44,272
+clique em ler este link. Se mesmo assim
+
+72
+00:02:41,552 --> 00:02:46,912
+não der, use cadastrar linhas à mão.
+
+73
+00:02:44,272 --> 00:02:49,592
+Faltou alguma empresa? Clique no botão e
+
+74
+00:02:46,912 --> 00:02:51,792
+cole o link da página de horários dela.
+
+75
+00:02:49,592 --> 00:02:53,632
+Marque as linhas que você quer e clique
+
+76
+00:02:51,792 --> 00:02:55,312
+em adicionar linhas.
+
+77
+00:02:53,632 --> 00:02:57,832
+Também dá para cadastrar uma linha à
+
+78
+00:02:55,312 --> 00:03:00,232
+mão. Clique em cadastrar linha, preencha
+
+79
+00:02:57,832 --> 00:03:03,392
+o número, o nome, o itinerário e os
+
+80
+00:03:00,232 --> 00:03:05,272
+horários e clique em salvar. No site, a
+
+81
+00:03:03,392 --> 00:03:07,792
+página informações úteis mostra o
+
+82
+00:03:05,272 --> 00:03:09,592
+impostômetro no topo e os blocos na
+
+83
+00:03:07,792 --> 00:03:12,072
+ordem que você escolheu.
+
+84
+00:03:09,592 --> 00:03:14,112
+Mais abaixo, o visitante consulta as
+
+85
+00:03:12,072 --> 00:03:17,272
+linhas de ônibus com os horários e os
+
+86
+00:03:14,112 --> 00:03:19,272
+telefones úteis da cidade. Pronto! Agora
+
+87
+00:03:17,272 --> 00:03:21,592
+a sua página de informações úteis fica
+
+88
+00:03:19,272 --> 00:03:24,952
+completa e atualizada e o morador volta
+
+89
+00:03:21,592 --> 00:03:24,952
+ao portal todos os dias.
+

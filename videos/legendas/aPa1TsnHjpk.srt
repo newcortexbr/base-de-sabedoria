@@ -1,0 +1,408 @@
+1
+00:00:00,119 --> 00:00:04,800
+Neste vídeo você vai aprovar os álbuns
+
+2
+00:00:02,319 --> 00:00:07,119
+dos fotógrafos, corrigir um álbum que já
+
+3
+00:00:04,800 --> 00:00:09,920
+está no ar e atender quem pede para
+
+4
+00:00:07,119 --> 00:00:12,500
+tirar uma foto. No menu lateral, abra
+
+5
+00:00:09,920 --> 00:00:15,000
+fotos de eventos e clique em álbuns.
+
+6
+00:00:12,500 --> 00:00:16,719
+No topo, três cartões mostram quantos
+
+7
+00:00:15,000 --> 00:00:20,040
+álbuns estão publicados, aguardando
+
+8
+00:00:16,719 --> 00:00:22,120
+revisão e ocultos. Para achar um álbum,
+
+9
+00:00:20,040 --> 00:00:23,399
+busque pelo título, pelo local ou pelo
+
+10
+00:00:22,120 --> 00:00:25,680
+fotógrafo.
+
+11
+00:00:23,399 --> 00:00:28,120
+Ou use os filtros situação, fotógrafo e
+
+12
+00:00:25,680 --> 00:00:30,799
+categoria. Para voltar à lista toda,
+
+13
+00:00:28,120 --> 00:00:33,400
+clique em limpar filtros. Na lista, cada
+
+14
+00:00:30,799 --> 00:00:35,200
+álbum mostra a capa, o título, a data, a
+
+15
+00:00:33,400 --> 00:00:36,639
+quantidade de fotos, o status e as
+
+16
+00:00:35,200 --> 00:00:38,680
+visualizações.
+
+17
+00:00:36,639 --> 00:00:41,400
+Quando um fotógrafo que não publica
+
+18
+00:00:38,680 --> 00:00:44,080
+direto envia um álbum, ele aparece como
+
+19
+00:00:41,400 --> 00:00:46,360
+aguardando revisão. Antes de decidir,
+
+20
+00:00:44,080 --> 00:00:48,520
+clique no lápis e confira as fotos, os
+
+21
+00:00:46,360 --> 00:00:50,799
+dados e os patrocinadores.
+
+22
+00:00:48,520 --> 00:00:52,880
+Está tudo certo? Volte à lista e clique
+
+23
+00:00:50,799 --> 00:00:55,680
+em aprovar. O álbum vai para o site na
+
+24
+00:00:52,880 --> 00:00:58,040
+hora. Precisa de correção? Clique em
+
+25
+00:00:55,680 --> 00:01:00,319
+reprovar. Escreva o motivo, que é
+
+26
+00:00:58,040 --> 00:01:02,599
+obrigatório, e clique em reprovar. O
+
+27
+00:01:00,319 --> 00:01:05,239
+fotógrafo recebe o texto por e-mail,
+
+28
+00:01:02,599 --> 00:01:07,720
+corrige e envia de novo. Os álbuns que
+
+29
+00:01:05,239 --> 00:01:10,279
+esperam a sua decisão também aparecem na
+
+30
+00:01:07,720 --> 00:01:12,239
+página aprovações. Para corrigir um
+
+31
+00:01:10,279 --> 00:01:12,919
+álbum que já está no ar, clique no
+
+32
+00:01:12,239 --> 00:01:14,680
+lápis.
+
+33
+00:01:12,919 --> 00:01:17,760
+Abrem as mesmas cinco etapas do
+
+34
+00:01:14,680 --> 00:01:20,120
+cadastro, já preenchidas. Clique direto
+
+35
+00:01:17,760 --> 00:01:22,800
+na etapa que você quer mudar, sem passar
+
+36
+00:01:20,120 --> 00:01:25,400
+pelas outras. Em fotos e capa, você
+
+37
+00:01:22,800 --> 00:01:27,779
+troca a capa, muda a ordem, exclui fotos
+
+38
+00:01:25,400 --> 00:01:29,900
+ou clica em adicionar mais fotos.
+
+39
+00:01:27,779 --> 00:01:32,180
+Na etapa revisar, o campo situação do
+
+40
+00:01:29,900 --> 00:01:35,180
+álbum permite trocar entre rascunho,
+
+41
+00:01:32,180 --> 00:01:37,699
+publicado e oculto. Terminou? Clique em
+
+42
+00:01:35,180 --> 00:01:39,180
+salvar alterações. O endereço do álbum
+
+43
+00:01:37,699 --> 00:01:41,339
+continua o mesmo.
+
+44
+00:01:39,180 --> 00:01:43,860
+De volta à lista, clique em mais ações
+
+45
+00:01:41,339 --> 00:01:46,379
+no fim da linha. Em link QR code, você
+
+46
+00:01:43,860 --> 00:01:48,620
+copia o endereço e imprime o cartaz.
+
+47
+00:01:46,379 --> 00:01:51,019
+Ocultar do site tira o álbum do ar na
+
+48
+00:01:48,620 --> 00:01:53,580
+hora, mas guarda tudo. Para mostrar de
+
+49
+00:01:51,019 --> 00:01:55,620
+novo, clique no mesmo lugar do menu. Um
+
+50
+00:01:53,580 --> 00:01:58,419
+álbum em rascunho mostra a opção
+
+51
+00:01:55,620 --> 00:02:00,732
+publicar. Excluir álbum apaga as fotos
+
+52
+00:01:58,419 --> 00:02:02,732
+de vez. Os links e os codes já
+
+53
+00:02:00,732 --> 00:02:05,172
+divulgados param de funcionar e não dá
+
+54
+00:02:02,732 --> 00:02:08,412
+para desfazer. Na dúvida, prefira
+
+55
+00:02:05,172 --> 00:02:10,612
+ocultar. Agora, os pedidos de remoção.
+
+56
+00:02:08,412 --> 00:02:12,812
+Às vezes, uma pessoa se vê em uma foto e
+
+57
+00:02:10,612 --> 00:02:14,972
+não quer aparecer. Veja como o pedido
+
+58
+00:02:12,812 --> 00:02:17,452
+chega e o que você faz com ele.
+
+59
+00:02:14,972 --> 00:02:19,092
+Primeiro, o lado do morador. No site,
+
+60
+00:02:17,452 --> 00:02:21,412
+ele abre a foto e clica em pedir
+
+61
+00:02:19,092 --> 00:02:23,652
+remoção. Ele escolhe o motivo.
+
+62
+00:02:21,412 --> 00:02:26,452
+Como sou eu na foto e quero retirar ou
+
+63
+00:02:23,652 --> 00:02:28,692
+aparece uma criança. Depois, preenche o
+
+64
+00:02:26,452 --> 00:02:31,612
+nome, o WhatsApp e o e-mail e clica em
+
+65
+00:02:28,692 --> 00:02:34,012
+enviar pedido. Em geral, a foto sai do
+
+66
+00:02:31,612 --> 00:02:36,612
+ar na hora, antes mesmo de você olhar. O
+
+67
+00:02:34,012 --> 00:02:39,092
+resto do álbum continua no site. Agora,
+
+68
+00:02:36,612 --> 00:02:40,812
+no painel. No menu lateral, abra fotos
+
+69
+00:02:39,092 --> 00:02:43,492
+de eventos e clique em pedidos de
+
+70
+00:02:40,812 --> 00:02:46,072
+remoção. Ao lado do título, você vê
+
+71
+00:02:43,492 --> 00:02:48,152
+quantos pedidos estão pendentes.
+
+72
+00:02:46,072 --> 00:02:50,912
+Cada linha mostra a foto, o motivo, quem
+
+73
+00:02:48,152 --> 00:02:53,032
+pediu, o álbum, a data e a situação.
+
+74
+00:02:50,912 --> 00:02:55,832
+Para achar um pedido, busque pelo nome,
+
+75
+00:02:53,032 --> 00:02:58,492
+contato ou álbum ou filtre por situação
+
+76
+00:02:55,832 --> 00:03:01,352
+pendentes, removidas ou recusadas.
+
+77
+00:02:58,492 --> 00:03:03,912
+Clique no pedido para abrir. A janela
+
+78
+00:03:01,352 --> 00:03:06,112
+mostra a foto, o motivo, a mensagem e os
+
+79
+00:03:03,912 --> 00:03:08,292
+contatos de quem pediu. Esses contatos
+
+80
+00:03:06,112 --> 00:03:10,192
+aparecem só aqui, no painel.
+
+81
+00:03:08,292 --> 00:03:12,392
+Se o pedido faz sentido, clique em
+
+82
+00:03:10,192 --> 00:03:14,872
+excluir de vez e confirme. A foto é
+
+83
+00:03:12,392 --> 00:03:16,992
+apagada e o portal não aceita o mesmo
+
+84
+00:03:14,872 --> 00:03:19,432
+arquivo de novo. Se o pedido não
+
+85
+00:03:16,992 --> 00:03:21,792
+procede, clique em recolocar no ar. A
+
+86
+00:03:19,432 --> 00:03:24,512
+foto volta ao álbum e o pedido fica como
+
+87
+00:03:21,792 --> 00:03:26,672
+recusado. Quem pediu não é avisado pelo
+
+88
+00:03:24,512 --> 00:03:29,752
+portal. Se quiser explicar a decisão,
+
+89
+00:03:26,672 --> 00:03:32,232
+use o WhatsApp ou o e-mail do pedido.
+
+90
+00:03:29,752 --> 00:03:34,152
+Dica, quando aparece uma criança ou
+
+91
+00:03:32,232 --> 00:03:36,992
+quando a própria pessoa pede, o melhor é
+
+92
+00:03:34,152 --> 00:03:39,712
+excluir. Chegaram muitos pedidos falsos
+
+93
+00:03:36,992 --> 00:03:41,912
+de uma vez? Clique em recolocar todas.
+
+94
+00:03:39,712 --> 00:03:44,872
+Os pedidos pendentes são recusados e as
+
+95
+00:03:41,912 --> 00:03:47,112
+fotos voltam ao site. Use esse botão com
+
+96
+00:03:44,872 --> 00:03:49,392
+cuidado, porque ele vale para todos os
+
+97
+00:03:47,112 --> 00:03:52,032
+pendentes. Enquanto o pedido está
+
+98
+00:03:49,392 --> 00:03:53,992
+pendente, só você decide. O fotógrafo
+
+99
+00:03:52,032 --> 00:03:56,872
+não consegue apagar nem recolocar a
+
+100
+00:03:53,992 --> 00:03:59,112
+foto. Pronto, agora você atende cada
+
+101
+00:03:56,872 --> 00:04:01,992
+pedido com rapidez e mantém a galeria
+
+102
+00:03:59,112 --> 00:04:01,992
+com respeito a todos.
+

@@ -7,7 +7,7 @@
    "com_topico": 195,
    "com_link": 192,
    "publicadas": 115,
-   "com_legenda": 116,
+   "com_legenda": 192,
    "com_artigo": 115,
    "ids_distintos": 179
   },
@@ -73,7 +73,7 @@
     "com_topico": 32,
     "com_link": 32,
     "publicadas": 0,
-    "com_legenda": 0,
+    "com_legenda": 32,
     "com_artigo": 0
    },
    "regravar-tutoriais-19-12": {
@@ -89,7 +89,7 @@
     "com_topico": 45,
     "com_link": 45,
     "publicadas": 0,
-    "com_legenda": 1,
+    "com_legenda": 45,
     "com_artigo": 1
    },
    "aulas-de-treinamento": {
@@ -155,7 +155,7 @@
     "com_topico": 77,
     "com_link": 77,
     "publicadas": 0,
-    "com_legenda": 1,
+    "com_legenda": 77,
     "com_artigo": 1
    }
   }
@@ -4121,9 +4121,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/E3XaLlcC6Yc.md",
    "artigos": []
   },
   {
@@ -4144,9 +4144,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/imT4b5ahApo.md",
    "artigos": []
   },
   {
@@ -4167,9 +4167,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/s-IMda3k-m8.md",
    "artigos": []
   },
   {
@@ -4190,9 +4190,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/qNsFubkXC88.md",
    "artigos": []
   },
   {
@@ -4213,9 +4213,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/oy0mMpFIcFo.md",
    "artigos": []
   },
   {
@@ -4236,9 +4236,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/QwlfEgWXjpI.md",
    "artigos": []
   },
   {
@@ -4259,9 +4259,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/2bHVKE7adOE.md",
    "artigos": []
   },
   {
@@ -4282,9 +4282,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/1tBYdXTnjoQ.md",
    "artigos": []
   },
   {
@@ -4305,9 +4305,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/KxzFZwMCm90.md",
    "artigos": []
   },
   {
@@ -4328,9 +4328,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/9pEGjxkcvGM.md",
    "artigos": []
   },
   {
@@ -4351,9 +4351,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/6eeYhks_ID0.md",
    "artigos": []
   },
   {
@@ -4374,9 +4374,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/kIpf7SbCWJ0.md",
    "artigos": []
   },
   {
@@ -4397,9 +4397,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/VPF6SHBGVyc.md",
    "artigos": []
   },
   {
@@ -4420,9 +4420,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/BAdQB8JhT2Q.md",
    "artigos": []
   },
   {
@@ -4443,9 +4443,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/pfFCeRmo1PU.md",
    "artigos": []
   },
   {
@@ -4466,9 +4466,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/TtDuhA7F148.md",
    "artigos": []
   },
   {
@@ -4489,9 +4489,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/nrNjvgw6jpc.md",
    "artigos": []
   },
   {
@@ -4512,9 +4512,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/9PXI874Nsuk.md",
    "artigos": []
   },
   {
@@ -4535,9 +4535,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/aHPoQ8s_TYs.md",
    "artigos": []
   },
   {
@@ -4558,9 +4558,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/s4wD7x1yDUs.md",
    "artigos": []
   },
   {
@@ -4581,9 +4581,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/slH9odEiPjU.md",
    "artigos": []
   },
   {
@@ -4604,9 +4604,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/bfLJEoNsC08.md",
    "artigos": []
   },
   {
@@ -4627,9 +4627,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/OkNdYOMOJ0o.md",
    "artigos": []
   },
   {
@@ -4650,9 +4650,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/_L1IAaRrI_k.md",
    "artigos": []
   },
   {
@@ -4673,9 +4673,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/-x4qrzFCeJU.md",
    "artigos": []
   },
   {
@@ -4696,9 +4696,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/OdsmNEVWpFk.md",
    "artigos": []
   },
   {
@@ -4719,9 +4719,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/ug_E-vX-aGg.md",
    "artigos": []
   },
   {
@@ -4742,9 +4742,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/tlHcaaR8amM.md",
    "artigos": []
   },
   {
@@ -4765,9 +4765,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/sq4GeEZ08so.md",
    "artigos": []
   },
   {
@@ -4788,9 +4788,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/8KkJ4AJ4yIg.md",
    "artigos": []
   },
   {
@@ -4811,9 +4811,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/PGFIpgWA9uQ.md",
    "artigos": []
   },
   {
@@ -4834,9 +4834,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/2YYwo-f6MJ0.md",
    "artigos": []
   },
   {
@@ -5865,9 +5865,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/s-IMda3k-m8.md",
    "artigos": []
   },
   {
@@ -5888,9 +5888,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/oy0mMpFIcFo.md",
    "artigos": []
   },
   {
@@ -5911,9 +5911,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/QwlfEgWXjpI.md",
    "artigos": []
   },
   {
@@ -5934,9 +5934,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/KxzFZwMCm90.md",
    "artigos": []
   },
   {
@@ -5957,9 +5957,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/TtDuhA7F148.md",
    "artigos": []
   },
   {
@@ -5980,9 +5980,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/slH9odEiPjU.md",
    "artigos": []
   },
   {
@@ -6003,9 +6003,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/tlHcaaR8amM.md",
    "artigos": []
   },
   {
@@ -6026,9 +6026,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/sq4GeEZ08so.md",
    "artigos": []
   },
   {
@@ -6049,9 +6049,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/qwih3dwknig.md",
    "artigos": []
   },
   {
@@ -6072,9 +6072,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/Pm6F4zYgzAQ.md",
    "artigos": []
   },
   {
@@ -6095,9 +6095,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/d09mtcmKor4.md",
    "artigos": []
   },
   {
@@ -6118,9 +6118,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/vX45ik1IydE.md",
    "artigos": []
   },
   {
@@ -6141,9 +6141,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/E5JyloSoeHE.md",
    "artigos": []
   },
   {
@@ -6164,9 +6164,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/2bHVKE7adOE.md",
    "artigos": []
   },
   {
@@ -6187,9 +6187,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/bfLJEoNsC08.md",
    "artigos": []
   },
   {
@@ -6210,9 +6210,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/OkNdYOMOJ0o.md",
    "artigos": []
   },
   {
@@ -6233,9 +6233,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/PGFIpgWA9uQ.md",
    "artigos": []
   },
   {
@@ -6256,9 +6256,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/TUnkZccJj1k.md",
    "artigos": []
   },
   {
@@ -6279,9 +6279,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/5STZpXrUXi0.md",
    "artigos": []
   },
   {
@@ -6302,9 +6302,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/KvsQI6GqaG4.md",
    "artigos": []
   },
   {
@@ -6325,9 +6325,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/M1NI024z54U.md",
    "artigos": []
   },
   {
@@ -6348,9 +6348,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/KTG_cdg_2uo.md",
    "artigos": []
   },
   {
@@ -6371,9 +6371,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/XPyjP9eMIuM.md",
    "artigos": []
   },
   {
@@ -6394,9 +6394,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/f7L9Du8LFQ0.md",
    "artigos": []
   },
   {
@@ -6443,9 +6443,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/ErJlF43Pu4Y.md",
    "artigos": []
   },
   {
@@ -6466,9 +6466,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/ycgkdA-k22g.md",
    "artigos": []
   },
   {
@@ -6489,9 +6489,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/rDvggObdKt8.md",
    "artigos": []
   },
   {
@@ -6512,9 +6512,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/5GgfnP3k_tk.md",
    "artigos": []
   },
   {
@@ -6535,9 +6535,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/byLIFX_KEJY.md",
    "artigos": []
   },
   {
@@ -6558,9 +6558,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/lfAey02e_3k.md",
    "artigos": []
   },
   {
@@ -6581,9 +6581,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/ScWVALatALE.md",
    "artigos": []
   },
   {
@@ -6604,9 +6604,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/2aUtqmYO8cM.md",
    "artigos": []
   },
   {
@@ -6627,9 +6627,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/S51tUtuKiBs.md",
    "artigos": []
   },
   {
@@ -6650,9 +6650,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/qo068pur5VA.md",
    "artigos": []
   },
   {
@@ -6673,9 +6673,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/fL4Hwe1ayeg.md",
    "artigos": []
   },
   {
@@ -6696,9 +6696,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/lHng_RFlgVM.md",
    "artigos": []
   },
   {
@@ -6719,9 +6719,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/-U6-I9MVkIU.md",
    "artigos": []
   },
   {
@@ -6742,9 +6742,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/Jorigf6zeMg.md",
    "artigos": []
   },
   {
@@ -6765,9 +6765,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/PexZ9Jt3AzQ.md",
    "artigos": []
   },
   {
@@ -6788,9 +6788,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/RM8dbA78CVM.md",
    "artigos": []
   },
   {
@@ -6811,9 +6811,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/JGeFmFYkf6A.md",
    "artigos": []
   },
   {
@@ -6834,9 +6834,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/zeSCcdUeypM.md",
    "artigos": []
   },
   {
@@ -6857,9 +6857,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/UILeKz7VCpw.md",
    "artigos": []
   },
   {
@@ -6880,9 +6880,9 @@
    "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/9fhOPKbbtHg.md",
    "artigos": []
   },
   {
@@ -9798,9 +9798,9 @@
    "youtube_id": "E3XaLlcC6Yc",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/E3XaLlcC6Yc.md",
    "artigos": [],
    "linhas": [
     {
@@ -9816,9 +9816,9 @@
    "youtube_id": "imT4b5ahApo",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/imT4b5ahApo.md",
    "artigos": [],
    "linhas": [
     {
@@ -9834,9 +9834,9 @@
    "youtube_id": "s-IMda3k-m8",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/s-IMda3k-m8.md",
    "artigos": [],
    "linhas": [
     {
@@ -9859,9 +9859,9 @@
    "youtube_id": "qNsFubkXC88",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/qNsFubkXC88.md",
    "artigos": [],
    "linhas": [
     {
@@ -9877,9 +9877,9 @@
    "youtube_id": "oy0mMpFIcFo",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/oy0mMpFIcFo.md",
    "artigos": [],
    "linhas": [
     {
@@ -9902,9 +9902,9 @@
    "youtube_id": "QwlfEgWXjpI",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/QwlfEgWXjpI.md",
    "artigos": [],
    "linhas": [
     {
@@ -9927,9 +9927,9 @@
    "youtube_id": "2bHVKE7adOE",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/2bHVKE7adOE.md",
    "artigos": [],
    "linhas": [
     {
@@ -9952,9 +9952,9 @@
    "youtube_id": "1tBYdXTnjoQ",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/1tBYdXTnjoQ.md",
    "artigos": [],
    "linhas": [
     {
@@ -9970,9 +9970,9 @@
    "youtube_id": "KxzFZwMCm90",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/KxzFZwMCm90.md",
    "artigos": [],
    "linhas": [
     {
@@ -9995,9 +9995,9 @@
    "youtube_id": "9pEGjxkcvGM",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/9pEGjxkcvGM.md",
    "artigos": [],
    "linhas": [
     {
@@ -10013,9 +10013,9 @@
    "youtube_id": "6eeYhks_ID0",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/6eeYhks_ID0.md",
    "artigos": [],
    "linhas": [
     {
@@ -10031,9 +10031,9 @@
    "youtube_id": "kIpf7SbCWJ0",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/kIpf7SbCWJ0.md",
    "artigos": [],
    "linhas": [
     {
@@ -10049,9 +10049,9 @@
    "youtube_id": "VPF6SHBGVyc",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/VPF6SHBGVyc.md",
    "artigos": [],
    "linhas": [
     {
@@ -10067,9 +10067,9 @@
    "youtube_id": "BAdQB8JhT2Q",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/BAdQB8JhT2Q.md",
    "artigos": [],
    "linhas": [
     {
@@ -10085,9 +10085,9 @@
    "youtube_id": "pfFCeRmo1PU",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/pfFCeRmo1PU.md",
    "artigos": [],
    "linhas": [
     {
@@ -10103,9 +10103,9 @@
    "youtube_id": "TtDuhA7F148",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/TtDuhA7F148.md",
    "artigos": [],
    "linhas": [
     {
@@ -10128,9 +10128,9 @@
    "youtube_id": "nrNjvgw6jpc",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/nrNjvgw6jpc.md",
    "artigos": [],
    "linhas": [
     {
@@ -10146,9 +10146,9 @@
    "youtube_id": "9PXI874Nsuk",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/9PXI874Nsuk.md",
    "artigos": [],
    "linhas": [
     {
@@ -10164,9 +10164,9 @@
    "youtube_id": "aHPoQ8s_TYs",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/aHPoQ8s_TYs.md",
    "artigos": [],
    "linhas": [
     {
@@ -10182,9 +10182,9 @@
    "youtube_id": "s4wD7x1yDUs",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/s4wD7x1yDUs.md",
    "artigos": [],
    "linhas": [
     {
@@ -10200,9 +10200,9 @@
    "youtube_id": "slH9odEiPjU",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/slH9odEiPjU.md",
    "artigos": [],
    "linhas": [
     {
@@ -10225,9 +10225,9 @@
    "youtube_id": "bfLJEoNsC08",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/bfLJEoNsC08.md",
    "artigos": [],
    "linhas": [
     {
@@ -10250,9 +10250,9 @@
    "youtube_id": "OkNdYOMOJ0o",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/OkNdYOMOJ0o.md",
    "artigos": [],
    "linhas": [
     {
@@ -10275,9 +10275,9 @@
    "youtube_id": "_L1IAaRrI_k",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/_L1IAaRrI_k.md",
    "artigos": [],
    "linhas": [
     {
@@ -10293,9 +10293,9 @@
    "youtube_id": "-x4qrzFCeJU",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/-x4qrzFCeJU.md",
    "artigos": [],
    "linhas": [
     {
@@ -10311,9 +10311,9 @@
    "youtube_id": "OdsmNEVWpFk",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/OdsmNEVWpFk.md",
    "artigos": [],
    "linhas": [
     {
@@ -10329,9 +10329,9 @@
    "youtube_id": "ug_E-vX-aGg",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/ug_E-vX-aGg.md",
    "artigos": [],
    "linhas": [
     {
@@ -10347,9 +10347,9 @@
    "youtube_id": "tlHcaaR8amM",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/tlHcaaR8amM.md",
    "artigos": [],
    "linhas": [
     {
@@ -10372,9 +10372,9 @@
    "youtube_id": "sq4GeEZ08so",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/sq4GeEZ08so.md",
    "artigos": [],
    "linhas": [
     {
@@ -10397,9 +10397,9 @@
    "youtube_id": "8KkJ4AJ4yIg",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/8KkJ4AJ4yIg.md",
    "artigos": [],
    "linhas": [
     {
@@ -10415,9 +10415,9 @@
    "youtube_id": "PGFIpgWA9uQ",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/PGFIpgWA9uQ.md",
    "artigos": [],
    "linhas": [
     {
@@ -10440,9 +10440,9 @@
    "youtube_id": "2YYwo-f6MJ0",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261219",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/2YYwo-f6MJ0.md",
    "artigos": [],
    "linhas": [
     {
@@ -10458,9 +10458,9 @@
    "youtube_id": "qwih3dwknig",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/qwih3dwknig.md",
    "artigos": [],
    "linhas": [
     {
@@ -10476,9 +10476,9 @@
    "youtube_id": "Pm6F4zYgzAQ",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/Pm6F4zYgzAQ.md",
    "artigos": [],
    "linhas": [
     {
@@ -10494,9 +10494,9 @@
    "youtube_id": "d09mtcmKor4",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/d09mtcmKor4.md",
    "artigos": [],
    "linhas": [
     {
@@ -10512,9 +10512,9 @@
    "youtube_id": "vX45ik1IydE",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/vX45ik1IydE.md",
    "artigos": [],
    "linhas": [
     {
@@ -10530,9 +10530,9 @@
    "youtube_id": "E5JyloSoeHE",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/E5JyloSoeHE.md",
    "artigos": [],
    "linhas": [
     {
@@ -10548,9 +10548,9 @@
    "youtube_id": "TUnkZccJj1k",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/TUnkZccJj1k.md",
    "artigos": [],
    "linhas": [
     {
@@ -10566,9 +10566,9 @@
    "youtube_id": "5STZpXrUXi0",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/5STZpXrUXi0.md",
    "artigos": [],
    "linhas": [
     {
@@ -10584,9 +10584,9 @@
    "youtube_id": "KvsQI6GqaG4",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/KvsQI6GqaG4.md",
    "artigos": [],
    "linhas": [
     {
@@ -10602,9 +10602,9 @@
    "youtube_id": "M1NI024z54U",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/M1NI024z54U.md",
    "artigos": [],
    "linhas": [
     {
@@ -10620,9 +10620,9 @@
    "youtube_id": "KTG_cdg_2uo",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/KTG_cdg_2uo.md",
    "artigos": [],
    "linhas": [
     {
@@ -10638,9 +10638,9 @@
    "youtube_id": "XPyjP9eMIuM",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/XPyjP9eMIuM.md",
    "artigos": [],
    "linhas": [
     {
@@ -10656,9 +10656,9 @@
    "youtube_id": "f7L9Du8LFQ0",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/f7L9Du8LFQ0.md",
    "artigos": [],
    "linhas": [
     {
@@ -10674,9 +10674,9 @@
    "youtube_id": "ErJlF43Pu4Y",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/ErJlF43Pu4Y.md",
    "artigos": [],
    "linhas": [
     {
@@ -10692,9 +10692,9 @@
    "youtube_id": "ycgkdA-k22g",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/ycgkdA-k22g.md",
    "artigos": [],
    "linhas": [
     {
@@ -10710,9 +10710,9 @@
    "youtube_id": "rDvggObdKt8",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/rDvggObdKt8.md",
    "artigos": [],
    "linhas": [
     {
@@ -10728,9 +10728,9 @@
    "youtube_id": "5GgfnP3k_tk",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/5GgfnP3k_tk.md",
    "artigos": [],
    "linhas": [
     {
@@ -10746,9 +10746,9 @@
    "youtube_id": "byLIFX_KEJY",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/byLIFX_KEJY.md",
    "artigos": [],
    "linhas": [
     {
@@ -10764,9 +10764,9 @@
    "youtube_id": "lfAey02e_3k",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/lfAey02e_3k.md",
    "artigos": [],
    "linhas": [
     {
@@ -10782,9 +10782,9 @@
    "youtube_id": "ScWVALatALE",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/ScWVALatALE.md",
    "artigos": [],
    "linhas": [
     {
@@ -10800,9 +10800,9 @@
    "youtube_id": "2aUtqmYO8cM",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/2aUtqmYO8cM.md",
    "artigos": [],
    "linhas": [
     {
@@ -10818,9 +10818,9 @@
    "youtube_id": "S51tUtuKiBs",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/S51tUtuKiBs.md",
    "artigos": [],
    "linhas": [
     {
@@ -10836,9 +10836,9 @@
    "youtube_id": "qo068pur5VA",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/qo068pur5VA.md",
    "artigos": [],
    "linhas": [
     {
@@ -10854,9 +10854,9 @@
    "youtube_id": "fL4Hwe1ayeg",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/fL4Hwe1ayeg.md",
    "artigos": [],
    "linhas": [
     {
@@ -10872,9 +10872,9 @@
    "youtube_id": "lHng_RFlgVM",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/lHng_RFlgVM.md",
    "artigos": [],
    "linhas": [
     {
@@ -10890,9 +10890,9 @@
    "youtube_id": "-U6-I9MVkIU",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/-U6-I9MVkIU.md",
    "artigos": [],
    "linhas": [
     {
@@ -10908,9 +10908,9 @@
    "youtube_id": "Jorigf6zeMg",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/Jorigf6zeMg.md",
    "artigos": [],
    "linhas": [
     {
@@ -10926,9 +10926,9 @@
    "youtube_id": "PexZ9Jt3AzQ",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/PexZ9Jt3AzQ.md",
    "artigos": [],
    "linhas": [
     {
@@ -10944,9 +10944,9 @@
    "youtube_id": "RM8dbA78CVM",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/RM8dbA78CVM.md",
    "artigos": [],
    "linhas": [
     {
@@ -10962,9 +10962,9 @@
    "youtube_id": "JGeFmFYkf6A",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/JGeFmFYkf6A.md",
    "artigos": [],
    "linhas": [
     {
@@ -10980,9 +10980,9 @@
    "youtube_id": "zeSCcdUeypM",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/zeSCcdUeypM.md",
    "artigos": [],
    "linhas": [
     {
@@ -10998,9 +10998,9 @@
    "youtube_id": "UILeKz7VCpw",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/UILeKz7VCpw.md",
    "artigos": [],
    "linhas": [
     {
@@ -11016,9 +11016,9 @@
    "youtube_id": "9fhOPKbbtHg",
    "titulo_youtube": null,
    "duracao_s": null,
-   "upload_date": null,
-   "legenda_fonte": null,
-   "conteudo": null,
+   "upload_date": "20261220",
+   "legenda_fonte": "automatica",
+   "conteudo": "videos/conteudo/9fhOPKbbtHg.md",
    "artigos": [],
    "linhas": [
     {

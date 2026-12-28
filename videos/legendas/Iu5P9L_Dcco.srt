@@ -1,0 +1,280 @@
+1
+00:00:00,180 --> 00:00:04,500
+Neste vídeo você vai descobrir quantas
+
+2
+00:00:02,259 --> 00:00:06,900
+pessoas viram e baixaram as fotos do seu
+
+3
+00:00:04,500 --> 00:00:09,859
+portal e vai ajustar a marca d'água que
+
+4
+00:00:06,900 --> 00:00:11,460
+sai em cada foto. No menu lateral abra
+
+5
+00:00:09,859 --> 00:00:12,800
+fotos de eventos e clique em
+
+6
+00:00:11,460 --> 00:00:14,979
+indicadores.
+
+7
+00:00:12,800 --> 00:00:17,620
+Comece pelo período. Você pode ver os
+
+8
+00:00:14,979 --> 00:00:20,579
+últimos sete, 30 ou 90 dias ou os
+
+9
+00:00:17,620 --> 00:00:23,020
+últimos 12 meses. Se quiser filtre por
+
+10
+00:00:20,579 --> 00:00:24,059
+álbum ou por fotógrafo. Os números mudam
+
+11
+00:00:23,020 --> 00:00:26,340
+na hora.
+
+12
+00:00:24,059 --> 00:00:29,059
+Para voltar ao total, clique em limpar
+
+13
+00:00:26,340 --> 00:00:31,180
+filtros. O primeiro cartão mostra as
+
+14
+00:00:29,059 --> 00:00:34,139
+visualizações somando os álbuns e as
+
+15
+00:00:31,180 --> 00:00:35,540
+fotos. Ações de download são os cliques
+
+16
+00:00:34,139 --> 00:00:37,459
+no botão de baixar.
+
+17
+00:00:35,540 --> 00:00:40,580
+Fotos baixadas são os arquivos que
+
+18
+00:00:37,459 --> 00:00:42,540
+saíram. Por exemplo, quem seleciona 20
+
+19
+00:00:40,580 --> 00:00:45,159
+fotos e baixa de uma vez conta como uma
+
+20
+00:00:42,540 --> 00:00:47,279
+ação e 20 fotos baixadas.
+
+21
+00:00:45,159 --> 00:00:49,759
+Downloads em lote mostra quem levou
+
+22
+00:00:47,279 --> 00:00:52,040
+várias fotos juntas. Embaixo você vê
+
+23
+00:00:49,759 --> 00:00:54,599
+quantos baixaram uma foto só e quantos
+
+24
+00:00:52,040 --> 00:00:57,159
+levaram o álbum inteiro. O gráfico
+
+25
+00:00:54,599 --> 00:00:58,880
+visualizações por dia mostra os picos.
+
+26
+00:00:57,159 --> 00:01:01,439
+Eles costumam vir logo depois da
+
+27
+00:00:58,880 --> 00:01:03,000
+divulgação do álbum. A tabela por álbum
+
+28
+00:01:01,439 --> 00:01:06,199
+mostra quais eventos chamam mais
+
+29
+00:01:03,000 --> 00:01:08,400
+atenção. A tabela por fotógrafo mostra o
+
+30
+00:01:06,199 --> 00:01:10,959
+resultado do trabalho de cada um.
+
+31
+00:01:08,400 --> 00:01:13,400
+No fim da página, fotos mais baixadas
+
+32
+00:01:10,959 --> 00:01:16,319
+traz as campeãs desde a publicação. Essa
+
+33
+00:01:13,400 --> 00:01:18,000
+parte não depende do período. Dica, use
+
+34
+00:01:16,319 --> 00:01:20,319
+esses números na conversa com o
+
+35
+00:01:18,000 --> 00:01:23,319
+patrocinador. Filtre pelo álbum que ele
+
+36
+00:01:20,319 --> 00:01:25,879
+apoiou e mostre quantas pessoas viram.
+
+37
+00:01:23,319 --> 00:01:27,800
+Agora a marca d'água. Cada foto baixada
+
+38
+00:01:25,879 --> 00:01:30,080
+da galeria pode levar o logo do seu
+
+39
+00:01:27,800 --> 00:01:32,120
+portal e o nome do fotógrafo.
+
+40
+00:01:30,080 --> 00:01:34,319
+Quando o morador posta a foto, a marca
+
+41
+00:01:32,120 --> 00:01:37,080
+vai junto e divulga o seu portal de
+
+42
+00:01:34,319 --> 00:01:39,919
+graça. No menu lateral abra fotos de
+
+43
+00:01:37,080 --> 00:01:41,919
+eventos e clique em marca d'água. Ela já
+
+44
+00:01:39,919 --> 00:01:44,440
+vem ligada com o logo e o nome do
+
+45
+00:01:41,919 --> 00:01:47,239
+fotógrafo no canto inferior direito. Se
+
+46
+00:01:44,440 --> 00:01:49,519
+está bom assim, não precisa mudar nada.
+
+47
+00:01:47,239 --> 00:01:51,879
+Para ajustar, comece pelo conteúdo. Logo
+
+48
+00:01:49,519 --> 00:01:54,879
+do portal, nome do fotógrafo ou logo e
+
+49
+00:01:51,879 --> 00:01:56,919
+nome. Em posição, escolha um dos quatro
+
+50
+00:01:54,879 --> 00:01:59,040
+cantos ou o centro da foto.
+
+51
+00:01:56,919 --> 00:02:01,892
+O canto atrapalha menos. O centro
+
+52
+00:01:59,040 --> 00:02:04,132
+protege mais, mas cobre parte da imagem.
+
+53
+00:02:01,892 --> 00:02:06,692
+Em tamanho e opacidade, arraste os
+
+54
+00:02:04,132 --> 00:02:09,292
+controles. A opacidade define se a marca
+
+55
+00:02:06,692 --> 00:02:11,492
+fica mais forte ou mais transparente.
+
+56
+00:02:09,292 --> 00:02:14,212
+Ao lado, a prévia ao vivo mostra como
+
+57
+00:02:11,492 --> 00:02:16,652
+fica cada mudança. Em autorização,
+
+58
+00:02:14,212 --> 00:02:18,932
+decida se os fotógrafos podem desligar a
+
+59
+00:02:16,652 --> 00:02:21,292
+marca d'água nos álbuns deles.
+
+60
+00:02:18,932 --> 00:02:23,932
+Desmarcada, toda foto dos fotógrafos sai
+
+61
+00:02:21,292 --> 00:02:26,852
+com a marca. É o recomendado. Quando
+
+62
+00:02:23,932 --> 00:02:29,212
+terminar, clique em salvar configuração.
+
+63
+00:02:26,852 --> 00:02:31,252
+Pronto! As fotos novas já saem com a
+
+64
+00:02:29,212 --> 00:02:34,092
+marca nova. As que estavam no ar são
+
+65
+00:02:31,252 --> 00:02:36,252
+refeitas aos poucos, em poucos minutos.
+
+66
+00:02:34,092 --> 00:02:38,612
+O logo da marca é o mesmo logo do seu
+
+67
+00:02:36,252 --> 00:02:41,532
+portal. Para trocar, mude o logo nas
+
+68
+00:02:38,612 --> 00:02:43,692
+configurações do portal. Pronto! Agora,
+
+69
+00:02:41,532 --> 00:02:46,852
+cada foto que circula pela cidade leva
+
+70
+00:02:43,692 --> 00:02:46,852
+junto o nome do seu portal.
+

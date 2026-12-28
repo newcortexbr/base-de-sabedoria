@@ -1,0 +1,268 @@
+1
+00:00:00,180 --> 00:00:04,820
+Em contratos fica o contrato de cada
+
+2
+00:00:02,180 --> 00:00:07,099
+categoria que você vende no portal. O
+
+3
+00:00:04,820 --> 00:00:09,500
+cliente lê e aceita na hora de contratar
+
+4
+00:00:07,099 --> 00:00:11,539
+um plano. Assim, toda venda fica
+
+5
+00:00:09,500 --> 00:00:12,659
+registrada com o texto aceito, a data e
+
+6
+00:00:11,539 --> 00:00:14,859
+o PDF.
+
+7
+00:00:12,659 --> 00:00:17,579
+No menu lateral, no grupo comercial,
+
+8
+00:00:14,859 --> 00:00:19,420
+clique em contratos. No topo, os
+
+9
+00:00:17,579 --> 00:00:21,940
+números. Quantas categorias têm
+
+10
+00:00:19,420 --> 00:00:24,100
+contrato, quantos aceites já chegaram e
+
+11
+00:00:21,940 --> 00:00:25,899
+quantos textos você ajustou.
+
+12
+00:00:24,100 --> 00:00:28,579
+Antes de tudo, preencha sua empresa no
+
+13
+00:00:25,899 --> 00:00:30,700
+contrato, a razão social, o CNPJ e a
+
+14
+00:00:28,579 --> 00:00:33,700
+cidade e clique em salvar dados da
+
+15
+00:00:30,700 --> 00:00:35,659
+empresa. Você preenche uma vez só e vale
+
+16
+00:00:33,700 --> 00:00:36,459
+para os contratos de todos os planos do
+
+17
+00:00:35,659 --> 00:00:39,180
+portal.
+
+18
+00:00:36,459 --> 00:00:41,259
+Para mudar depois, clique em alterar.
+
+19
+00:00:39,180 --> 00:00:43,900
+Agora ligue a chave pedir aceite do
+
+20
+00:00:41,259 --> 00:00:45,979
+contrato na contratação. Ligada, o
+
+21
+00:00:43,900 --> 00:00:48,119
+cliente lê o contrato e marca li e
+
+22
+00:00:45,979 --> 00:00:50,479
+aceito antes de seguir para o pagamento.
+
+23
+00:00:48,119 --> 00:00:53,119
+Desligada, ele contrata direto, sem
+
+24
+00:00:50,479 --> 00:00:55,680
+contrato. Embaixo aparece uma linha para
+
+25
+00:00:53,119 --> 00:00:57,680
+cada categoria com plano pago, como guia
+
+26
+00:00:55,680 --> 00:00:59,200
+comercial, vagas de emprego e
+
+27
+00:00:57,680 --> 00:01:00,959
+classificados.
+
+28
+00:00:59,200 --> 00:01:03,279
+Cada linha mostra os planos que usam
+
+29
+00:01:00,959 --> 00:01:06,480
+aquele contrato e se o texto é o texto
+
+30
+00:01:03,279 --> 00:01:08,559
+padrão ou o texto ajustado por você. O
+
+31
+00:01:06,480 --> 00:01:11,279
+contrato já vem pronto. Para ler ou
+
+32
+00:01:08,559 --> 00:01:13,839
+mudar, clique em ver e editar. O texto
+
+33
+00:01:11,279 --> 00:01:15,800
+em roxo, o sistema preenche sozinho os
+
+34
+00:01:13,839 --> 00:01:16,720
+dados do cliente, o nome do plano e o
+
+35
+00:01:15,800 --> 00:01:19,040
+valor.
+
+36
+00:01:16,720 --> 00:01:21,720
+Quer mudar alguma cláusula? Escreva
+
+37
+00:01:19,040 --> 00:01:23,839
+direto no texto do contrato. Para pôr um
+
+38
+00:01:21,720 --> 00:01:26,360
+dado automático, clique num bloco de
+
+39
+00:01:23,839 --> 00:01:28,220
+campos automáticos ou arraste o bloco
+
+40
+00:01:26,360 --> 00:01:30,660
+até o ponto do texto.
+
+41
+00:01:28,220 --> 00:01:32,819
+Clique em salvar contrato. A mudança
+
+42
+00:01:30,660 --> 00:01:34,860
+vale só para quem contratar daqui para
+
+43
+00:01:32,819 --> 00:01:37,500
+frente. Quem já aceitou, fica com o
+
+44
+00:01:34,860 --> 00:01:39,139
+texto que aceitou. Quer desfazer?
+
+45
+00:01:37,500 --> 00:01:41,779
+Clique em voltar ao texto padrão e
+
+46
+00:01:39,139 --> 00:01:44,620
+confirme. Pronto, o contrato está
+
+47
+00:01:41,779 --> 00:01:46,699
+valendo. Agora veja o lado do cliente.
+
+48
+00:01:44,620 --> 00:01:48,739
+Na área do cliente, a empresa escolhe o
+
+49
+00:01:46,699 --> 00:01:50,940
+plano e clica em quero este.
+
+50
+00:01:48,739 --> 00:01:52,779
+Na confirmação aparece li e aceito o
+
+51
+00:01:50,940 --> 00:01:55,379
+contrato do plano com o link ver
+
+52
+00:01:52,779 --> 00:01:58,139
+contrato. Ver contrato abre o texto
+
+53
+00:01:55,379 --> 00:01:59,752
+inteiro já com os dados dela. Sem marcar
+
+54
+00:01:58,139 --> 00:02:02,352
+o aceite, ela não segue para o
+
+55
+00:01:59,752 --> 00:02:04,672
+pagamento. Depois do aceite, a empresa
+
+56
+00:02:02,352 --> 00:02:07,472
+recebe uma cópia do contrato em PDF no
+
+57
+00:02:04,672 --> 00:02:09,792
+e-mail. De volta ao painel, clique no
+
+58
+00:02:07,472 --> 00:02:11,912
+número de aceites da categoria.
+
+59
+00:02:09,792 --> 00:02:14,592
+A tela mostra cada cliente que aceitou,
+
+60
+00:02:11,912 --> 00:02:17,472
+o plano, o dia e a hora do aceite e qual
+
+61
+00:02:14,592 --> 00:02:19,912
+texto ele aceitou. Clique em PDF para
+
+62
+00:02:17,472 --> 00:02:22,272
+baixar o contrato daquele cliente.
+
+63
+00:02:19,912 --> 00:02:24,272
+Lembre, plano grátis não tem contrato e
+
+64
+00:02:22,272 --> 00:02:27,072
+plano novo já usa o contrato da
+
+65
+00:02:24,272 --> 00:02:28,672
+categoria. Pronto! Agora cada venda do
+
+66
+00:02:27,072 --> 00:02:32,872
+seu portal tem contrato aceito e
+
+67
+00:02:28,672 --> 00:02:32,872
+guardado, sem papel e sem correria.
+

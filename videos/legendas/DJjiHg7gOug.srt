@@ -1,0 +1,100 @@
+1
+00:00:00,000 --> 00:00:05,160
+Roteiros são passeios prontos que ajudam
+
+2
+00:00:02,600 --> 00:00:07,720
+o visitante a aproveitar a cidade. Veja
+
+3
+00:00:05,160 --> 00:00:10,240
+como criar um. No menu lateral, abra
+
+4
+00:00:07,720 --> 00:00:13,200
+guia turístico e eventos e clique em
+
+5
+00:00:10,240 --> 00:00:16,120
+roteiros. Aqui ficam os roteiros com o
+
+6
+00:00:13,200 --> 00:00:18,840
+selo, a duração, o número de paradas e
+
+7
+00:00:16,120 --> 00:00:21,800
+se estão ativos. Para criar um, clique
+
+8
+00:00:18,840 --> 00:00:24,200
+em novo roteiro. Envie a foto de capa e
+
+9
+00:00:21,800 --> 00:00:26,800
+escreva o título. Preencha o selo, a
+
+10
+00:00:24,200 --> 00:00:29,200
+duração, uma descrição e o ponto de
+
+11
+00:00:26,800 --> 00:00:32,360
+partida. Se tiver, cole um vídeo do
+
+12
+00:00:29,200 --> 00:00:34,920
+YouTube. Agora monte as paradas. Clique
+
+13
+00:00:32,360 --> 00:00:37,680
+em adicionar parada, dê o nome, uma
+
+14
+00:00:34,920 --> 00:00:40,080
+descrição e o tempo sugerido. Repita
+
+15
+00:00:37,680 --> 00:00:42,160
+para cada parada. Você pode marcar uma
+
+16
+00:00:40,080 --> 00:00:45,080
+parada em destaque e mudar a ordem com
+
+17
+00:00:42,160 --> 00:00:48,480
+as setas. Marque destaque se quiser.
+
+18
+00:00:45,080 --> 00:00:50,520
+Deixe ativo marcado e clique em salvar.
+
+19
+00:00:48,480 --> 00:00:52,680
+O roteiro aparece na página de roteiros
+
+20
+00:00:50,520 --> 00:00:55,440
+do portal com as paradas em ordem e o
+
+21
+00:00:52,680 --> 00:00:58,120
+tempo de cada uma. Se preferir, o botão
+
+22
+00:00:55,440 --> 00:01:00,960
+criar com i amonta o roteiro inteiro
+
+23
+00:00:58,120 --> 00:01:03,240
+para você. Temos um vídeo só sobre isso.
+
+24
+00:01:00,960 --> 00:01:06,760
+Pronto. Agora é só criar roteiros para
+
+25
+00:01:03,240 --> 00:01:06,760
+cada perfil de visitante.
+

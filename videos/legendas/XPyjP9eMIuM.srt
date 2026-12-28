@@ -1,0 +1,424 @@
+1
+00:00:00,159 --> 00:00:04,720
+Neste vídeo você vê a ficha completa de
+
+2
+00:00:02,400 --> 00:00:07,280
+uma empresa do Guia Comercial, parte por
+
+3
+00:00:04,720 --> 00:00:09,439
+parte, de cima para baixo. No menu
+
+4
+00:00:07,280 --> 00:00:12,119
+lateral, abra Guia Comercial e Listar
+
+5
+00:00:09,439 --> 00:00:14,520
+Empresas e clique na empresa. Para uma
+
+6
+00:00:12,119 --> 00:00:17,440
+empresa nova, use Cadastrar Empresa. O
+
+7
+00:00:14,520 --> 00:00:19,200
+formulário é o mesmo. A ficha começa em
+
+8
+00:00:17,440 --> 00:00:21,639
+Dados da Empresa. Com o quadro Sua
+
+9
+00:00:19,200 --> 00:00:24,079
+empresa já está no Google? Clique em
+
+10
+00:00:21,639 --> 00:00:26,239
+Pegar dados do Google Meu Negócio. Na
+
+11
+00:00:24,079 --> 00:00:28,840
+janela, digite o nome como aparece no
+
+12
+00:00:26,239 --> 00:00:30,959
+Google e clique em buscar. Se houver
+
+13
+00:00:28,840 --> 00:00:33,000
+outras com o mesmo nome, acrescente o
+
+14
+00:00:30,959 --> 00:00:35,919
+bairro. Na lista, clique na empresa
+
+15
+00:00:33,000 --> 00:00:38,319
+certa. O portal traz nome, endereço,
+
+16
+00:00:35,919 --> 00:00:40,799
+telefone, horários e localização. Os
+
+17
+00:00:38,319 --> 00:00:43,040
+campos trazidos ficam em verde. Confira
+
+18
+00:00:40,799 --> 00:00:45,560
+e complete o que faltou. Não achou a
+
+19
+00:00:43,040 --> 00:00:48,200
+empresa no Google? Clique em Cadastrar
+
+20
+00:00:45,560 --> 00:00:50,680
+manualmente e preencha você mesmo.
+
+21
+00:00:48,200 --> 00:00:52,520
+Logo abaixo ficam o nome da empresa e a
+
+22
+00:00:50,680 --> 00:00:54,680
+descrição, que é o texto sobre o
+
+23
+00:00:52,520 --> 00:00:57,360
+estabelecimento na página. Em
+
+24
+00:00:54,680 --> 00:01:00,279
+classificação, escolha a categoria e a
+
+25
+00:00:57,360 --> 00:01:02,080
+subcategoria. As duas são obrigatórias,
+
+26
+00:01:00,279 --> 00:01:04,760
+porque é pela subcategoria que os
+
+27
+00:01:02,080 --> 00:01:06,599
+pedidos de orçamento chegam à empresa.
+
+28
+00:01:04,760 --> 00:01:08,919
+Lembre, é a categoria que libera
+
+29
+00:01:06,599 --> 00:01:09,720
+recursos como cardápio, delivery e
+
+30
+00:01:08,919 --> 00:01:11,599
+quartos.
+
+31
+00:01:09,720 --> 00:01:14,480
+O campo plano foi explicado no vídeo
+
+32
+00:01:11,599 --> 00:01:16,360
+anterior. Ainda ali, o status e a opção
+
+33
+00:01:14,480 --> 00:01:18,360
+empresa em destaque, que coloca a
+
+34
+00:01:16,360 --> 00:01:19,559
+estrela e dá mais visibilidade na
+
+35
+00:01:18,360 --> 00:01:21,839
+listagem.
+
+36
+00:01:19,559 --> 00:01:23,519
+Em localização, digite o CEP. O
+
+37
+00:01:21,839 --> 00:01:26,000
+endereço, a cidade e o bairro são
+
+38
+00:01:23,519 --> 00:01:28,040
+preenchidos sozinhos. O ponto no mapa é
+
+39
+00:01:26,000 --> 00:01:30,080
+descoberto automaticamente.
+
+40
+00:01:28,040 --> 00:01:32,160
+Em contato, informe o telefone, o
+
+41
+00:01:30,080 --> 00:01:34,220
+WhatsApp, o Instagram, o Facebook, o
+
+42
+00:01:32,160 --> 00:01:36,379
+e-mail da empresa e o site.
+
+43
+00:01:34,220 --> 00:01:39,099
+Repare, o e-mail é de uso interno do
+
+44
+00:01:36,379 --> 00:01:41,379
+portal e não aparece no site. Daqui para
+
+45
+00:01:39,099 --> 00:01:43,379
+baixo, cada parte abre e fecha com um
+
+46
+00:01:41,379 --> 00:01:45,099
+clique e mostra ao lado se está
+
+47
+00:01:43,379 --> 00:01:47,580
+preenchida ou vazia.
+
+48
+00:01:45,099 --> 00:01:49,739
+Em logo e capa, envia a logo e a foto de
+
+49
+00:01:47,580 --> 00:01:52,379
+capa, que aparece no topo da página da
+
+50
+00:01:49,739 --> 00:01:54,379
+empresa, num formato largo, de banner.
+
+51
+00:01:52,379 --> 00:01:56,379
+Em cardápio simples, você pode colar o
+
+52
+00:01:54,379 --> 00:01:59,260
+link de um cardápio de fora, como o
+
+53
+00:01:56,379 --> 00:02:00,132
+iFood, ou enviar o cardápio em PDF.
+
+54
+00:01:59,260 --> 00:02:02,492
+Mas o
+
+55
+00:02:00,132 --> 00:02:04,212
+digital do portal tem prioridade. O
+
+56
+00:02:02,492 --> 00:02:06,532
+botão fazer um cardápio digital no
+
+57
+00:02:04,212 --> 00:02:09,371
+portal abre a tela para cadastrar os
+
+58
+00:02:06,532 --> 00:02:11,812
+pratos. Em reserve delivery, marque
+
+59
+00:02:09,371 --> 00:02:14,252
+aceita reservas de mesa e informe o link
+
+60
+00:02:11,812 --> 00:02:17,092
+para reserva. Aparece o botão reservar
+
+61
+00:02:14,252 --> 00:02:19,572
+mesa na página. Ali você também vê se o
+
+62
+00:02:17,092 --> 00:02:21,812
+delivery do portal está ligado e, se a
+
+63
+00:02:19,572 --> 00:02:23,932
+empresa vende por outro lugar, marque
+
+64
+00:02:21,812 --> 00:02:24,792
+tenho delivery em outro lugar e cole o
+
+65
+00:02:23,932 --> 00:02:27,052
+link.
+
+66
+00:02:24,792 --> 00:02:29,732
+Em cupom de desconto, preencha o código,
+
+67
+00:02:27,052 --> 00:02:32,372
+a descrição e a validade. Deixe o código
+
+68
+00:02:29,732 --> 00:02:34,492
+em branco para não mostrar o cupom. Em
+
+69
+00:02:32,372 --> 00:02:36,652
+botões de ação, informe o link para
+
+70
+00:02:34,492 --> 00:02:39,132
+agendamento e o link para solicitar
+
+71
+00:02:36,652 --> 00:02:41,492
+orçamento. Pode ser um site ou um link
+
+72
+00:02:39,132 --> 00:02:43,892
+do WhatsApp. Para hotel e pousada,
+
+73
+00:02:41,492 --> 00:02:46,732
+aparece também hospedagem com o link do
+
+74
+00:02:43,892 --> 00:02:48,572
+botão reservar agora. Em comodidades e
+
+75
+00:02:46,732 --> 00:02:50,652
+pagamento, adicione o que a empresa
+
+76
+00:02:48,572 --> 00:02:52,892
+oferece e as formas de pagamento.
+
+77
+00:02:50,652 --> 00:02:55,372
+Há sugestões prontas como Wi-Fi,
+
+78
+00:02:52,892 --> 00:02:57,212
+estacionamento, Pix e débito. Em
+
+79
+00:02:55,372 --> 00:03:00,012
+horários de funcionamento, escolha o
+
+80
+00:02:57,212 --> 00:03:01,692
+horário de cada dia ou marque fechado ou
+
+81
+00:03:00,012 --> 00:03:03,772
+24 horas.
+
+82
+00:03:01,692 --> 00:03:06,252
+Copiar para os outros dias repete o
+
+83
+00:03:03,772 --> 00:03:09,172
+horário na semana toda. Depois, clique
+
+84
+00:03:06,252 --> 00:03:11,532
+em salvar horários. Em galeria de fotos,
+
+85
+00:03:09,172 --> 00:03:13,452
+clique em adicionar fotos ou coloque um
+
+86
+00:03:11,532 --> 00:03:16,132
+vídeo do YouTube. Se a empresa está no
+
+87
+00:03:13,452 --> 00:03:18,452
+Google, trazer fotos do Google puxa as
+
+88
+00:03:16,132 --> 00:03:20,692
+fotos de lá. Em acesso à área do
+
+89
+00:03:18,452 --> 00:03:23,052
+cliente, você cria o login do dono da
+
+90
+00:03:20,692 --> 00:03:24,212
+empresa. Ele recebe os dados de acesso
+
+91
+00:03:23,052 --> 00:03:26,332
+por e-mail.
+
+92
+00:03:24,212 --> 00:03:28,532
+Com o acesso criado, o quadro painel do
+
+93
+00:03:26,332 --> 00:03:31,092
+proprietário mostra o e-mail. A senha
+
+94
+00:03:28,532 --> 00:03:34,012
+não fica guardada. Use redefinir senha
+
+95
+00:03:31,092 --> 00:03:36,532
+para criar outra ou remover acesso. Em
+
+96
+00:03:34,012 --> 00:03:39,252
+SEO, o título e a descrição que aparecem
+
+97
+00:03:36,532 --> 00:03:41,692
+no Google. Se deixar em branco, o portal
+
+98
+00:03:39,252 --> 00:03:43,932
+usa o nome e a descrição da empresa. Por
+
+99
+00:03:41,692 --> 00:03:46,532
+fim, conteúdo da ficha, cardápio,
+
+100
+00:03:43,932 --> 00:03:49,132
+serviços, equipe, catálogo de produtos,
+
+101
+00:03:46,532 --> 00:03:51,332
+quartos e suítes e delivery. Cada quadro
+
+102
+00:03:49,132 --> 00:03:54,452
+tem o botão gerenciar e cada tela tem um
+
+103
+00:03:51,332 --> 00:03:56,572
+vídeo próprio. Pronto. Clique em salvar
+
+104
+00:03:54,452 --> 00:03:58,652
+alterações e a página da empresa fica
+
+105
+00:03:56,572 --> 00:04:01,372
+completa no portal, do jeito que o
+
+106
+00:03:58,652 --> 00:04:01,372
+cliente precisa.
+

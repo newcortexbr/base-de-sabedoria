@@ -1,0 +1,212 @@
+1
+00:00:00,119 --> 00:00:05,039
+Em módulos do portal você escolhe quais
+
+2
+00:00:02,480 --> 00:00:07,760
+áreas o seu portal usa, como notícias,
+
+3
+00:00:05,039 --> 00:00:10,319
+vagas de emprego ou ofertas relâmpago.
+
+4
+00:00:07,760 --> 00:00:12,920
+Cada módulo é uma área do site. Ligue só
+
+5
+00:00:10,319 --> 00:00:15,159
+o que você vai usar. No menu lateral,
+
+6
+00:00:12,920 --> 00:00:16,280
+abra configurações e clique em módulos
+
+7
+00:00:15,159 --> 00:00:18,120
+do portal.
+
+8
+00:00:16,280 --> 00:00:20,479
+A lista começa com notícias, guia
+
+9
+00:00:18,120 --> 00:00:23,120
+comercial, vagas de emprego, monte seu
+
+10
+00:00:20,479 --> 00:00:25,120
+currículo, classificados, turismo e
+
+11
+00:00:23,120 --> 00:00:27,319
+agenda de eventos. Depois vem
+
+12
+00:00:25,120 --> 00:00:29,559
+orçamentos, especialistas, cupons de
+
+13
+00:00:27,319 --> 00:00:31,840
+desconto, a voz do povo, informações
+
+14
+00:00:29,559 --> 00:00:33,000
+úteis, sorteios, melhores da cidade e
+
+15
+00:00:31,840 --> 00:00:35,000
+doações.
+
+16
+00:00:33,000 --> 00:00:37,599
+E também radar de preços, ofertas
+
+17
+00:00:35,000 --> 00:00:40,040
+relâmpago, grupos de WhatsApp, farmácias
+
+18
+00:00:37,599 --> 00:00:42,680
+de plantão, benefícios sociais, guia de
+
+19
+00:00:40,040 --> 00:00:45,380
+saúde e cursos gratuitos. No fim da
+
+20
+00:00:42,680 --> 00:00:47,380
+lista fica o programa de parceiros.
+
+21
+00:00:45,380 --> 00:00:49,540
+Ao lado de cada um, a chave mostra se
+
+22
+00:00:47,380 --> 00:00:52,099
+ele está ligado ou desligado. Clique
+
+23
+00:00:49,540 --> 00:00:54,340
+para trocar. O módulo marcado só na
+
+24
+00:00:52,099 --> 00:00:56,580
+versão avançado faz parte da versão
+
+25
+00:00:54,340 --> 00:00:57,779
+avançado da licença e não liga na versão
+
+26
+00:00:56,580 --> 00:01:00,020
+padrão.
+
+27
+00:00:57,779 --> 00:01:02,180
+Desligar um módulo tira ele do ar para
+
+28
+00:01:00,020 --> 00:01:04,698
+os visitantes na hora. Ele some do menu
+
+29
+00:01:02,180 --> 00:01:07,419
+do site, da página inicial e do mapa do
+
+30
+00:01:04,698 --> 00:01:09,500
+site. E some também do seu painel.
+
+31
+00:01:07,419 --> 00:01:11,699
+Desligou o guia comercial? A área do
+
+32
+00:01:09,500 --> 00:01:14,220
+guia sai do seu menu. Mas fique
+
+33
+00:01:11,699 --> 00:01:15,980
+tranquilo, nenhum dado é apagado. O
+
+34
+00:01:14,220 --> 00:01:18,400
+conteúdo fica guardado e volta a
+
+35
+00:01:15,980 --> 00:01:20,260
+aparecer assim que você religar.
+
+36
+00:01:18,400 --> 00:01:22,699
+Fez as mudanças? Clique em salvar
+
+37
+00:01:20,260 --> 00:01:25,419
+módulos. Se mudou de ideia, clique em
+
+38
+00:01:22,699 --> 00:01:27,540
+cancelar. Se você desligou algum módulo,
+
+39
+00:01:25,419 --> 00:01:29,419
+aparece o aviso, isto vai tirar do ar
+
+40
+00:01:27,540 --> 00:01:32,339
+com os nomes. Confirma e clique em
+
+41
+00:01:29,419 --> 00:01:34,699
+confirmar e desligar ou em voltar.
+
+42
+00:01:32,339 --> 00:01:37,180
+Pronto, aparece módulos salvos e o
+
+43
+00:01:34,699 --> 00:01:39,419
+painel recarrega com o menu novo. A
+
+44
+00:01:37,180 --> 00:01:41,779
+exceção é o programa de parceiros.
+
+45
+00:01:39,419 --> 00:01:44,300
+Desligado, a página de cadastro e a área
+
+46
+00:01:41,779 --> 00:01:46,580
+dos parceiros saem do ar. Mas a aba
+
+47
+00:01:44,300 --> 00:01:49,860
+parceiros continua no painel para você
+
+48
+00:01:46,580 --> 00:01:52,059
+pagar as comissões já geradas. Uma dica,
+
+49
+00:01:49,860 --> 00:01:54,739
+ligou um módulo novo? Pegue o link dele
+
+50
+00:01:52,059 --> 00:01:57,300
+em meus links e divulgue para a cidade.
+
+51
+00:01:54,739 --> 00:01:59,812
+Pronto, seu portal mostra só o que você
+
+52
+00:01:57,300 --> 00:02:02,092
+usa e você liga ou cada área quando
+
+53
+00:01:59,812 --> 00:02:02,092
+quiser.
+

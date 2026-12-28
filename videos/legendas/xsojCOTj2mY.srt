@@ -1,0 +1,428 @@
+1
+00:00:00,200 --> 00:00:05,119
+Neste vídeo você vai ligar a postagem
+
+2
+00:00:02,559 --> 00:00:07,119
+automática, postar uma matéria na hora e
+
+3
+00:00:05,119 --> 00:00:09,840
+postar várias de uma vez no Instagram e
+
+4
+00:00:07,119 --> 00:00:12,000
+no Facebook. Antes, conecte as suas
+
+5
+00:00:09,840 --> 00:00:14,359
+redes. O vídeo anterior mostra como
+
+6
+00:00:12,000 --> 00:00:15,399
+conectar o WhatsApp, o Instagram e o
+
+7
+00:00:14,359 --> 00:00:17,879
+Facebook.
+
+8
+00:00:15,399 --> 00:00:20,079
+No menu lateral, abra notícias e clique
+
+9
+00:00:17,879 --> 00:00:22,559
+em redes sociais. Desça até o cartão
+
+10
+00:00:20,079 --> 00:00:24,879
+estilo do card. Ele mostra o modelo em
+
+11
+00:00:22,559 --> 00:00:27,500
+uso com a prévia do feed e do story.
+
+12
+00:00:24,879 --> 00:00:29,399
+Para mudar, clique em trocar modelo.
+
+13
+00:00:27,500 --> 00:00:31,719
+Escolha entre rota, caixa alta,
+
+14
+00:00:29,399 --> 00:00:33,720
+especialista, destaque ou moldura. A
+
+15
+00:00:31,719 --> 00:00:36,560
+prévia muda na hora e o modelo já fica
+
+16
+00:00:33,720 --> 00:00:38,919
+salvo. Clique em pronto. Ao lado, o
+
+17
+00:00:36,560 --> 00:00:41,599
+cartão da IA mostra a IA conectada. É a
+
+18
+00:00:38,919 --> 00:00:44,119
+IA que escreve a descrição de cada post.
+
+19
+00:00:41,599 --> 00:00:46,959
+Sem a IA conectada, não sai a descrição
+
+20
+00:00:44,119 --> 00:00:49,279
+e a postagem automática fica desligada.
+
+21
+00:00:46,959 --> 00:00:51,400
+Agora, a postagem automática. Ligue a
+
+22
+00:00:49,279 --> 00:00:53,959
+chave e o que você publicar no portal
+
+23
+00:00:51,400 --> 00:00:56,400
+vai sozinho para as redes. Em onde
+
+24
+00:00:53,959 --> 00:00:59,000
+postar, marque Instagram feed, Instagram
+
+25
+00:00:56,400 --> 00:01:01,759
+story, Facebook post e WhatsApp grupo.
+
+26
+00:00:59,000 --> 00:01:04,239
+Tudo salva na hora. Notícias e artigos
+
+27
+00:01:01,759 --> 00:01:06,400
+vão para todas as redes marcadas. Já as
+
+28
+00:01:04,239 --> 00:01:08,800
+vagas de emprego saem sozinhas só nos
+
+29
+00:01:06,400 --> 00:01:10,639
+grupos de WhatsApp. Importante, a
+
+30
+00:01:08,800 --> 00:01:13,040
+postagem automática só posta o que for
+
+31
+00:01:10,639 --> 00:01:15,080
+publicado depois de ligar a chave.
+
+32
+00:01:13,040 --> 00:01:17,959
+O que já estava no ar, você posta com o
+
+33
+00:01:15,080 --> 00:01:20,400
+botão postar. Mais abaixo em publicados,
+
+34
+00:01:17,959 --> 00:01:22,800
+ficam três abas: notícias, artigos e
+
+35
+00:01:20,400 --> 00:01:25,319
+vagas, cada uma com a quantidade.
+
+36
+00:01:22,800 --> 00:01:27,319
+Em cada linha você vê o título, a data e
+
+37
+00:01:25,319 --> 00:01:29,279
+uma etiqueta para cada rede: Instagram
+
+38
+00:01:27,319 --> 00:01:32,239
+feed, Instagram story, Facebook e
+
+39
+00:01:29,279 --> 00:01:34,620
+WhatsApp. Não postado quer dizer que a
+
+40
+00:01:32,239 --> 00:01:36,779
+matéria ainda não foi para aquela rede.
+
+41
+00:01:34,620 --> 00:01:40,059
+Aguardando na fila e enviando agora são
+
+42
+00:01:36,779 --> 00:01:42,260
+postagens a caminho. Postado em verde,
+
+43
+00:01:40,059 --> 00:01:44,339
+mostra o dia e a hora em que saiu. No
+
+44
+00:01:42,260 --> 00:01:45,400
+WhatsApp, aparece em quantos grupos foi
+
+45
+00:01:44,339 --> 00:01:47,500
+enviado.
+
+46
+00:01:45,400 --> 00:01:49,419
+Fora do filtro e limite do dia, só
+
+47
+00:01:47,500 --> 00:01:51,500
+aparecem no WhatsApp. Nenhum grupo
+
+48
+00:01:49,419 --> 00:01:54,220
+aceita aquele item. Ou os grupos já
+
+49
+00:01:51,500 --> 00:01:56,900
+chegaram a 15 no dia. Para postar uma
+
+50
+00:01:54,220 --> 00:01:59,419
+matéria na hora, clique em postar.
+
+51
+00:01:56,900 --> 00:02:01,492
+Na janela onde postar, marque as redes
+
+52
+00:01:59,419 --> 00:02:03,732
+que você quer. rede que já recebeu a
+
+53
+00:02:01,492 --> 00:02:06,652
+matéria aparece apagada para não repetir
+
+54
+00:02:03,732 --> 00:02:09,692
+o post. Se marcar o WhatsApp, você pode
+
+55
+00:02:06,652 --> 00:02:11,892
+clicar em ajustar a foto. Arraste a foto
+
+56
+00:02:09,692 --> 00:02:13,972
+para escolher o que aparece, ajuste o
+
+57
+00:02:11,892 --> 00:02:15,192
+tamanho da foto e clique em usar este
+
+58
+00:02:13,972 --> 00:02:17,652
+recorte.
+
+59
+00:02:15,192 --> 00:02:19,732
+Agora clique em postar em três redes. O
+
+60
+00:02:17,652 --> 00:02:22,412
+número do botão muda conforme as redes
+
+61
+00:02:19,732 --> 00:02:24,612
+que você marcou. Pronto, a postagem
+
+62
+00:02:22,412 --> 00:02:26,492
+entra na fila e sai em instantes. A
+
+63
+00:02:24,612 --> 00:02:28,692
+etiqueta de cada rede vai mudando
+
+64
+00:02:26,492 --> 00:02:31,132
+sozinha até virar postado.
+
+65
+00:02:28,692 --> 00:02:33,252
+Quer postar várias de uma vez? Primeiro,
+
+66
+00:02:31,132 --> 00:02:35,892
+use o filtro ao lado e escolha ainda não
+
+67
+00:02:33,252 --> 00:02:38,852
+postadas. Assim, a lista mostra só o que
+
+68
+00:02:35,892 --> 00:02:41,012
+falta. Agora, marque a caixinha de cada
+
+69
+00:02:38,852 --> 00:02:43,532
+matéria que você quer postar ou clique
+
+70
+00:02:41,012 --> 00:02:45,452
+em marcar todas desta página.
+
+71
+00:02:43,532 --> 00:02:48,252
+A barra embaixo mostra quantas estão
+
+72
+00:02:45,452 --> 00:02:51,052
+marcadas. Dá para marcar até 20 por vez.
+
+73
+00:02:48,252 --> 00:02:53,372
+Clique em postar marcadas. Na janela
+
+74
+00:02:51,052 --> 00:02:55,812
+onde postar, deixe marcado o Instagram
+
+75
+00:02:53,372 --> 00:02:58,052
+feed, o Instagram story ou o Facebook.
+
+76
+00:02:55,812 --> 00:03:00,932
+Cada rede mostra quantos posts já usou
+
+77
+00:02:58,052 --> 00:03:02,972
+hoje e quantos ainda cabem. Para mandar
+
+78
+00:03:00,932 --> 00:03:05,012
+cada matéria para uma rede diferente,
+
+79
+00:03:02,972 --> 00:03:08,252
+clique em escolher a rede de cada
+
+80
+00:03:05,012 --> 00:03:10,852
+notícia. Marque uma por uma. Cada rede
+
+81
+00:03:08,252 --> 00:03:12,932
+recebe até 30 posts por dia. Se você
+
+82
+00:03:10,852 --> 00:03:15,692
+passar disso, um aviso em vermelho diz
+
+83
+00:03:12,932 --> 00:03:17,972
+quantos tirar. Tudo certo? Clique em
+
+84
+00:03:15,692 --> 00:03:20,772
+postar agora. As matérias entram na fila
+
+85
+00:03:17,972 --> 00:03:23,132
+e vão saindo sozinhas. O WhatsApp não
+
+86
+00:03:20,772 --> 00:03:25,412
+aparece nessa janela porque a postagem
+
+87
+00:03:23,132 --> 00:03:26,972
+automática já manda cada matéria para os
+
+88
+00:03:25,412 --> 00:03:29,212
+grupos certos.
+
+89
+00:03:26,972 --> 00:03:30,932
+Na aba vagas, clique em postar para
+
+90
+00:03:29,212 --> 00:03:33,612
+mandar a vaga para o Instagram, o
+
+91
+00:03:30,932 --> 00:03:35,652
+Facebook e os grupos de WhatsApp. No
+
+92
+00:03:33,612 --> 00:03:36,972
+Instagram e no Facebook, ela só sai
+
+93
+00:03:35,652 --> 00:03:39,012
+quando você clica.
+
+94
+00:03:36,972 --> 00:03:41,572
+Se um envio falhar, a etiqueta fica
+
+95
+00:03:39,012 --> 00:03:44,172
+vermelha com não enviado. Clique nela
+
+96
+00:03:41,572 --> 00:03:46,492
+para ver o motivo. Depois, clique em
+
+97
+00:03:44,172 --> 00:03:48,692
+agendar para amanhã. O portal manda de
+
+98
+00:03:46,492 --> 00:03:51,092
+novo às 8 horas da manhã.
+
+99
+00:03:48,692 --> 00:03:53,572
+Se o motivo for o limite do dia, espere.
+
+100
+00:03:51,092 --> 00:03:55,252
+A rede já recebeu o máximo de posts.
+
+101
+00:03:53,572 --> 00:03:58,012
+Agende para o dia seguinte da mesma
+
+102
+00:03:55,252 --> 00:04:00,532
+forma. Se o motivo pedir para reconectar
+
+103
+00:03:58,012 --> 00:04:03,664
+uma rede, volte ao cartão dela, clique
+
+104
+00:04:00,532 --> 00:04:05,984
+em conectar e refaça a conexão. Pronto!
+
+105
+00:04:03,664 --> 00:04:08,184
+Agora o seu portal divulga cada notícia
+
+106
+00:04:05,984 --> 00:04:10,824
+e artigo nas suas redes, sem você copiar
+
+107
+00:04:08,184 --> 00:04:10,824
+e colar nada.
+

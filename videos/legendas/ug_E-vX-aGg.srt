@@ -1,0 +1,172 @@
+1
+00:00:00,140 --> 00:00:04,820
+Em minhas comissões, você vê cada valor
+
+2
+00:00:02,500 --> 00:00:07,659
+que ganhou pelo seu link, as vendas e os
+
+3
+00:00:04,820 --> 00:00:10,380
+residuais das renovações. No painel do
+
+4
+00:00:07,659 --> 00:00:12,000
+parceiro, clique em minhas comissões, no
+
+5
+00:00:10,380 --> 00:00:14,300
+grupo minhas vendas.
+
+6
+00:00:12,000 --> 00:00:16,540
+Os quadros do topo mostram o total a
+
+7
+00:00:14,300 --> 00:00:18,780
+receber, o total recebido e quantos
+
+8
+00:00:16,540 --> 00:00:20,860
+lançamentos você tem. Ainda sem
+
+9
+00:00:18,780 --> 00:00:23,799
+comissões, assim que uma venda pelo seu
+
+10
+00:00:20,860 --> 00:00:26,379
+link for aprovada, ela aparece aqui.
+
+11
+00:00:23,799 --> 00:00:28,219
+Use os filtros. Em tipo, escolha venda,
+
+12
+00:00:26,379 --> 00:00:29,899
+que é a contratação do cliente, ou
+
+13
+00:00:28,219 --> 00:00:31,420
+residual, que é a comissão de cada
+
+14
+00:00:29,899 --> 00:00:33,779
+renovação.
+
+15
+00:00:31,420 --> 00:00:36,220
+Em status, escolha pendente, para o que
+
+16
+00:00:33,779 --> 00:00:37,740
+você ainda vai receber, ou recebido,
+
+17
+00:00:36,220 --> 00:00:39,979
+para o que já foi pago.
+
+18
+00:00:37,740 --> 00:00:42,900
+Em de e até, escolha o período. Para ver
+
+19
+00:00:39,979 --> 00:00:45,220
+tudo de novo, clique em limpar filtros.
+
+20
+00:00:42,900 --> 00:00:46,720
+Cada linha da tabela mostra a data, o
+
+21
+00:00:45,220 --> 00:00:48,880
+cliente e o tipo.
+
+22
+00:00:46,720 --> 00:00:50,639
+Depois vem a base, que é o valor pago
+
+23
+00:00:48,880 --> 00:00:53,599
+pelo cliente, o percentual da sua
+
+24
+00:00:50,639 --> 00:00:55,919
+comissão e o valor que é seu. Assim você
+
+25
+00:00:53,599 --> 00:00:57,200
+confere, conta por conta, o que caiu na
+
+26
+00:00:55,919 --> 00:00:59,680
+sua carteira.
+
+27
+00:00:57,200 --> 00:01:02,159
+Com o repasse automático ligado, aparece
+
+28
+00:00:59,680 --> 00:01:04,720
+repasse Asaas e a data em que o dinheiro
+
+29
+00:01:02,159 --> 00:01:07,160
+cai. No pix, ele cai logo depois do
+
+30
+00:01:04,720 --> 00:01:08,239
+pagamento. No cartão, cerca de 30 dias
+
+31
+00:01:07,160 --> 00:01:10,639
+depois.
+
+32
+00:01:08,239 --> 00:01:13,000
+Quando o portal paga por fora, aparece a
+
+33
+00:01:10,639 --> 00:01:15,319
+forma como pago por pix ou pago por
+
+34
+00:01:13,000 --> 00:01:17,959
+transferência. Se houver comprovante,
+
+35
+00:01:15,319 --> 00:01:20,160
+clique em ver comprovante. No pé da
+
+36
+00:01:17,959 --> 00:01:22,279
+tabela, você vê quantos lançamentos
+
+37
+00:01:20,160 --> 00:01:24,239
+estão aparecendo do total.
+
+38
+00:01:22,279 --> 00:01:26,599
+Para receber direto na sua conta,
+
+39
+00:01:24,239 --> 00:01:29,760
+informe a carteira do Asaas em perfil.
+
+40
+00:01:26,599 --> 00:01:32,080
+Temos um vídeo só sobre isso. Pronto!
+
+41
+00:01:29,760 --> 00:01:34,239
+Agora você acompanha cada comissão, sabe
+
+42
+00:01:32,080 --> 00:01:36,959
+quando o dinheiro cai e confere tudo sem
+
+43
+00:01:34,239 --> 00:01:36,959
+precisar perguntar.
+

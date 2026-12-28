@@ -1,0 +1,372 @@
+1
+00:00:00,079 --> 00:00:04,480
+Em listar empresas, você acompanha todas
+
+2
+00:00:02,559 --> 00:00:07,119
+as empresas do guia comercial do seu
+
+3
+00:00:04,480 --> 00:00:09,960
+portal e ajusta qualquer detalhe da
+
+4
+00:00:07,119 --> 00:00:12,640
+página de cada uma. Neste vídeo, a lista
+
+5
+00:00:09,960 --> 00:00:14,600
+abarca o status e o plano. No próximo, a
+
+6
+00:00:12,640 --> 00:00:17,079
+ficha completa da empresa, campo por
+
+7
+00:00:14,600 --> 00:00:19,840
+campo. No menu lateral, abra a guia
+
+8
+00:00:17,079 --> 00:00:22,000
+comercial e clique em listar empresas.
+
+9
+00:00:19,840 --> 00:00:23,920
+No topo, fica o aviso amarelo.
+
+10
+00:00:22,000 --> 00:00:26,680
+Você não precisa cadastrar a empresa por
+
+11
+00:00:23,920 --> 00:00:28,959
+aqui. O próprio dono da empresa faz o
+
+12
+00:00:26,680 --> 00:00:31,280
+cadastro gratuito pelo portal, com conta
+
+13
+00:00:28,959 --> 00:00:33,919
+e acesso dele. Depois, ele mesmo
+
+14
+00:00:31,280 --> 00:00:35,720
+atualiza fotos, horário e contato.
+
+15
+00:00:33,919 --> 00:00:38,439
+Para convidar a empresa, clique em
+
+16
+00:00:35,720 --> 00:00:40,200
+copiar link ou em enviar no WhatsApp.
+
+17
+00:00:38,439 --> 00:00:43,000
+Para esconder o aviso, clique em
+
+18
+00:00:40,200 --> 00:00:45,240
+entendi, não mostrar de novo. O botão
+
+19
+00:00:43,000 --> 00:00:47,599
+cadastrar empresa fica para quando você
+
+20
+00:00:45,240 --> 00:00:49,720
+faz no lugar do cliente. Por exemplo,
+
+21
+00:00:47,599 --> 00:00:52,599
+quando ele não sabe usar ou pagou por
+
+22
+00:00:49,720 --> 00:00:54,919
+fora. Ao lado, importar do Google Maps
+
+23
+00:00:52,599 --> 00:00:57,279
+traz muitas empresas de uma vez, para o
+
+24
+00:00:54,919 --> 00:01:00,400
+portal não começar vazio. Temos um vídeo
+
+25
+00:00:57,279 --> 00:01:02,200
+só sobre ele. Agora, a lista. Em todos
+
+26
+00:01:00,400 --> 00:01:04,360
+os status, veja só as empresas
+
+27
+00:01:02,200 --> 00:01:07,199
+pendentes, ativas, inativas, banidas ou
+
+28
+00:01:04,360 --> 00:01:09,599
+reprovadas. Em todas as categorias,
+
+29
+00:01:07,199 --> 00:01:12,319
+escolha uma categoria. Dá para digitar o
+
+30
+00:01:09,599 --> 00:01:14,720
+nome para achar mais rápido. A busca
+
+31
+00:01:12,319 --> 00:01:16,919
+acha a empresa pelo nome ou pelo e-mail.
+
+32
+00:01:14,720 --> 00:01:19,680
+Cole o e-mail de um cliente e clique em
+
+33
+00:01:16,919 --> 00:01:22,160
+buscar. Ela procura no e-mail de contato
+
+34
+00:01:19,680 --> 00:01:24,480
+da empresa, no e-mail de login do dono e
+
+35
+00:01:22,160 --> 00:01:26,800
+no e-mail da ficha do cliente.
+
+36
+00:01:24,480 --> 00:01:28,959
+Ao lado, aparece o total de empresas. A
+
+37
+00:01:26,800 --> 00:01:31,559
+lista mostra 20 por página, com os
+
+38
+00:01:28,959 --> 00:01:33,599
+botões anterior e próxima no fim. Cada
+
+39
+00:01:31,559 --> 00:01:35,319
+linha mostra a logo, o nome, a estrela
+
+40
+00:01:33,599 --> 00:01:37,720
+de destaque, a categoria e a
+
+41
+00:01:35,319 --> 00:01:38,599
+subcategoria, a cidade, o plano e o
+
+42
+00:01:37,720 --> 00:01:41,000
+contato.
+
+43
+00:01:38,599 --> 00:01:43,120
+Na coluna plano, aparece o nome do plano
+
+44
+00:01:41,000 --> 00:01:45,639
+da empresa. Quem não tem plano, aparece
+
+45
+00:01:43,120 --> 00:01:47,839
+como sem plano. O status você muda
+
+46
+00:01:45,639 --> 00:01:50,000
+direto na lista. Pendente, ativo,
+
+47
+00:01:47,839 --> 00:01:52,639
+inativo, banido ou reprovado. Só as
+
+48
+00:01:50,000 --> 00:01:55,360
+empresas ativas aparecem no site. Nos
+
+49
+00:01:52,639 --> 00:01:57,160
+ícones da direita, o lápis edita, a seta
+
+50
+00:01:55,360 --> 00:01:59,639
+abre a página no portal e a lixeira
+
+51
+00:01:57,160 --> 00:02:02,492
+exclui, depois de você confirmar.
+
+52
+00:01:59,639 --> 00:02:04,692
+Agora o plano. na linha da empresa ou no
+
+53
+00:02:02,492 --> 00:02:06,932
+lápis para abrir a ficha. Em
+
+54
+00:02:04,692 --> 00:02:09,612
+classificação, ao lado da categoria e da
+
+55
+00:02:06,932 --> 00:02:11,172
+subcategoria, fica o campo plano. Ele
+
+56
+00:02:09,612 --> 00:02:13,932
+define o que o site mostra desta
+
+57
+00:02:11,172 --> 00:02:16,532
+empresa. A primeira opção é cortesia do
+
+58
+00:02:13,932 --> 00:02:18,292
+portal, todos os itens. O site mostra
+
+59
+00:02:16,532 --> 00:02:20,212
+tudo o que você preencher sem
+
+60
+00:02:18,292 --> 00:02:22,492
+contratação e sem fatura.
+
+61
+00:02:20,212 --> 00:02:25,252
+As outras opções são os planos do guia,
+
+62
+00:02:22,492 --> 00:02:27,132
+os mesmos de meus planos. Escolhendo um
+
+63
+00:02:25,252 --> 00:02:29,892
+deles, a empresa passa a seguir esse
+
+64
+00:02:27,132 --> 00:02:32,452
+plano. Se o plano for pago, aparece um
+
+65
+00:02:29,892 --> 00:02:34,812
+aviso. Ao salvar, a contratação é
+
+66
+00:02:32,452 --> 00:02:37,332
+registrada para o cliente desta empresa.
+
+67
+00:02:34,812 --> 00:02:39,732
+Ela já começa ativa e a fatura fica em
+
+68
+00:02:37,332 --> 00:02:41,012
+aberto no financeiro até você confirmar
+
+69
+00:02:39,732 --> 00:02:43,052
+o pagamento.
+
+70
+00:02:41,012 --> 00:02:45,852
+Depois de salvar, o link ver em meus
+
+71
+00:02:43,052 --> 00:02:48,292
+clientes leva direto para a contratação.
+
+72
+00:02:45,852 --> 00:02:50,372
+No plano grátis, não há contratação. E
+
+73
+00:02:48,292 --> 00:02:52,252
+se você trocar de plano depois, a
+
+74
+00:02:50,372 --> 00:02:54,452
+contratação anterior e as faturas
+
+75
+00:02:52,252 --> 00:02:56,932
+abertas dela são canceladas.
+
+76
+00:02:54,452 --> 00:02:59,172
+Atenção, empresa no plano grátis mostra
+
+77
+00:02:56,932 --> 00:03:01,652
+só a ficha básica no site. O aviso
+
+78
+00:02:59,172 --> 00:03:04,012
+amarelo no topo da ficha lembra isso.
+
+79
+00:03:01,652 --> 00:03:05,892
+Por isso, a ficha dela fica mais curta.
+
+80
+00:03:04,012 --> 00:03:08,412
+Nome, descrição, classificação,
+
+81
+00:03:05,892 --> 00:03:11,892
+localização, logo, horários e o acesso
+
+82
+00:03:08,412 --> 00:03:13,692
+do cliente. Capa, contatos, galeria e os
+
+83
+00:03:11,892 --> 00:03:15,532
+demais itens aparecem quando a empresa
+
+84
+00:03:13,692 --> 00:03:17,412
+contratar um plano pago.
+
+85
+00:03:15,532 --> 00:03:20,052
+E quando você der acesso à área do
+
+86
+00:03:17,412 --> 00:03:22,892
+cliente, o dono da empresa já entra no
+
+87
+00:03:20,052 --> 00:03:24,772
+plano que você escolheu aqui. Terminou?
+
+88
+00:03:22,892 --> 00:03:27,032
+Clique em salvar alterações no fim da
+
+89
+00:03:24,772 --> 00:03:30,072
+página. Aparece a mensagem empresa
+
+90
+00:03:27,032 --> 00:03:32,472
+salva. Pronto. Agora você acha qualquer
+
+91
+00:03:30,072 --> 00:03:34,592
+empresa pelo nome ou pelo e-mail e deixa
+
+92
+00:03:32,472 --> 00:03:37,792
+cada uma no plano certo. No próximo
+
+93
+00:03:34,592 --> 00:03:37,792
+vídeo, a ficha completa.
+

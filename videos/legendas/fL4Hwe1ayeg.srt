@@ -1,0 +1,348 @@
+1
+00:00:00,119 --> 00:00:04,840
+O cardápio digital transforma a página
+
+2
+00:00:02,200 --> 00:00:07,679
+de um restaurante, bar ou lanchonete num
+
+3
+00:00:04,840 --> 00:00:10,039
+cardápio completo, com fotos, preços e
+
+4
+00:00:07,679 --> 00:00:12,199
+pedido pelo celular. Ele aparece para as
+
+5
+00:00:10,039 --> 00:00:14,239
+empresas cuja categoria tem a opção
+
+6
+00:00:12,199 --> 00:00:15,300
+cardápio marcada em gerenciar
+
+7
+00:00:14,239 --> 00:00:17,840
+categorias.
+
+8
+00:00:15,300 --> 00:00:20,079
+No plano grátis, ele não aparece. No
+
+9
+00:00:17,840 --> 00:00:22,879
+menu lateral, abra a guia comercial e
+
+10
+00:00:20,079 --> 00:00:25,319
+listar empresas e entre na empresa.
+
+11
+00:00:22,879 --> 00:00:27,399
+Desça até conteúdo da ficha e no quadro
+
+12
+00:00:25,319 --> 00:00:29,479
+cardápio, clique em gerenciar. O
+
+13
+00:00:27,399 --> 00:00:32,040
+formulário da empresa é salvo antes de
+
+14
+00:00:29,479 --> 00:00:35,080
+sair. Na ficha também existe o cardápio
+
+15
+00:00:32,040 --> 00:00:37,159
+simples, só com um link ou um PDF. Com
+
+16
+00:00:35,080 --> 00:00:39,159
+pratos cadastrados, o portal mostra o
+
+17
+00:00:37,159 --> 00:00:41,720
+cardápio digital no lugar.
+
+18
+00:00:39,159 --> 00:00:43,799
+No topo ficam os botões do cardápio.
+
+19
+00:00:41,720 --> 00:00:45,959
+Fazer meu pedido leva o cliente para o
+
+20
+00:00:43,799 --> 00:00:48,360
+delivery da loja. Chamar no WhatsApp
+
+21
+00:00:45,959 --> 00:00:50,919
+abre a conversa com a empresa. Cada
+
+22
+00:00:48,360 --> 00:00:53,000
+chave mostra ligado ou desligado. Se o
+
+23
+00:00:50,919 --> 00:00:55,639
+restaurante usa o cardápio só nas mesas,
+
+24
+00:00:53,000 --> 00:00:58,200
+desligue as duas. O cliente vê os pratos
+
+25
+00:00:55,639 --> 00:01:00,560
+sem botão de pedido. Em aparência do
+
+26
+00:00:58,200 --> 00:01:02,759
+cardápio, escolha claro ou escuro. A
+
+27
+00:01:00,560 --> 00:01:05,839
+opção escolhida fica marcada como em
+
+28
+00:01:02,759 --> 00:01:07,800
+uso. Ao lado fica o QR code do cardápio.
+
+29
+00:01:05,839 --> 00:01:10,839
+Em tamanho da placa, escolha onde ele
+
+30
+00:01:07,800 --> 00:01:13,440
+vai ficar. A quatro para parede, a cinco
+
+31
+00:01:10,839 --> 00:01:15,400
+para balcão, a seis para mesa ou adesivo
+
+32
+00:01:13,440 --> 00:01:18,080
+de 10 por 10 cm.
+
+33
+00:01:15,400 --> 00:01:20,400
+Clique em gerar QR code para imprimir ou
+
+34
+00:01:18,080 --> 00:01:23,040
+use baixar imagem e copiar link para
+
+35
+00:01:20,400 --> 00:01:24,800
+mandar no WhatsApp e nas redes sociais.
+
+36
+00:01:23,040 --> 00:01:26,639
+Logo abaixo vem o quadro monte seu
+
+37
+00:01:24,800 --> 00:01:28,919
+cardápio em poucos minutos.
+
+38
+00:01:26,639 --> 00:01:31,040
+Com a conta do chat GPT conectada, o
+
+39
+00:01:28,919 --> 00:01:33,519
+botão criar com IA lê o cardápio e
+
+40
+00:01:31,040 --> 00:01:35,839
+digita tudo. Temos um vídeo só sobre o
+
+41
+00:01:33,519 --> 00:01:36,680
+cardápio com IA aqui. Vamos montar a
+
+42
+00:01:35,839 --> 00:01:39,000
+mão.
+
+43
+00:01:36,680 --> 00:01:41,519
+O cardápio é organizado em seções como
+
+44
+00:01:39,000 --> 00:01:43,839
+entradas, pratos, sobremesas e bebidas.
+
+45
+00:01:41,519 --> 00:01:46,720
+Clique em nova seção, digite o nome e
+
+46
+00:01:43,839 --> 00:01:49,480
+clique em criar. Cada seção mostra se
+
+47
+00:01:46,720 --> 00:01:51,879
+está publicado ou despublicado e quantos
+
+48
+00:01:49,480 --> 00:01:54,480
+pratos estão publicados. Clique no selo
+
+49
+00:01:51,879 --> 00:01:57,000
+para tirar do ar ou publicar de novo. As
+
+50
+00:01:54,480 --> 00:01:59,239
+setas mudam a ordem das seções. O lápis
+
+51
+00:01:57,000 --> 00:02:01,792
+renomeia e a lixeira exclui a seção
+
+52
+00:01:59,239 --> 00:02:04,152
+junto com pratos dela. Para colocar um
+
+53
+00:02:01,792 --> 00:02:06,472
+prato, clique em adicionar prato no fim
+
+54
+00:02:04,152 --> 00:02:09,072
+da seção. Clique em adicionar foto e
+
+55
+00:02:06,472 --> 00:02:10,032
+escolha a imagem em JPG ou PNG até 10
+
+56
+00:02:09,072 --> 00:02:12,632
+megas.
+
+57
+00:02:10,032 --> 00:02:14,192
+Abre a janela de recorte. Arraste os
+
+58
+00:02:12,632 --> 00:02:17,112
+cantos para escolher a parte que vai
+
+59
+00:02:14,192 --> 00:02:18,952
+aparecer e clique em usar esta foto.
+
+60
+00:02:17,112 --> 00:02:21,552
+Depois escreva o nome do prato e a
+
+61
+00:02:18,952 --> 00:02:22,792
+descrição com os ingredientes ou o modo
+
+62
+00:02:21,552 --> 00:02:24,912
+de preparo.
+
+63
+00:02:22,792 --> 00:02:27,352
+Informe o preço. Para uma promoção,
+
+64
+00:02:24,912 --> 00:02:29,792
+preencha também o preço promocional. No
+
+65
+00:02:27,352 --> 00:02:32,592
+site, o preço antigo aparece riscado ao
+
+66
+00:02:29,792 --> 00:02:34,912
+lado do novo. Por fim, as tags, mais
+
+67
+00:02:32,592 --> 00:02:36,872
+pedido, novidade, veg e recomendado.
+
+68
+00:02:34,912 --> 00:02:39,952
+Elas viram selos coloridos no prato.
+
+69
+00:02:36,872 --> 00:02:42,112
+Clique em salvar prato. Pronto, o prato
+
+70
+00:02:39,952 --> 00:02:44,152
+já está na seção. Cada prato também tem
+
+71
+00:02:42,112 --> 00:02:45,772
+o selo de publicação, o lápis para
+
+72
+00:02:44,152 --> 00:02:47,972
+editar e a lixeira.
+
+73
+00:02:45,772 --> 00:02:50,412
+No site, a página da empresa ganha a aba
+
+74
+00:02:47,972 --> 00:02:52,972
+cardápio e o bloco cardápio digital com
+
+75
+00:02:50,412 --> 00:02:55,532
+o número de seções e de itens e o botão
+
+76
+00:02:52,972 --> 00:02:57,972
+ver cardápio completo. O cardápio abre
+
+77
+00:02:55,532 --> 00:03:00,392
+com as seções e cada prato aparece com
+
+78
+00:02:57,972 --> 00:03:02,892
+foto, descrição, preço e selos.
+
+79
+00:03:00,392 --> 00:03:04,812
+E no rodapé ficam os botões fazer meu
+
+80
+00:03:02,892 --> 00:03:07,292
+pedido e chamar no WhatsApp, se você
+
+81
+00:03:04,812 --> 00:03:09,172
+deixou ligados no painel. A própria
+
+82
+00:03:07,292 --> 00:03:11,852
+empresa também monta o cardápio pela
+
+83
+00:03:09,172 --> 00:03:14,532
+área dela. Para isso, temos um vídeo só
+
+84
+00:03:11,852 --> 00:03:17,172
+para empresas. Pronto, com fotos
+
+85
+00:03:14,532 --> 00:03:19,012
+bonitas, preços certos e o QR code nas
+
+86
+00:03:17,172 --> 00:03:22,292
+mesas, o cardápio do seu cliente
+
+87
+00:03:19,012 --> 00:03:22,292
+trabalha por ele o dia inteiro.
+

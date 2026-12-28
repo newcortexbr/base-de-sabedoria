@@ -1,0 +1,296 @@
+1
+00:00:00,180 --> 00:00:04,820
+Cursos Gratuitos reúne no seu portal os
+
+2
+00:00:02,660 --> 00:00:07,619
+cursos de graça da região com o prazo de
+
+3
+00:00:04,820 --> 00:00:09,659
+inscrição e o link para se inscrever. Se
+
+4
+00:00:07,619 --> 00:00:11,859
+o menu não aparecer, ligue o módulo
+
+5
+00:00:09,659 --> 00:00:14,220
+Cursos Gratuitos em configurações,
+
+6
+00:00:11,859 --> 00:00:15,399
+módulos do portal e clique em salvar
+
+7
+00:00:14,220 --> 00:00:17,979
+módulos.
+
+8
+00:00:15,399 --> 00:00:20,540
+No menu lateral, abra Cursos Gratuitos e
+
+9
+00:00:17,979 --> 00:00:23,219
+clique em Cursos. Os quadros mostram os
+
+10
+00:00:20,540 --> 00:00:25,340
+publicados, os com inscrição aberta, os
+
+11
+00:00:23,219 --> 00:00:26,299
+que fecham esta semana e os rascunhos da
+
+12
+00:00:25,340 --> 00:00:28,899
+IA.
+
+13
+00:00:26,299 --> 00:00:31,260
+Para cadastrar, clique em novo curso.
+
+14
+00:00:28,899 --> 00:00:33,740
+São cinco etapas rápidas e dá para
+
+15
+00:00:31,260 --> 00:00:35,819
+salvar como rascunho a qualquer momento.
+
+16
+00:00:33,740 --> 00:00:38,340
+Em o curso, preenche o título e a
+
+17
+00:00:35,819 --> 00:00:40,040
+instituição, como Informática Básica do
+
+18
+00:00:38,340 --> 00:00:42,000
+SENAI de Vila Velha.
+
+19
+00:00:40,040 --> 00:00:44,479
+Em categoria, escolha na lista. Não
+
+20
+00:00:42,000 --> 00:00:46,919
+achou? Clique em criar nova categoria,
+
+21
+00:00:44,479 --> 00:00:49,279
+ali mesmo. Escolha a modalidade,
+
+22
+00:00:46,919 --> 00:00:51,500
+presencial, online ou híbrido. Curso
+
+23
+00:00:49,279 --> 00:00:53,919
+online pula a etapa do local.
+
+24
+00:00:51,500 --> 00:00:56,240
+Clique em continuar. Em aulas, coloque a
+
+25
+00:00:53,919 --> 00:00:58,919
+carga horária, só o número e escolha o
+
+26
+00:00:56,240 --> 00:01:01,200
+turno. Se quiser, preencha o início e o
+
+27
+00:00:58,919 --> 00:01:02,919
+fim das aulas, a descrição, o que você
+
+28
+00:01:01,200 --> 00:01:04,239
+vai aprender, para quem é e o
+
+29
+00:01:02,919 --> 00:01:06,720
+certificado.
+
+30
+00:01:04,239 --> 00:01:09,120
+Em requisitos e público e o que você vai
+
+31
+00:01:06,720 --> 00:01:11,760
+aprender, escreva um item por linha.
+
+32
+00:01:09,120 --> 00:01:14,080
+Cada linha vira um item na página. Em
+
+33
+00:01:11,760 --> 00:01:16,360
+inscrições, desmarque inscrições sempre
+
+34
+00:01:14,080 --> 00:01:18,120
+abertas para informar as datas em abrem
+
+35
+00:01:16,360 --> 00:01:20,279
+em e fecham em.
+
+36
+00:01:18,120 --> 00:01:22,319
+Essas datas mudam o selo sozinhas.
+
+37
+00:01:20,279 --> 00:01:25,199
+Inscrições abertas, últimos dias,
+
+38
+00:01:22,319 --> 00:01:28,120
+inscrições em breve ou encerradas. Cole
+
+39
+00:01:25,199 --> 00:01:29,879
+o link de inscrição. Sem link, escreva
+
+40
+00:01:28,120 --> 00:01:31,519
+em como se inscrever, por exemplo, na
+
+41
+00:01:29,879 --> 00:01:34,080
+secretaria da escola.
+
+42
+00:01:31,519 --> 00:01:36,040
+Se quiser, preencha as vagas, o custo e
+
+43
+00:01:34,080 --> 00:01:38,879
+a fonte, que mostra de onde veio a
+
+44
+00:01:36,040 --> 00:01:41,080
+informação. Em local, digite o CEP e o
+
+45
+00:01:38,879 --> 00:01:42,000
+endereço se preenche sozinho. Complete o
+
+46
+00:01:41,080 --> 00:01:44,000
+número.
+
+47
+00:01:42,000 --> 00:01:46,599
+Em capa e revisão, envie a imagem de
+
+48
+00:01:44,000 --> 00:01:49,199
+capa. É opcional. Sem ela, o cartão usa
+
+49
+00:01:46,599 --> 00:01:52,599
+o ícone e a cor da categoria. O tamanho
+
+50
+00:01:49,199 --> 00:01:55,080
+ideal é 1200 por 675
+
+51
+00:01:52,599 --> 00:01:57,800
+pixels. Foto em outro formato é cortada
+
+52
+00:01:55,080 --> 00:02:00,452
+no centro. Embaixo, confira o resumo de
+
+53
+00:01:57,800 --> 00:02:03,732
+cada etapa. O botão editar direto para
+
+54
+00:02:00,452 --> 00:02:05,612
+ela. Clique em publicar curso. Pronto, o
+
+55
+00:02:03,732 --> 00:02:08,292
+curso aparece na página de cursos do
+
+56
+00:02:05,612 --> 00:02:10,292
+portal. Na lista, use a busca e os
+
+57
+00:02:08,292 --> 00:02:12,492
+filtros de status, inscrições e
+
+58
+00:02:10,292 --> 00:02:14,292
+categoria para achar um curso.
+
+59
+00:02:12,492 --> 00:02:16,852
+Os botões de cada linha publicam ou
+
+60
+00:02:14,292 --> 00:02:19,772
+tiram do site, editam, abrem no site e
+
+61
+00:02:16,852 --> 00:02:21,492
+apagam o curso. Apagar remove de verdade
+
+62
+00:02:19,772 --> 00:02:23,812
+e não dá para desfazer. Para só
+
+63
+00:02:21,492 --> 00:02:26,292
+esconder, use tirar do site.
+
+64
+00:02:23,812 --> 00:02:27,932
+No site, a página cursos gratuitos
+
+65
+00:02:26,292 --> 00:02:30,772
+mostra os cursos com a busca e os
+
+66
+00:02:27,932 --> 00:02:33,132
+filtros de categoria e modalidade. Na
+
+67
+00:02:30,772 --> 00:02:35,412
+página do curso, o visitante vê quanto
+
+68
+00:02:33,132 --> 00:02:37,172
+tempo falta e clica em inscrever-se no
+
+69
+00:02:35,412 --> 00:02:39,372
+site da instituição.
+
+70
+00:02:37,172 --> 00:02:41,452
+Para página inicial, adicione o bloco
+
+71
+00:02:39,372 --> 00:02:45,092
+cursos gratuitos em configurações,
+
+72
+00:02:41,452 --> 00:02:46,972
+layout, tela início. Pronto. Seu portal
+
+73
+00:02:45,092 --> 00:02:49,972
+vira o lugar onde a cidade encontra a
+
+74
+00:02:46,972 --> 00:02:49,972
+qualificação de graça.
+

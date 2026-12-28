@@ -1,0 +1,256 @@
+1
+00:00:00,180 --> 00:00:04,659
+Com o cardápio com IA, você coloca o
+
+2
+00:00:02,420 --> 00:00:07,380
+cardápio do seu restaurante no portal em
+
+3
+00:00:04,659 --> 00:00:10,260
+poucos minutos. Você manda uma foto e a
+
+4
+00:00:07,380 --> 00:00:11,979
+inteligência artificial digita tudo. Ele
+
+5
+00:00:10,260 --> 00:00:14,380
+aparece quando a categoria da sua
+
+6
+00:00:11,979 --> 00:00:17,059
+empresa tem cardápio e o seu plano do
+
+7
+00:00:14,380 --> 00:00:19,579
+Guia inclui as páginas da empresa.
+
+8
+00:00:17,059 --> 00:00:21,819
+Na sua conta, clique em Guia Comercial e
+
+9
+00:00:19,579 --> 00:00:24,700
+desça até Páginas da sua empresa. No
+
+10
+00:00:21,819 --> 00:00:26,540
+quadro cardápio, clique em gerenciar. No
+
+11
+00:00:24,700 --> 00:00:29,180
+quadro monte seu cardápio em poucos
+
+12
+00:00:26,540 --> 00:00:31,180
+minutos, clique em criar com IA.
+
+13
+00:00:29,180 --> 00:00:33,419
+Mande o cardápio como for mais fácil,
+
+14
+00:00:31,180 --> 00:00:35,619
+foto do cardápio impresso, print do seu
+
+15
+00:00:33,419 --> 00:00:38,299
+site ou do iFood ou PDF. Clique em
+
+16
+00:00:35,619 --> 00:00:40,540
+escolher foto, print ou PDF. Cada
+
+17
+00:00:38,299 --> 00:00:43,240
+arquivo é uma parte e dá para mandar até
+
+18
+00:00:40,540 --> 00:00:46,000
+cinco. Use adicionar outra foto, print
+
+19
+00:00:43,240 --> 00:00:48,520
+ou PDF para as páginas seguintes. Clique
+
+20
+00:00:46,000 --> 00:00:50,880
+em ler cardápio com IA. A leitura leva
+
+21
+00:00:48,520 --> 00:00:53,299
+cerca de um minuto e a IA só copia o que
+
+22
+00:00:50,880 --> 00:00:55,439
+tiver escrito, sem inventar nada.
+
+23
+00:00:53,299 --> 00:00:57,959
+Se faltar alguma coisa, como um preço
+
+24
+00:00:55,439 --> 00:01:00,159
+que não aparece na foto, a tela pede.
+
+25
+00:00:57,959 --> 00:01:03,360
+Antes de continuar, verifique se está
+
+26
+00:01:00,159 --> 00:01:05,360
+correto. Prato sem preço, digite o preço
+
+27
+00:01:03,360 --> 00:01:07,480
+que falta ou marque para deixar
+
+28
+00:01:05,360 --> 00:01:09,720
+escondido por enquanto. Quando o texto
+
+29
+00:01:07,480 --> 00:01:12,279
+ou o preço só precisa de conferência,
+
+30
+00:01:09,720 --> 00:01:14,279
+clique em está certo. Quando todos
+
+31
+00:01:12,279 --> 00:01:17,040
+estiverem resolvidos, clique em
+
+32
+00:01:14,279 --> 00:01:18,319
+continuar. Agora vem fotos dos pratos,
+
+33
+00:01:17,040 --> 00:01:20,160
+que é opcional.
+
+34
+00:01:18,319 --> 00:01:22,519
+Se o cardápio tinha fotos, a IA já
+
+35
+00:01:20,160 --> 00:01:25,279
+recortou cada uma em fotos encontradas
+
+36
+00:01:22,519 --> 00:01:27,839
+no seu cardápio. Arraste cada foto até a
+
+37
+00:01:25,279 --> 00:01:29,279
+linha do prato ou toque na foto e depois
+
+38
+00:01:27,839 --> 00:01:31,519
+toque no item.
+
+39
+00:01:29,279 --> 00:01:34,000
+Prato sem foto, use o botão de upload na
+
+40
+00:01:31,519 --> 00:01:36,160
+linha dele e recorte a imagem. Itens sem
+
+41
+00:01:34,000 --> 00:01:38,879
+foto saem sem imagem e dá para colocar
+
+42
+00:01:36,160 --> 00:01:41,360
+depois. Para mudar um prato, clique na
+
+43
+00:01:38,879 --> 00:01:43,599
+linha. Troque o nome, a descrição ou o
+
+44
+00:01:41,360 --> 00:01:46,760
+preço, coloque um preço promocional e
+
+45
+00:01:43,599 --> 00:01:49,199
+marque tags como mais pedido. Depois,
+
+46
+00:01:46,760 --> 00:01:51,040
+clique em salvar. Repare que a lista já
+
+47
+00:01:49,199 --> 00:01:52,680
+mostra o cardápio do jeito que ele vai
+
+48
+00:01:51,040 --> 00:01:55,680
+aparecer no site.
+
+49
+00:01:52,680 --> 00:01:58,000
+Tudo certo? Clique em publicar cardápio.
+
+50
+00:01:55,680 --> 00:02:00,692
+Como você já tinha um cardápio, o o
+
+51
+00:01:58,000 --> 00:02:03,452
+pergunta o que fazer. Deixe marcado
+
+52
+00:02:00,692 --> 00:02:05,812
+ao que já tem e clique em publicar.
+
+53
+00:02:03,452 --> 00:02:08,651
+Pronto, aparece cardápio publicado.
+
+54
+00:02:05,812 --> 00:02:10,772
+Clique em ver cardápio. Os pratos novos
+
+55
+00:02:08,651 --> 00:02:13,192
+já estão no seu cardápio e você pode
+
+56
+00:02:10,772 --> 00:02:14,972
+editar cada um quando quiser.
+
+57
+00:02:13,192 --> 00:02:17,252
+No site, o cliente vê o cardápio
+
+58
+00:02:14,972 --> 00:02:19,612
+completo, com as seções, os selos e os
+
+59
+00:02:17,252 --> 00:02:22,012
+preços. E não esqueça do QR code do
+
+60
+00:02:19,612 --> 00:02:24,012
+cardápio, nessa mesma tela. Imprima e
+
+61
+00:02:22,012 --> 00:02:26,132
+cole nas mesas e no balcão.
+
+62
+00:02:24,012 --> 00:02:28,292
+Pronto, seu cardápio está no ar em
+
+63
+00:02:26,132 --> 00:02:30,452
+poucos minutos, sem digitar prato por
+
+64
+00:02:28,292 --> 00:02:30,452
+prato.
+

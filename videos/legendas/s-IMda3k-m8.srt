@@ -1,0 +1,300 @@
+1
+00:00:00,180 --> 00:00:04,619
+Uma loja quer aparecer em várias páginas
+
+2
+00:00:02,539 --> 00:00:07,539
+do portal ao mesmo tempo? Você não
+
+3
+00:00:04,619 --> 00:00:09,699
+precisa cadastrar o banner várias vezes.
+
+4
+00:00:07,539 --> 00:00:12,220
+Com o mesmo banner em várias páginas,
+
+5
+00:00:09,699 --> 00:00:15,000
+você envia a arte uma vez só e escolhe
+
+6
+00:00:12,220 --> 00:00:17,059
+todos os lugares onde ela vai aparecer.
+
+7
+00:00:15,000 --> 00:00:19,979
+No menu lateral, clique em banners
+
+8
+00:00:17,059 --> 00:00:21,739
+publicitários e depois em novo banner.
+
+9
+00:00:19,979 --> 00:00:24,219
+Preencha o título, envia a arte e
+
+10
+00:00:21,739 --> 00:00:25,500
+escolha a posição, como notícias, topo
+
+11
+00:00:24,219 --> 00:00:27,620
+da página.
+
+12
+00:00:25,500 --> 00:00:30,180
+Logo abaixo aparece o botão adicionar o
+
+13
+00:00:27,620 --> 00:00:32,020
+mesmo banner em outras páginas. Ele
+
+14
+00:00:30,180 --> 00:00:34,900
+mostra quantos lugares usam o mesmo
+
+15
+00:00:32,020 --> 00:00:37,500
+tamanho. Clique nele. A janela mostrar
+
+16
+00:00:34,900 --> 00:00:39,900
+este banner também lista só as páginas
+
+17
+00:00:37,500 --> 00:00:41,680
+em que a mesma arte serve, mesmo tamanho
+
+18
+00:00:39,900 --> 00:00:44,200
+e mesmo tipo de lugar.
+
+19
+00:00:41,680 --> 00:00:46,279
+Topo combina com topo, rodapé com rodapé
+
+20
+00:00:44,200 --> 00:00:49,080
+e lateral com lateral. Assim a arte
+
+21
+00:00:46,279 --> 00:00:51,159
+nunca fica cortada nem esticada. Marque
+
+22
+00:00:49,080 --> 00:00:53,599
+as páginas que o anunciante comprou,
+
+23
+00:00:51,159 --> 00:00:55,720
+como guia comercial, vagas de emprego e
+
+24
+00:00:53,599 --> 00:00:56,840
+classificados, ou clique em marcar
+
+25
+00:00:55,720 --> 00:00:59,279
+todas.
+
+26
+00:00:56,840 --> 00:01:01,479
+Embaixo, a janela confirma em quantos
+
+27
+00:00:59,279 --> 00:01:03,919
+lugares o banner vai aparecer. Clique em
+
+28
+00:01:01,479 --> 00:01:06,239
+confirmar. O botão agora mostra as
+
+29
+00:01:03,919 --> 00:01:07,919
+páginas escolhidas. Para mudar, é só
+
+30
+00:01:06,239 --> 00:01:10,279
+clicar nele de novo.
+
+31
+00:01:07,919 --> 00:01:12,360
+Repare no botão de salvar. Ele mudou
+
+32
+00:01:10,279 --> 00:01:15,480
+para salvar banner em quatro lugares.
+
+33
+00:01:12,360 --> 00:01:17,720
+Clique nele. Pronto. O portal cria um
+
+34
+00:01:15,480 --> 00:01:19,839
+banner para cada página, cada um com a
+
+35
+00:01:17,720 --> 00:01:22,199
+sua própria cópia da arte. Na lista,
+
+36
+00:01:19,839 --> 00:01:24,400
+cada página aparece numa linha. Se
+
+37
+00:01:22,199 --> 00:01:26,720
+alguma página falhar, a tela mostra o
+
+38
+00:01:24,400 --> 00:01:29,639
+que foi salvo e o que faltou. Salve de
+
+39
+00:01:26,720 --> 00:01:32,080
+novo e só as que faltaram são enviadas.
+
+40
+00:01:29,639 --> 00:01:34,360
+E as cópias ficam ligadas. Abra qualquer
+
+41
+00:01:32,080 --> 00:01:37,000
+uma delas em editar e clique no mesmo
+
+42
+00:01:34,360 --> 00:01:39,319
+botão. A janela já chega com as páginas
+
+43
+00:01:37,000 --> 00:01:40,639
+do banner marcadas. Cada uma mostra já
+
+44
+00:01:39,319 --> 00:01:42,879
+está aqui.
+
+45
+00:01:40,639 --> 00:01:45,080
+Marque uma página nova e ela aparece
+
+46
+00:01:42,879 --> 00:01:48,040
+como vai entrar. Desmarque uma e ela
+
+47
+00:01:45,080 --> 00:01:50,639
+fica vermelha com vai sair desta página.
+
+48
+00:01:48,040 --> 00:01:52,680
+Embaixo, a janela resume o que muda. Em
+
+49
+00:01:50,639 --> 00:01:54,720
+quantas páginas o banner entra, de
+
+50
+00:01:52,680 --> 00:01:57,760
+quantas sai e em quantos lugares vai
+
+51
+00:01:54,720 --> 00:02:00,612
+ficar. Confirme e o botão de salvar diz
+
+52
+00:01:57,760 --> 00:02:02,972
+exatamente o que vai acontecer, como e
+
+53
+00:02:00,612 --> 00:02:05,572
+copiar para mais uma página ou salvar e
+
+54
+00:02:02,972 --> 00:02:07,812
+tirar de uma página. Desmarcar apaga o
+
+55
+00:02:05,572 --> 00:02:09,212
+banner só daquela página, as outras
+
+56
+00:02:07,812 --> 00:02:11,852
+continuam no ar.
+
+57
+00:02:09,212 --> 00:02:13,892
+Atenção, trocar a arte, o link ou as
+
+58
+00:02:11,852 --> 00:02:16,532
+datas muda só a página que você abriu.
+
+59
+00:02:13,892 --> 00:02:18,612
+Cada página guarda os próprios dados. E
+
+60
+00:02:16,532 --> 00:02:21,292
+se você trocar a posição para uma página
+
+61
+00:02:18,612 --> 00:02:23,092
+que já tem uma cópia, a tela avisa.
+
+62
+00:02:21,292 --> 00:02:25,732
+Este banner já tem uma cópia nesta
+
+63
+00:02:23,092 --> 00:02:27,852
+página. Algumas posições não entram na
+
+64
+00:02:25,732 --> 00:02:30,092
+janela. A de dentro da matéria e o
+
+65
+00:02:27,852 --> 00:02:31,092
+outdoor da página inicial têm medida
+
+66
+00:02:30,092 --> 00:02:33,292
+única.
+
+67
+00:02:31,092 --> 00:02:35,132
+E as posições do ponto turístico e o
+
+68
+00:02:33,292 --> 00:02:37,852
+carrossel do roteiro também ficam de
+
+69
+00:02:35,132 --> 00:02:41,112
+fora, porque pedem a escolha do ponto ou
+
+70
+00:02:37,852 --> 00:02:43,272
+do roteiro. Esta função é só do painel.
+
+71
+00:02:41,112 --> 00:02:46,672
+Na área do cliente, cada banner comprado
+
+72
+00:02:43,272 --> 00:02:48,432
+vale para uma posição. Pronto. Agora uma
+
+73
+00:02:46,672 --> 00:02:50,512
+venda leva a marca do anunciante para
+
+74
+00:02:48,432 --> 00:02:52,752
+várias páginas com uma arte só e tudo
+
+75
+00:02:50,512 --> 00:02:52,752
+ligado.
+

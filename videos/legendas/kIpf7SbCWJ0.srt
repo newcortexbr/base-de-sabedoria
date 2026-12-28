@@ -1,0 +1,148 @@
+1
+00:00:00,119 --> 00:00:04,880
+Na tela segurança, você troca a senha da
+
+2
+00:00:02,480 --> 00:00:07,000
+sua conta quando quiser. E se esquecer a
+
+3
+00:00:04,880 --> 00:00:09,560
+senha, dá para criar outra na hora de
+
+4
+00:00:07,000 --> 00:00:11,800
+entrar. Na sua conta, clique em
+
+5
+00:00:09,560 --> 00:00:13,000
+segurança, no grupo minha conta, no menu
+
+6
+00:00:11,800 --> 00:00:15,199
+da esquerda.
+
+7
+00:00:13,000 --> 00:00:18,399
+No quadro senha, digite primeiro a sua
+
+8
+00:00:15,199 --> 00:00:20,600
+senha atual, depois a nova senha. Ela
+
+9
+00:00:18,399 --> 00:00:22,559
+precisa ter pelo menos oito caracteres e
+
+10
+00:00:20,600 --> 00:00:23,520
+não pode ser só números nem uma senha
+
+11
+00:00:22,559 --> 00:00:25,799
+comum.
+
+12
+00:00:23,520 --> 00:00:28,399
+Repita a mesma senha em confirmar nova
+
+13
+00:00:25,799 --> 00:00:31,319
+senha. Quer conferir o que digitou?
+
+14
+00:00:28,399 --> 00:00:33,159
+Clique em mostrar senhas. Agora clique
+
+15
+00:00:31,319 --> 00:00:35,840
+em salvar nova senha.
+
+16
+00:00:33,159 --> 00:00:38,400
+Pronto, aparece senha alterada e você
+
+17
+00:00:35,840 --> 00:00:40,639
+continua conectado neste aparelho. O
+
+18
+00:00:38,400 --> 00:00:42,799
+quadro ao trocar a senha explica o que
+
+19
+00:00:40,639 --> 00:00:45,119
+acontece. Os outros aparelhos em que
+
+20
+00:00:42,799 --> 00:00:47,200
+você entrou são desconectados
+
+21
+00:00:45,119 --> 00:00:48,080
+e você recebe um e-mail avisando da
+
+22
+00:00:47,200 --> 00:00:50,279
+alteração.
+
+23
+00:00:48,080 --> 00:00:53,439
+E não repita a senha de outros sites ou
+
+24
+00:00:50,279 --> 00:00:55,799
+aplicativos. E se você esqueceu a senha,
+
+25
+00:00:53,439 --> 00:00:57,919
+na tela de entrada da área do cliente,
+
+26
+00:00:55,799 --> 00:01:00,119
+clique em esqueci minha senha.
+
+27
+00:00:57,919 --> 00:01:03,200
+Digite o e-mail do cadastro e clique em
+
+28
+00:01:00,119 --> 00:01:05,319
+enviar código. Um código de seis dígitos
+
+29
+00:01:03,200 --> 00:01:07,919
+chega no seu e-mail. Ele vale por 15
+
+30
+00:01:05,319 --> 00:01:10,160
+minutos. Digite o código e clique em
+
+31
+00:01:07,919 --> 00:01:13,120
+continuar. Não chegou? Clique em
+
+32
+00:01:10,160 --> 00:01:15,440
+reenviar código. Agora cria nova senha,
+
+33
+00:01:13,120 --> 00:01:18,160
+repita em repita nova senha e clique em
+
+34
+00:01:15,440 --> 00:01:20,480
+salvar e entrar. Feito isso, você já
+
+35
+00:01:18,160 --> 00:01:23,160
+entra na sua conta com a senha nova.
+
+36
+00:01:20,480 --> 00:01:26,720
+Pronto, sua conta fica protegida e você
+
+37
+00:01:23,160 --> 00:01:26,720
+nunca fica trancado do lado de fora.
+

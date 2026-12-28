@@ -1,0 +1,328 @@
+1
+00:00:00,119 --> 00:00:04,760
+Olá. Se você foi convidado para escrever
+
+2
+00:00:02,360 --> 00:00:07,320
+no portal como jornalista, este vídeo
+
+3
+00:00:04,760 --> 00:00:10,239
+mostra passo a passo como publicar a sua
+
+4
+00:00:07,320 --> 00:00:12,359
+notícia. O portal cria o seu acesso e
+
+5
+00:00:10,239 --> 00:00:14,720
+manda o e-mail e a senha. Na tela entrar
+
+6
+00:00:12,359 --> 00:00:17,559
+na sua conta, digite o e-mail e a senha
+
+7
+00:00:14,720 --> 00:00:19,840
+e clique em entrar. Esqueceu a senha?
+
+8
+00:00:17,559 --> 00:00:22,120
+Clique em esqueci minha senha na mesma
+
+9
+00:00:19,840 --> 00:00:23,680
+tela e crie uma nova pelo código que
+
+10
+00:00:22,120 --> 00:00:26,040
+chega no seu e-mail.
+
+11
+00:00:23,680 --> 00:00:28,360
+Você cai direto na área do jornalista.
+
+12
+00:00:26,040 --> 00:00:30,959
+No menu da esquerda ficam três itens:
+
+13
+00:00:28,360 --> 00:00:33,119
+notícias, autores e segurança. Antes da
+
+14
+00:00:30,959 --> 00:00:35,919
+primeira matéria, preenche o seu perfil
+
+15
+00:00:33,119 --> 00:00:38,840
+em autor. É a sua assinatura que aparece
+
+16
+00:00:35,919 --> 00:00:40,840
+em todas as notícias que você escrever.
+
+17
+00:00:38,840 --> 00:00:42,840
+Envie a sua foto, confira o nome e o
+
+18
+00:00:40,840 --> 00:00:45,360
+cargo e escreva a bio. Se quiser,
+
+19
+00:00:42,840 --> 00:00:46,880
+coloque o site, o Instagram, o WhatsApp
+
+20
+00:00:45,360 --> 00:00:48,680
+e o e-mail público.
+
+21
+00:00:46,880 --> 00:00:50,720
+Do lado direito, como aparece na
+
+22
+00:00:48,680 --> 00:00:53,680
+notícia, mostra a sua assinatura.
+
+23
+00:00:50,720 --> 00:00:56,000
+Depois, clique em salvar perfil. Agora a
+
+24
+00:00:53,680 --> 00:00:58,319
+notícia. Em notícias, clique em nova
+
+25
+00:00:56,000 --> 00:01:00,119
+notícia. O formulário tem os mesmos
+
+26
+00:00:58,319 --> 00:01:03,119
+campos que o dono do portal usa no
+
+27
+00:01:00,119 --> 00:01:05,400
+painel. Em título, escreva a manchete.
+
+28
+00:01:03,119 --> 00:01:07,839
+Em subtítulo, complemente. O título
+
+29
+00:01:05,400 --> 00:01:09,279
+curto é a versão menor usada nos cartões
+
+30
+00:01:07,839 --> 00:01:11,800
+da página inicial.
+
+31
+00:01:09,279 --> 00:01:14,000
+Em chamada da matéria, escreva um resumo
+
+32
+00:01:11,800 --> 00:01:16,440
+de uma ou duas frases. Ele aparece em
+
+33
+00:01:14,000 --> 00:01:18,639
+destaque logo abaixo do título. Em
+
+34
+00:01:16,440 --> 00:01:20,839
+conteúdo da matéria, escreva o texto. A
+
+35
+00:01:18,639 --> 00:01:23,680
+barra tem itálico, subtítulo,
+
+36
+00:01:20,839 --> 00:01:26,239
+citação, listas, alinhamento, cores,
+
+37
+00:01:23,680 --> 00:01:28,559
+marca-texto e link. O botão inserir
+
+38
+00:01:26,239 --> 00:01:30,639
+imagem coloca uma foto no meio do texto,
+
+39
+00:01:28,559 --> 00:01:32,639
+no ponto onde está o cursor.
+
+40
+00:01:30,639 --> 00:01:35,120
+E o botão de vídeo aceita YouTube,
+
+41
+00:01:32,639 --> 00:01:37,519
+TikTok, Instagram e Facebook. Cole o
+
+42
+00:01:35,120 --> 00:01:40,199
+link do vídeo e clique em inserir. O
+
+43
+00:01:37,519 --> 00:01:42,400
+vídeo em pé, como o do TikTok e o Reels,
+
+44
+00:01:40,199 --> 00:01:45,120
+entra no centro da matéria. O do YouTube
+
+45
+00:01:42,400 --> 00:01:47,559
+entra deitado, na largura do texto. Em
+
+46
+00:01:45,120 --> 00:01:50,040
+tags, digite as palavras-chave e aperte
+
+47
+00:01:47,559 --> 00:01:52,559
+enter depois de cada uma. Em fonte da
+
+48
+00:01:50,040 --> 00:01:54,800
+matéria, diga de onde veio a informação.
+
+49
+00:01:52,559 --> 00:01:56,680
+Em categorização, escolha a categoria,
+
+50
+00:01:54,800 --> 00:01:59,519
+como cidades, e se quiser, a
+
+51
+00:01:56,680 --> 00:02:02,472
+subcategoria. Na coluna da direita, em
+
+52
+00:01:59,519 --> 00:02:04,592
+publicação, o status. Publicado vai ao
+
+53
+00:02:02,472 --> 00:02:07,552
+ar na hora e rascunho guarda para você
+
+54
+00:02:04,592 --> 00:02:10,032
+continuar depois. Ligue agendar notícia
+
+55
+00:02:07,552 --> 00:02:12,352
+para escolher o dia e a hora e destaque
+
+56
+00:02:10,032 --> 00:02:14,392
+na janela principal coloca a matéria na
+
+57
+00:02:12,352 --> 00:02:16,632
+vitrine da página inicial.
+
+58
+00:02:14,392 --> 00:02:18,632
+Em foto de capa, clique ou arraste a
+
+59
+00:02:16,632 --> 00:02:20,872
+imagem e clique no ponto da foto que
+
+60
+00:02:18,632 --> 00:02:24,472
+deve ficar sempre visível. Preencha a
+
+61
+00:02:20,872 --> 00:02:26,432
+legenda e os créditos. Em SEO, escreva o
+
+62
+00:02:24,472 --> 00:02:28,112
+título e a descrição para o Google ou
+
+63
+00:02:26,432 --> 00:02:29,992
+deixe em branco para o portal usar o
+
+64
+00:02:28,112 --> 00:02:32,592
+título e a chamada.
+
+65
+00:02:29,992 --> 00:02:34,832
+Confira tudo e clique em adicionar.
+
+66
+00:02:32,592 --> 00:02:37,352
+Pronto, a notícia aparece na lista como
+
+67
+00:02:34,832 --> 00:02:40,532
+publicada. Os quadros do topo contam as
+
+68
+00:02:37,352 --> 00:02:42,572
+publicadas, as agendadas e os rascunhos.
+
+69
+00:02:40,532 --> 00:02:45,132
+Em minhas notícias, filtre por todas,
+
+70
+00:02:42,572 --> 00:02:47,332
+publicadas, agendadas, rascunhos ou
+
+71
+00:02:45,132 --> 00:02:50,012
+arquivadas ou digite em buscar pelo
+
+72
+00:02:47,332 --> 00:02:51,892
+título. Nos botões de cada notícia, você
+
+73
+00:02:50,012 --> 00:02:53,732
+abre a matéria no site, edita,
+
+74
+00:02:51,892 --> 00:02:55,892
+despublica ou exclui.
+
+75
+00:02:53,732 --> 00:02:58,252
+Em segurança, você troca a senha quando
+
+76
+00:02:55,892 --> 00:03:00,732
+quiser. Digite a senha atual, a nova
+
+77
+00:02:58,252 --> 00:03:03,372
+senha, confirme e clique em salvar nova
+
+78
+00:03:00,732 --> 00:03:05,572
+senha. E esta é a sua notícia no portal,
+
+79
+00:03:03,372 --> 00:03:08,612
+com a sua assinatura, a foto, o texto, o
+
+80
+00:03:05,572 --> 00:03:10,852
+vídeo e, no fim, o quadro sobre o autor.
+
+81
+00:03:08,612 --> 00:03:13,292
+Pronto, agora é só escrever e publicar.
+
+82
+00:03:10,852 --> 00:03:13,292
+Bom trabalho.
+

@@ -1,0 +1,316 @@
+1
+00:00:00,159 --> 00:00:04,599
+Neste vídeo você vai cadastrar uma
+
+2
+00:00:02,039 --> 00:00:07,360
+notícia completa, com foto, vídeo das
+
+3
+00:00:04,599 --> 00:00:09,800
+redes sociais, agendamento e tudo pronto
+
+4
+00:00:07,360 --> 00:00:12,640
+para o Google. No menu lateral, abra
+
+5
+00:00:09,800 --> 00:00:14,760
+notícias e clique em cadastrar notícia.
+
+6
+00:00:12,640 --> 00:00:17,079
+No topo, o quadro prefere que a IA
+
+7
+00:00:14,760 --> 00:00:19,639
+escreva a notícia? Leva para notícias
+
+8
+00:00:17,079 --> 00:00:22,399
+com IA. Temos um vídeo só sobre ela.
+
+9
+00:00:19,639 --> 00:00:24,520
+Agora vamos escrever à mão. Em conteúdo,
+
+10
+00:00:22,399 --> 00:00:26,959
+escreva o título. Em subtítulo,
+
+11
+00:00:24,520 --> 00:00:29,200
+complemente a informação. O título curto
+
+12
+00:00:26,959 --> 00:00:31,600
+é a versão menor usada nos cartões da
+
+13
+00:00:29,200 --> 00:00:33,680
+página inicial. Se deixar em branco, o
+
+14
+00:00:31,600 --> 00:00:35,919
+portal usa o título normal.
+
+15
+00:00:33,680 --> 00:00:38,240
+A chamada da matéria é o resumo de uma
+
+16
+00:00:35,919 --> 00:00:40,560
+ou duas frases que aparece logo abaixo
+
+17
+00:00:38,240 --> 00:00:42,599
+do título. Em conteúdo da matéria,
+
+18
+00:00:40,560 --> 00:00:45,439
+escreva o texto. A barra tem
+
+19
+00:00:42,599 --> 00:00:48,279
+itálico, subtítulo, citação, listas,
+
+20
+00:00:45,439 --> 00:00:50,720
+alinhamento, cores, marca texto e link.
+
+21
+00:00:48,279 --> 00:00:52,599
+O botão inserir imagem coloca uma foto
+
+22
+00:00:50,720 --> 00:00:55,759
+no meio do texto, no ponto onde está o
+
+23
+00:00:52,599 --> 00:00:57,680
+cursor. Agora, a novidade, vídeo das
+
+24
+00:00:55,759 --> 00:01:00,119
+redes sociais. Clique no botão de vídeo
+
+25
+00:00:57,680 --> 00:01:02,680
+da barra. Ele aceita YouTube, TikTok,
+
+26
+00:01:00,119 --> 00:01:05,000
+Instagram e Facebook. Cole o link do
+
+27
+00:01:02,680 --> 00:01:07,760
+vídeo, aquele copiado em compartilhar e
+
+28
+00:01:05,000 --> 00:01:10,120
+copiar link e clique em inserir. O
+
+29
+00:01:07,760 --> 00:01:12,199
+portal reconhece a rede na hora. Vídeo
+
+30
+00:01:10,120 --> 00:01:14,360
+do TikTok e Reels entram em pé, no
+
+31
+00:01:12,199 --> 00:01:16,839
+centro da matéria. Vídeo do YouTube
+
+32
+00:01:14,360 --> 00:01:19,480
+entra deitado. O vídeo do Facebook só
+
+33
+00:01:16,839 --> 00:01:21,839
+aparece se for público. E se você colar
+
+34
+00:01:19,480 --> 00:01:23,080
+o link sozinho numa linha do texto, ele
+
+35
+00:01:21,839 --> 00:01:25,319
+já vira vídeo.
+
+36
+00:01:23,080 --> 00:01:27,800
+Em tags, digite as palavras-chave e
+
+37
+00:01:25,319 --> 00:01:29,800
+aperte enter depois de cada uma. Em
+
+38
+00:01:27,800 --> 00:01:32,400
+fonte da matéria, diga de onde veio a
+
+39
+00:01:29,800 --> 00:01:35,300
+informação. Em categorização, escolha a
+
+40
+00:01:32,400 --> 00:01:37,260
+categoria e a subcategoria. Faltou uma?
+
+41
+00:01:35,300 --> 00:01:39,819
+Clique em nova categoria e crie ali
+
+42
+00:01:37,260 --> 00:01:42,180
+mesmo, sem sair da tela. Agora, a coluna
+
+43
+00:01:39,819 --> 00:01:44,059
+da direita. Em publicação, escolha o
+
+44
+00:01:42,180 --> 00:01:45,180
+status, rascunho, publicado ou
+
+45
+00:01:44,059 --> 00:01:47,220
+arquivado.
+
+46
+00:01:45,180 --> 00:01:49,779
+Com publicado, aparece a chave agendar
+
+47
+00:01:47,220 --> 00:01:52,180
+notícia. Ligue e escolha o dia e a hora
+
+48
+00:01:49,779 --> 00:01:54,739
+em publicar em. Até lá, a matéria fica
+
+49
+00:01:52,180 --> 00:01:56,620
+escondida. Ligue destaque na janela
+
+50
+00:01:54,739 --> 00:01:58,699
+principal para a notícia ganhar a
+
+51
+00:01:56,620 --> 00:02:00,492
+vitrine da página inicial.
+
+52
+00:01:58,699 --> 00:02:02,932
+Em foto de capa,
+
+53
+00:02:00,492 --> 00:02:04,972
+ou arraste a imagem. Depois, clique na
+
+54
+00:02:02,932 --> 00:02:07,292
+foto para marcar o ponto que sempre deve
+
+55
+00:02:04,972 --> 00:02:09,612
+aparecer nos recortes. Preencha a
+
+56
+00:02:07,292 --> 00:02:10,692
+legenda e os créditos, ou seja, o autor
+
+57
+00:02:09,612 --> 00:02:13,092
+da foto.
+
+58
+00:02:10,692 --> 00:02:15,572
+Em SEO, escreva o título SEO e a
+
+59
+00:02:13,092 --> 00:02:17,372
+descrição SEO que aparecem no Google. Em
+
+60
+00:02:15,572 --> 00:02:19,732
+branco, o portal usa o título e a
+
+61
+00:02:17,372 --> 00:02:22,012
+chamada. Confira tudo e clique em
+
+62
+00:02:19,732 --> 00:02:24,732
+adicionar. A notícia vai para a lista
+
+63
+00:02:22,012 --> 00:02:26,852
+com a categoria, a assinatura e a foto.
+
+64
+00:02:24,732 --> 00:02:29,692
+Ao editar uma notícia, aparece mais um
+
+65
+00:02:26,852 --> 00:02:31,572
+campo, endereço da página. Cuidado,
+
+66
+00:02:29,692 --> 00:02:32,992
+mudar o endereço quebra os links já
+
+67
+00:02:31,572 --> 00:02:35,332
+compartilhados.
+
+68
+00:02:32,992 --> 00:02:37,332
+E enquanto você edita, o portal guarda o
+
+69
+00:02:35,332 --> 00:02:39,492
+texto sozinho. Se a aba fechar sem
+
+70
+00:02:37,332 --> 00:02:42,292
+salvar, ao voltar, aparece com o botão
+
+71
+00:02:39,492 --> 00:02:44,612
+restaurar. No site, a notícia aparece
+
+72
+00:02:42,292 --> 00:02:47,132
+com a categoria, o título, a chamada, a
+
+73
+00:02:44,612 --> 00:02:49,172
+assinatura do autor e a foto de capa.
+
+74
+00:02:47,132 --> 00:02:51,452
+E o vídeo aparece no meio do texto com o
+
+75
+00:02:49,172 --> 00:02:54,612
+crédito da rede e o link para abrir o
+
+76
+00:02:51,452 --> 00:02:57,132
+post original. Pronto, sua notícia está
+
+77
+00:02:54,612 --> 00:02:59,212
+no ar, completa e pronta para o Google.
+
+78
+00:02:57,132 --> 00:03:02,172
+No próximo vídeo, veja as categorias e a
+
+79
+00:02:59,212 --> 00:03:02,172
+assinatura do autor.
+

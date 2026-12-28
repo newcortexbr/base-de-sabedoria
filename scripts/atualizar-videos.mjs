@@ -3,7 +3,11 @@
 // Compara a planilha (todas as abas, inclusive novas) com o que a base já tem e, só para vídeo novo:
 // baixa a legenda (yt-dlp), grava conteudo/meta/legendas, pede o resumo ao Claude, põe o vídeo no
 // catálogo do produto da aba e, no portal, liga a até 3 artigos. Termina rodando os conferidores.
-// Uso: node scripts/atualizar-videos.mjs   (ANTHROPIC_API_KEY no ambiente; YTDLP = caminho do yt-dlp)
+// Além da planilha, lê a lista pública de vídeos das telas do portal (/api/videos-explicativos/): vídeo cadastrado
+// no Master que não está na planilha também ganha transcrição e ficha.
+// Uso: node scripts/atualizar-videos.mjs [--so-legendas]   (ANTHROPIC_API_KEY no ambiente; YTDLP = caminho do yt-dlp)
+//   --so-legendas: só baixa as transcrições que faltam, sem chamar o Claude; a rodada seguinte faz as fichas.
+//   --ids=a,b: inclui estes vídeos do portal (ainda não publicados em tela nem na planilha).
 // Saída: imprime "produtos=<lista>" dos catálogos alterados (vazio = nada novo).
 import { execFileSync } from 'node:child_process'
 import { copyFileSync, existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
@@ -19,6 +23,9 @@ const V = join(RAIZ, 'videos')
 const PLANILHA = '1T-8uwGcdqZxnH0W3l86UP6S8v5IeeIX7fwVUuH7f5Uc'
 const MODELO = 'claude-opus-5-5'
 const YTDLP = process.env.YTDLP || 'yt-dlp'
+const SO_LEGENDAS = process.argv.includes('--so-legendas')
+const IDS = (process.argv.find(a => a.startsWith('--ids='))?.slice(6) ?? '').split(',').filter(Boolean)
+const VIDEOS_DO_PORTAL = process.env.VIDEOS_DO_PORTAL_URL || 'https://mcp.portaldacidade.site/api/videos-explicativos/'
 const lerJson = p => JSON.parse(readFileSync(p, 'utf8'))
 const node = (...a) => execFileSync(process.execPath, a, { cwd: RAIZ, stdio: 'inherit' })
 const dormir = ms => new Promise(r => setTimeout(r, ms))
@@ -36,17 +43,37 @@ for (const [, nome, gid] of html.matchAll(/items\.push\(\{name: "([^"]*)",[^}]*?
 }
 writeFileSync(ABAS, JSON.stringify(abas, null, 2) + '\n')
 
-// 2. Baixa todas as abas e regenera o índice; novo = id sem transcrição.
+// 2. Baixa todas as abas e regenera o índice; novo = id sem transcrição, ou com transcrição e ainda sem ficha.
 node('scripts/videos.mjs')
-const novos = lerJson(join(V, 'indice.json')).por_video.filter(v => !v.conteudo)
+const porGid = new Map(abas.abas.map(a => [a.slug, a]))
+const temTexto = id => existsSync(join(V, 'conteudo', `${id}.md`)), temFicha = id => existsSync(join(V, 'resumos', `${id}.json`))
+const candidatos = lerJson(join(V, 'indice.json')).por_video.map(v => {
+  const linha = v.linhas.find(l => l.topico) ?? v.linhas[0]
+  return { id: v.youtube_id, topico: linha.topico, aba: porGid.get(linha.aba) }
+})
+const doPortal = id => candidatos.find(c => c.id === id && c.aba?.produto)
+try {
+  const r = await fetch(VIDEOS_DO_PORTAL, { signal: AbortSignal.timeout(20000) })
+  if (!r.ok) throw new Error(`HTTP ${r.status}`)
+  for (const [tela, v] of Object.entries(await r.json())) {
+    if (!v.youtube_id || doPortal(v.youtube_id)) continue
+    const aba = { slug: 'telas-do-portal', produto: 'portal-da-cidade', publico: tela.startsWith('painel_') ? 'admin' : tela.startsWith('parceiro_') ? '' : 'cliente' }
+    const i = candidatos.findIndex(c => c.id === v.youtube_id)
+    if (i >= 0) candidatos[i].aba = aba
+    else candidatos.push({ id: v.youtube_id, topico: v.titulo, aba })
+  }
+} catch (e) { console.log(`::warning::lista de vídeos do portal indisponível (${e.message}); segue só com a planilha`) }
+for (const id of IDS) if (!candidatos.some(c => c.id === id)) candidatos.push({ id, topico: '', aba: { slug: 'telas-do-portal', produto: 'portal-da-cidade', publico: '' } })
+const temCatalogo = c => c.aba?.produto && existsSync(join(RAIZ, c.aba.produto, 'videos.json'))
+const novos = candidatos.filter(c => !temTexto(c.id) || (!SO_LEGENDAS && temCatalogo(c) && !temFicha(c.id)))
 if (!novos.length) { console.log('nada novo'); console.log('produtos='); process.exit(0) }
-console.log(`${novos.length} vídeo(s) novo(s): ${novos.map(v => v.youtube_id).join(' ')}`)
+console.log(`${novos.length} vídeo(s) novo(s): ${novos.map(v => v.id).join(' ')}`)
 
 // 3. Legenda automática do YouTube -> transcrição em parágrafos de ~40 s (mesmo formato do lote de 2026-11-09).
 function transcrever(id) {
   const dir = mkdtempSync(join(tmpdir(), 'legenda-'))
   execFileSync(YTDLP, ['-q', '--no-warnings', '--skip-download', '--write-info-json', '--write-subs', '--write-auto-subs',
-    '--sub-langs', 'pt-orig,pt', '--sleep-subtitles', '4', '--convert-subs', 'srt', '-o', join(dir, '%(id)s.%(ext)s'), '--', id], { stdio: 'inherit' })
+    '--sub-langs', 'pt-orig,pt', '--sleep-subtitles', '4', '--sub-format', 'srt', '-o', join(dir, '%(id)s.%(ext)s'), '--', id], { stdio: 'inherit' })
   const info = lerJson(join(dir, `${id}.info.json`))
   const manual = !!info.subtitles?.pt
   const idioma = manual ? 'pt' : existsSync(join(dir, `${id}.pt-orig.srt`)) ? 'pt-orig' : 'pt'
@@ -72,7 +99,7 @@ function transcrever(id) {
 }
 
 // 4. Resumo no formato de videos/resumos/ (o chat recomenda o vídeo por ele; só as 6 primeiras perguntas vão ao prompt).
-const claude = new Anthropic()
+const claude = SO_LEGENDAS ? null : new Anthropic()
 const Resumo = z.object({ resumo: z.string(), perguntas: z.array(z.string()), cobre: z.array(z.string()), telas: z.array(z.string()), nao_cobre: z.array(z.string()) })
 const exemplo = readFileSync(join(V, 'resumos', '09n3Eiwn418.json'), 'utf8')
 async function perguntar(prompt, formato) {
@@ -113,23 +140,24 @@ ${lista}
   }
 }
 
-const produtos = new Set(), porGid = new Map(abas.abas.map(a => [a.slug, a]))
+const produtos = new Set(), falhas = []
 for (const v of novos) {
-  const id = v.youtube_id, linha = v.linhas.find(l => l.topico) ?? v.linhas[0], aba = porGid.get(linha.aba)
+  const { id, aba, topico } = v, baixar = !temTexto(id)
   try {
-    const tituloYt = transcrever(id)
-    const catalogo = aba?.produto && join(RAIZ, aba.produto, 'videos.json')
-    if (!catalogo || !existsSync(catalogo)) { console.log(`${id}: aba ${linha.aba} sem catálogo de produto; só a transcrição`); continue }
+    const tituloYt = baixar ? transcrever(id) : lerJson(join(V, 'meta', `${id}.json`)).title
+    if (SO_LEGENDAS) continue
+    if (!temCatalogo(v)) { console.log(`${id}: aba ${aba?.slug} sem catálogo de produto; só a transcrição`); continue }
+    const catalogo = join(RAIZ, aba.produto, 'videos.json')
     const transcricao = readFileSync(join(V, 'conteudo', `${id}.md`), 'utf8').split('\n---\n')[1]
-    const ficha = await resumir(id, linha.topico || tituloYt, transcricao)
+    const ficha = await resumir(id, topico || tituloYt, transcricao)
     writeFileSync(join(V, 'resumos', `${id}.json`), JSON.stringify({ id, titulo: tituloYt, ...ficha }))
     const cat = lerJson(catalogo)
-    if (!cat.videos.some(x => x.id === id)) cat.videos.push({ id, titulo: (linha.topico || tituloYt).trim().replace(/\s+/g, ' ') })
+    if (!cat.videos.some(x => x.id === id)) cat.videos.push({ id, titulo: (topico || tituloYt).trim().replace(/\s+/g, ' ') })
     writeFileSync(catalogo, JSON.stringify(cat, null, 2) + '\n')
-    if (aba.produto === 'portal-da-cidade' && aba.publico) await vincular(id, { titulo: linha.topico, ...ficha }, aba.publico)
+    if (aba.produto === 'portal-da-cidade' && aba.publico) await vincular(id, { titulo: topico, ...ficha }, aba.publico)
     produtos.add(aba.produto)
-  } catch (e) { console.error(`${id}: ${e.message} (fica para a próxima rodada)`) }
-  await dormir(3000)
+  } catch (e) { falhas.push(id); console.error(`${id}: ${e.message} (fica para a próxima rodada)`) }
+  if (baixar) await dormir(3000)
 }
 
 // 6. Regenera e confere tudo; qualquer falha derruba a rodada (o workflow não comita).
@@ -137,3 +165,5 @@ node('scripts/resumos.mjs'); node('scripts/indice.mjs'); node('scripts/videos.mj
 for (const s of ['indice', 'resumos', 'tags']) node(`scripts/${s}.mjs`, '--conferir')
 node('scripts/videos.mjs', '--offline', '--conferir')
 console.log(`produtos=${[...produtos].join(',')}`)
+// Falha em tudo é defeito da rotina, não do vídeo: de 26 a 28/12/2026 ela terminou verde sem baixar nada.
+if (falhas.length === novos.length) { console.error(`nenhum dos ${novos.length} vídeos entrou`); process.exit(1) }

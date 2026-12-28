@@ -1,0 +1,280 @@
+1
+00:00:00,180 --> 00:00:04,539
+O financeiro mostra quem você precisa
+
+2
+00:00:02,099 --> 00:00:07,779
+cobrar hoje, todas as faturas dos seus
+
+3
+00:00:04,539 --> 00:00:09,500
+clientes num lugar só. No menu lateral,
+
+4
+00:00:07,779 --> 00:00:12,380
+no grupo comercial, clique em
+
+5
+00:00:09,500 --> 00:00:14,500
+financeiro. No topo, a etiqueta mostra
+
+6
+00:00:12,380 --> 00:00:16,860
+se a cobrança automática está ligada ou
+
+7
+00:00:14,500 --> 00:00:19,659
+desligada. Clique nela para ler como
+
+8
+00:00:16,860 --> 00:00:21,819
+funciona. Ligada, o link de pagamento
+
+9
+00:00:19,659 --> 00:00:24,020
+vai sozinho para o cliente. Quando ele
+
+10
+00:00:21,819 --> 00:00:26,579
+paga pelo link, a baixa entra aqui
+
+11
+00:00:24,020 --> 00:00:29,020
+sozinha. Desligada, nenhum boleto é
+
+12
+00:00:26,579 --> 00:00:31,219
+emitido. Você cobra por fora e confirma
+
+13
+00:00:29,020 --> 00:00:33,939
+o pagamento aqui. Para ligar, vá em
+
+14
+00:00:31,219 --> 00:00:36,340
+configurações e cobrança. Logo abaixo
+
+15
+00:00:33,939 --> 00:00:38,419
+podem aparecer avisos, como faturas com
+
+16
+00:00:36,340 --> 00:00:40,840
+link da conta ASAAS anterior, quando
+
+17
+00:00:38,419 --> 00:00:43,159
+você troca de conta no ASAAS.
+
+18
+00:00:40,840 --> 00:00:45,520
+Leia o aviso e use os botões dele como
+
+19
+00:00:43,159 --> 00:00:48,360
+ver fatura. Quando já resolveu, clique
+
+20
+00:00:45,520 --> 00:00:50,759
+em dispensar. Em a receber dos clientes,
+
+21
+00:00:48,360 --> 00:00:53,040
+três quadros, o total vencido, o que
+
+22
+00:00:50,759 --> 00:00:55,439
+está a vencer e o que você recebeu neste
+
+23
+00:00:53,040 --> 00:00:57,799
+mês. Clique num quadro para ver só essas
+
+24
+00:00:55,439 --> 00:01:00,360
+faturas. Quando há cliente pagando por
+
+25
+00:00:57,799 --> 00:01:03,479
+pix, aparece também o quadro aguardando
+
+26
+00:01:00,360 --> 00:01:05,440
+pix. Em a pagar, o quadro você deve a
+
+27
+00:01:03,479 --> 00:01:08,199
+parceiros mostra as comissões que você
+
+28
+00:01:05,440 --> 00:01:11,120
+ainda precisa repassar. Clique em ver e
+
+29
+00:01:08,199 --> 00:01:13,519
+pagar. Embaixo ficam as abas a vencer,
+
+30
+00:01:11,120 --> 00:01:15,879
+vencidas, pagas e canceladas, com a
+
+31
+00:01:13,519 --> 00:01:18,040
+quantidade de faturas de cada uma. Em
+
+32
+00:01:15,879 --> 00:01:20,580
+como paga, veja só as faturas aguardando
+
+33
+00:01:18,040 --> 00:01:22,660
+pix ou só as do link do ASAAS.
+
+34
+00:01:20,580 --> 00:01:25,059
+Para achar um cliente, use buscar por
+
+35
+00:01:22,660 --> 00:01:27,180
+cliente. Em módulo, veja só uma seção,
+
+36
+00:01:25,059 --> 00:01:29,660
+como vagas. E em de até, que escolha o
+
+37
+00:01:27,180 --> 00:01:31,300
+período. Para tirar tudo, clique em
+
+38
+00:01:29,660 --> 00:01:33,580
+limpar filtros.
+
+39
+00:01:31,300 --> 00:01:36,300
+Na aba a vencer, as faturas ficam em
+
+40
+00:01:33,580 --> 00:01:38,139
+dois grupos, vence hoje ou esta semana e
+
+41
+00:01:36,300 --> 00:01:40,660
+mais para frente. Quem vence primeiro
+
+42
+00:01:38,139 --> 00:01:42,580
+aparece em cima. Cada linha mostra o
+
+43
+00:01:40,660 --> 00:01:44,339
+cliente, o número da fatura, o
+
+44
+00:01:42,580 --> 00:01:46,419
+vencimento e o valor.
+
+45
+00:01:44,339 --> 00:01:49,260
+Cliente que também é parceiro ganha a
+
+46
+00:01:46,419 --> 00:01:51,260
+etiqueta parceiro. Com o ASAAS ligado, a
+
+47
+00:01:49,260 --> 00:01:53,379
+linha mostra a cobrança enviada ao
+
+48
+00:01:51,260 --> 00:01:55,699
+cliente e o botão copiar link de
+
+49
+00:01:53,379 --> 00:01:57,500
+pagamento para mandar de novo.
+
+50
+00:01:55,699 --> 00:02:00,412
+Para lembrar o cliente, clique em
+
+51
+00:01:57,500 --> 00:02:03,252
+cobrar. Abre o WhatsApp dele com a de
+
+52
+00:02:00,412 --> 00:02:06,012
+cobrança pronta. A linha mostra cobrança
+
+53
+00:02:03,252 --> 00:02:08,091
+não enviada? Quase sempre falta o CPF ou
+
+54
+00:02:06,012 --> 00:02:08,992
+o e-mail do cliente. Clique no botão da
+
+55
+00:02:08,091 --> 00:02:11,332
+linha.
+
+56
+00:02:08,992 --> 00:02:13,732
+Preencha o CPF ou CNPJ e o e-mail e
+
+57
+00:02:11,332 --> 00:02:15,972
+clique em salvar e enviar cobrança.
+
+58
+00:02:13,732 --> 00:02:18,452
+Recebeu por fora, em pix ou em dinheiro?
+
+59
+00:02:15,972 --> 00:02:20,492
+Clique em já recebi. Escolha como ele
+
+60
+00:02:18,452 --> 00:02:22,812
+pagou, a data do pagamento e o valor
+
+61
+00:02:20,492 --> 00:02:26,132
+recebido. Marque a confirmação e clique
+
+62
+00:02:22,812 --> 00:02:28,292
+em sim, já recebi. Pronto. A fatura vai
+
+63
+00:02:26,132 --> 00:02:31,212
+para a aba pagas, com quem confirmou e a
+
+64
+00:02:28,292 --> 00:02:33,132
+forma de pagamento. Na aba vencidas, a
+
+65
+00:02:31,212 --> 00:02:35,772
+mais atrasada aparece primeiro e o
+
+66
+00:02:33,132 --> 00:02:38,092
+cobrar já leva a mensagem de atraso.
+
+67
+00:02:35,772 --> 00:02:41,412
+Para ver todos os planos e faturas de um
+
+68
+00:02:38,092 --> 00:02:43,452
+cliente, clique em ver cliente. Pronto.
+
+69
+00:02:41,412 --> 00:02:47,332
+Todo dia você abre o financeiro e sabe
+
+70
+00:02:43,452 --> 00:02:47,332
+exatamente quem cobrar, sem planilha.
+

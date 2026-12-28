@@ -1,0 +1,276 @@
+1
+00:00:00,119 --> 00:00:04,679
+Na página inicial, o espaço de
+
+2
+00:00:01,720 --> 00:00:06,880
+publicidade é o outdoor, uma faixa larga
+
+3
+00:00:04,679 --> 00:00:09,359
+entre os blocos da página que gira os
+
+4
+00:00:06,880 --> 00:00:11,560
+banners dos seus anunciantes. E você
+
+5
+00:00:09,359 --> 00:00:14,039
+pode repetir o outdoor em vários pontos
+
+6
+00:00:11,560 --> 00:00:15,399
+da página, cada bloco com os banners que
+
+7
+00:00:14,039 --> 00:00:17,440
+você escolher.
+
+8
+00:00:15,399 --> 00:00:19,719
+No menu lateral, clique em banners
+
+9
+00:00:17,440 --> 00:00:21,879
+publicitários e em novo banner. Em
+
+10
+00:00:19,719 --> 00:00:24,440
+posição, escolha home, publicidade
+
+11
+00:00:21,879 --> 00:00:27,959
+outdoor. O outdoor tem medida fixa,
+
+12
+00:00:24,440 --> 00:00:30,040
+1.200 por 310 pixels. A arte aparece
+
+13
+00:00:27,959 --> 00:00:32,319
+inteira, sem corte no computador e no
+
+14
+00:00:30,040 --> 00:00:34,479
+celular. Se a imagem vier em outro
+
+15
+00:00:32,319 --> 00:00:36,520
+formato, o portal recusa e mostra a
+
+16
+00:00:34,479 --> 00:00:38,479
+medida certa. Arte maior no mesmo
+
+17
+00:00:36,520 --> 00:00:40,840
+formato é aceita.
+
+18
+00:00:38,479 --> 00:00:43,360
+Logo abaixo da posição aparece o quadro.
+
+19
+00:00:40,840 --> 00:00:45,200
+Em qual bloco ele entra? Ele lista os
+
+20
+00:00:43,360 --> 00:00:48,040
+blocos de publicidade da sua página
+
+21
+00:00:45,200 --> 00:00:50,200
+inicial. O bloco que mostra todos os
+
+22
+00:00:48,040 --> 00:00:53,279
+banners já vem marcado e travado. Todo
+
+23
+00:00:50,200 --> 00:00:55,520
+banner outdoor entra nele. Os blocos que
+
+24
+00:00:53,279 --> 00:00:57,799
+escolhem os banners a dedo mostram
+
+25
+00:00:55,520 --> 00:01:00,279
+quantos banners já têm. Marque o bloco
+
+26
+00:00:57,799 --> 00:01:02,720
+para este banner entrar nele também.
+
+27
+00:01:00,279 --> 00:01:05,239
+Quero um espaço só para este anunciante.
+
+28
+00:01:02,720 --> 00:01:07,720
+Clique em criar novo bloco e dê um nome,
+
+29
+00:01:05,239 --> 00:01:09,919
+como publicidade do meio. O bloco é
+
+30
+00:01:07,720 --> 00:01:12,239
+criado quando você salvar, no fim da
+
+31
+00:01:09,919 --> 00:01:14,360
+página inicial, girando só este banner.
+
+32
+00:01:12,239 --> 00:01:17,040
+Depois, você muda o lugar dele em
+
+33
+00:01:14,360 --> 00:01:19,040
+layout, tela início. Se a sua página
+
+34
+00:01:17,040 --> 00:01:21,919
+inicial ainda não tem nenhum bloco de
+
+35
+00:01:19,040 --> 00:01:23,959
+publicidade, o quadro pede só o nome.
+
+36
+00:01:21,919 --> 00:01:26,440
+Esse primeiro bloco já nasce mostrando
+
+37
+00:01:23,959 --> 00:01:28,680
+todos os banners. E se nenhum bloco
+
+38
+00:01:26,440 --> 00:01:31,480
+ativo for mostrar o banner, a tela avisa
+
+39
+00:01:28,680 --> 00:01:32,800
+logo embaixo. Este banner não aparece na
+
+40
+00:01:31,480 --> 00:01:35,160
+página inicial.
+
+41
+00:01:32,800 --> 00:01:38,360
+Preencha o resto como em qualquer banner
+
+42
+00:01:35,160 --> 00:01:40,559
+e clique em salvar banner. Pronto! O
+
+43
+00:01:38,360 --> 00:01:42,800
+banner entra nos blocos escolhidos e o
+
+44
+00:01:40,559 --> 00:01:44,000
+rodízio troca de anunciante a cada 7
+
+45
+00:01:42,800 --> 00:01:45,720
+segundos.
+
+46
+00:01:44,000 --> 00:01:48,319
+Salvou sem nenhum bloco na página
+
+47
+00:01:45,720 --> 00:01:51,199
+inicial? Aparece a janela banner salvo,
+
+48
+00:01:48,319 --> 00:01:53,639
+mas ainda não aparece no site. Clique em
+
+49
+00:01:51,199 --> 00:01:55,000
+colocar na página inicial e o bloco é
+
+50
+00:01:53,639 --> 00:01:57,360
+criado na hora.
+
+51
+00:01:55,000 --> 00:02:00,132
+Na lista de banners, cada outdoor mostra
+
+52
+00:01:57,360 --> 00:02:02,572
+em quais blocos ele passa. Banner que
+
+53
+00:02:00,132 --> 00:02:04,772
+nenhum bloco escolheu aparece com aviso
+
+54
+00:02:02,572 --> 00:02:07,332
+fora da página inicial. Fique de olho
+
+55
+00:02:04,772 --> 00:02:09,852
+nele. O banner comprado pela área do
+
+56
+00:02:07,332 --> 00:02:11,992
+cliente só entra sozinho nos blocos que
+
+57
+00:02:09,852 --> 00:02:14,372
+mostram todos os banners.
+
+58
+00:02:11,992 --> 00:02:15,892
+No site, os blocos outdoor aparecem
+
+59
+00:02:14,372 --> 00:02:18,332
+entre os outros blocos da página
+
+60
+00:02:15,892 --> 00:02:21,092
+inicial. A ordem dos banners é sorteada
+
+61
+00:02:18,332 --> 00:02:22,892
+a cada visita e cada bloco começa por um
+
+62
+00:02:21,092 --> 00:02:24,972
+anunciante diferente.
+
+63
+00:02:22,892 --> 00:02:27,572
+O visitante também passa os banners
+
+64
+00:02:24,972 --> 00:02:30,612
+pelas setas. O anel na seta da direita
+
+65
+00:02:27,572 --> 00:02:32,812
+mostra os 7 segundos correndo. Pronto.
+
+66
+00:02:30,612 --> 00:02:35,212
+Com o outdoor, a sua página inicial
+
+67
+00:02:32,812 --> 00:02:37,092
+vende vários espaços de publicidade e
+
+68
+00:02:35,212 --> 00:02:39,332
+cada anunciante aparece onde você
+
+69
+00:02:37,092 --> 00:02:39,332
+combinou.
+

@@ -1,0 +1,236 @@
+1
+00:00:00,219 --> 00:00:04,659
+Notícias é o coração do seu portal.
+
+2
+00:00:02,700 --> 00:00:06,500
+Nesta série você vai ver tudo sobre as
+
+3
+00:00:04,659 --> 00:00:09,060
+matérias, começando pela lista de
+
+4
+00:00:06,500 --> 00:00:11,699
+notícias. No menu lateral, abra
+
+5
+00:00:09,060 --> 00:00:13,579
+notícias. Ali estão cadastrar notícia,
+
+6
+00:00:11,699 --> 00:00:15,739
+listar notícias, redes sociais,
+
+7
+00:00:13,579 --> 00:00:17,000
+categorias e subcategorias, autores e
+
+8
+00:00:15,739 --> 00:00:19,579
+jornalistas.
+
+9
+00:00:17,000 --> 00:00:21,739
+Clique em listar notícias. Aqui aparecem
+
+10
+00:00:19,579 --> 00:00:24,379
+todas as matérias do portal, as que você
+
+11
+00:00:21,739 --> 00:00:26,819
+escreveu, as dos jornalistas, as da IA e
+
+12
+00:00:24,379 --> 00:00:29,500
+as importadas. No alto ficam dois
+
+13
+00:00:26,819 --> 00:00:31,459
+botões, criar com IA para a inteligência
+
+14
+00:00:29,500 --> 00:00:33,540
+artificial escrever a matéria e
+
+15
+00:00:31,459 --> 00:00:34,619
+cadastrar notícia para você mesmo
+
+16
+00:00:33,540 --> 00:00:36,900
+escrever.
+
+17
+00:00:34,619 --> 00:00:39,340
+Para achar uma matéria, digite em buscar
+
+18
+00:00:36,900 --> 00:00:42,060
+por título. Ao lado, você vê quantos
+
+19
+00:00:39,340 --> 00:00:44,819
+registros a lista tem. Logo abaixo ficam
+
+20
+00:00:42,060 --> 00:00:46,500
+os filtros, o status, a categoria, a
+
+21
+00:00:44,819 --> 00:00:48,279
+subcategoria e o período em que a
+
+22
+00:00:46,500 --> 00:00:50,520
+notícia foi publicada.
+
+23
+00:00:48,279 --> 00:00:53,400
+Os filtros de categoria e subcategoria
+
+24
+00:00:50,520 --> 00:00:55,680
+aceitam busca, é só digitar o nome. Com
+
+25
+00:00:53,400 --> 00:00:57,799
+algum filtro em uso, aparece o botão
+
+26
+00:00:55,680 --> 00:01:00,720
+limpar filtros com o número de filtros
+
+27
+00:00:57,799 --> 00:01:02,880
+ligados. Um clique tira todos. Cada
+
+28
+00:01:00,720 --> 00:01:05,040
+linha mostra o título, a categoria, quem
+
+29
+00:01:02,880 --> 00:01:07,480
+postou, a data, o status e as
+
+30
+00:01:05,040 --> 00:01:08,599
+visualizações. A estrela marca a notícia
+
+31
+00:01:07,480 --> 00:01:10,959
+em destaque.
+
+32
+00:01:08,599 --> 00:01:13,199
+Clique em data ou em views para ordenar
+
+33
+00:01:10,959 --> 00:01:16,000
+a lista. Um segundo clique inverte a
+
+34
+00:01:13,199 --> 00:01:18,599
+ordem. O status pode ser publicado,
+
+35
+00:01:16,000 --> 00:01:20,519
+rascunho, arquivado ou agendado.
+
+36
+00:01:18,599 --> 00:01:23,120
+Agendado é a notícia que só aparece no
+
+37
+00:01:20,519 --> 00:01:25,239
+site quando chegar a data. Em ações, a
+
+38
+00:01:23,120 --> 00:01:28,239
+chave publica ou tira a notícia do ar na
+
+39
+00:01:25,239 --> 00:01:30,279
+hora, sem abrir a matéria. O lápis abre
+
+40
+00:01:28,239 --> 00:01:32,839
+a notícia para editar. Clicar em
+
+41
+00:01:30,279 --> 00:01:35,400
+qualquer ponto da linha também abre. A
+
+42
+00:01:32,839 --> 00:01:37,519
+lixeira exclui uma notícia. O portal
+
+43
+00:01:35,400 --> 00:01:39,040
+pede confirmação porque essa ação não
+
+44
+00:01:37,519 --> 00:01:41,919
+pode ser desfeita.
+
+45
+00:01:39,040 --> 00:01:44,360
+Precisa apagar várias de uma vez? Marque
+
+46
+00:01:41,919 --> 00:01:46,440
+as caixinhas do lado esquerdo ou marque
+
+47
+00:01:44,360 --> 00:01:49,199
+a caixa do topo para selecionar a página
+
+48
+00:01:46,440 --> 00:01:51,279
+inteira. Aparece a faixa com quantas
+
+49
+00:01:49,199 --> 00:01:53,760
+notícias estão selecionadas nesta
+
+50
+00:01:51,279 --> 00:01:56,400
+página. Clique em excluir selecionadas e
+
+51
+00:01:53,760 --> 00:01:58,919
+confirme. Isso ajuda muito a limpar
+
+52
+00:01:56,400 --> 00:02:01,352
+notícias importadas que você não quer no
+
+53
+00:01:58,919 --> 00:02:03,752
+portal. A seleção vale só para a página
+
+54
+00:02:01,352 --> 00:02:06,952
+que está na tela. Lá embaixo fica a
+
+55
+00:02:03,752 --> 00:02:09,432
+paginação com 20 notícias por página.
+
+56
+00:02:06,952 --> 00:02:11,792
+Pronto! Agora você acha, publica e
+
+57
+00:02:09,432 --> 00:02:13,952
+organiza qualquer matéria em segundos.
+
+58
+00:02:11,792 --> 00:02:16,952
+No próximo vídeo, veja como cadastrar
+
+59
+00:02:13,952 --> 00:02:16,952
+uma notícia completa.
+

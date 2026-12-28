@@ -1,0 +1,400 @@
+1
+00:00:00,119 --> 00:00:04,039
+O banco de currículos reúne as pessoas
+
+2
+00:00:02,279 --> 00:00:05,960
+da sua cidade que estão procurando
+
+3
+00:00:04,039 --> 00:00:08,279
+emprego. Veja de onde vêm esses
+
+4
+00:00:05,960 --> 00:00:10,920
+currículos e como cuidar deles no
+
+5
+00:00:08,279 --> 00:00:12,920
+painel. Tudo começa no portal.
+
+6
+00:00:10,920 --> 00:00:15,239
+Na página de vagas, qualquer pessoa
+
+7
+00:00:12,920 --> 00:00:17,799
+clica em montar meu currículo, de graça
+
+8
+00:00:15,239 --> 00:00:19,520
+e sem criar conta. Ela responde sete
+
+9
+00:00:17,799 --> 00:00:22,280
+etapas simples e a inteligência
+
+10
+00:00:19,520 --> 00:00:24,319
+artificial ajuda a escrever o texto. No
+
+11
+00:00:22,280 --> 00:00:27,360
+fim, escolhe o modelo e a cor e baixa o
+
+12
+00:00:24,319 --> 00:00:29,200
+PDF. Logo abaixo, aparece o cartão
+
+13
+00:00:27,360 --> 00:00:31,559
+cadastrar meu currículo no banco de
+
+14
+00:00:29,200 --> 00:00:34,400
+talentos. Ela marca a autorização e
+
+15
+00:00:31,559 --> 00:00:36,959
+clica em cadastrar no banco de talentos.
+
+16
+00:00:34,400 --> 00:00:39,319
+Aí vem quatro perguntas rápidas, uma por
+
+17
+00:00:36,959 --> 00:00:41,319
+vez. Que tipo de trabalho ela procura,
+
+18
+00:00:39,319 --> 00:00:43,720
+como quer trabalhar e quando pode
+
+19
+00:00:41,319 --> 00:00:45,759
+começar. A última é opcional, a
+
+20
+00:00:43,720 --> 00:00:47,119
+pretensão salarial e o endereço de um
+
+21
+00:00:45,759 --> 00:00:49,400
+portfólio.
+
+22
+00:00:47,119 --> 00:00:51,759
+Na confirmação, ela pode abrir a prévia
+
+23
+00:00:49,400 --> 00:00:54,360
+de como a empresa vai ver o currículo.
+
+24
+00:00:51,759 --> 00:00:56,759
+Depois marca tenho 18 anos ou mais e
+
+25
+00:00:54,360 --> 00:00:57,639
+clica em cadastrar meu currículo.
+
+26
+00:00:56,759 --> 00:00:59,880
+Pronto.
+
+27
+00:00:57,639 --> 00:01:02,639
+O currículo entra no banco na hora. A
+
+28
+00:00:59,880 --> 00:01:04,440
+pessoa recebe um e-mail e em 60 dias o
+
+29
+00:01:02,639 --> 00:01:07,199
+portal pergunta se ela continua
+
+30
+00:01:04,440 --> 00:01:09,160
+procurando trabalho. No painel, abra
+
+31
+00:01:07,199 --> 00:01:11,400
+vagas de emprego e clique em banco de
+
+32
+00:01:09,160 --> 00:01:14,440
+currículos. Ele aparece quando o módulo
+
+33
+00:01:11,400 --> 00:01:16,440
+monte seu currículo está ligado. No topo
+
+34
+00:01:14,440 --> 00:01:18,839
+aparece quantos currículos estão no
+
+35
+00:01:16,440 --> 00:01:20,519
+banco. O botão exportar Excel baixa a
+
+36
+00:01:18,839 --> 00:01:22,919
+lista numa planilha.
+
+37
+00:01:20,519 --> 00:01:25,639
+Os quatro quadros mostram os currículos
+
+38
+00:01:22,919 --> 00:01:27,919
+visíveis, os novos em 30 dias, as
+
+39
+00:01:25,639 --> 00:01:30,639
+empresas que buscaram em 30 dias e as
+
+40
+00:01:27,919 --> 00:01:33,279
+buscas sem resultado. Logo abaixo ficam
+
+41
+00:01:30,639 --> 00:01:35,540
+quatro abas: currículos, denúncias, quem
+
+42
+00:01:33,279 --> 00:01:38,019
+viu e buscas sem resultado. Vamos
+
+43
+00:01:35,540 --> 00:01:40,540
+começar por currículos. Cada cartão
+
+44
+00:01:38,019 --> 00:01:43,139
+mostra a pessoa, o cargo, onde mora, sua
+
+45
+00:01:40,540 --> 00:01:45,300
+experiência, a escolaridade, a pretensão
+
+46
+00:01:43,139 --> 00:01:47,260
+e desde quando ela está no banco.
+
+47
+00:01:45,300 --> 00:01:50,019
+As etiquetas coloridas mostram o que a
+
+48
+00:01:47,260 --> 00:01:52,540
+pessoa procura, como fixo ou remoto, e
+
+49
+00:01:50,019 --> 00:01:54,620
+as principais habilidades. Do lado
+
+50
+00:01:52,540 --> 00:01:57,459
+esquerdo ficam os filtros, os mesmos que
+
+51
+00:01:54,620 --> 00:02:00,692
+as empresas usam. Comece por nome, cargo
+
+52
+00:01:57,459 --> 00:02:03,012
+ou habilidade. Também dá para por cargo,
+
+53
+00:02:00,692 --> 00:02:05,732
+cidade, escolaridade, competências e
+
+54
+00:02:03,012 --> 00:02:08,011
+idiomas. E ainda por experiência,
+
+55
+00:02:05,732 --> 00:02:09,371
+contratação, modelo, disponibilidade e
+
+56
+00:02:08,011 --> 00:02:11,532
+salário até.
+
+57
+00:02:09,371 --> 00:02:14,172
+Cada filtro em uso vira uma etiqueta em
+
+58
+00:02:11,532 --> 00:02:17,132
+cima da lista. Clique no X para tirar um
+
+59
+00:02:14,172 --> 00:02:19,772
+ou em limpar filtros para tirar todos.
+
+60
+00:02:17,132 --> 00:02:21,492
+Em ordenar por, escolha mais recentes,
+
+61
+00:02:19,772 --> 00:02:23,732
+mais relevantes ou nome.
+
+62
+00:02:21,492 --> 00:02:26,012
+No fim de cada cartão ficam os atalhos.
+
+63
+00:02:23,732 --> 00:02:27,972
+O olho abre o currículo, o botão verde
+
+64
+00:02:26,012 --> 00:02:30,892
+chama no WhatsApp e o do lado baixa o
+
+65
+00:02:27,972 --> 00:02:33,332
+PDF. Abrindo o currículo, você vê o
+
+66
+00:02:30,892 --> 00:02:34,872
+contato com os botões chamar no WhatsApp
+
+67
+00:02:33,332 --> 00:02:36,952
+e mandar e-mail.
+
+68
+00:02:34,872 --> 00:02:39,592
+Em no banco de talentos aparecem a data
+
+69
+00:02:36,952 --> 00:02:41,952
+em que a pessoa entrou, a autorização, o
+
+70
+00:02:39,592 --> 00:02:44,192
+que ela procura, a disponibilidade e a
+
+71
+00:02:41,952 --> 00:02:46,112
+pretensão. Do lado direito fica o
+
+72
+00:02:44,192 --> 00:02:48,632
+currículo completo, do jeito que a
+
+73
+00:02:46,112 --> 00:02:51,552
+pessoa montou. Baixar PDF salva uma
+
+74
+00:02:48,632 --> 00:02:53,912
+cópia. Se precisar remover do banco,
+
+75
+00:02:51,552 --> 00:02:56,712
+tira o currículo na hora. O painel pede
+
+76
+00:02:53,912 --> 00:02:58,832
+confirmação e avisa a pessoa por e-mail.
+
+77
+00:02:56,712 --> 00:03:00,712
+Agora a aba denúncias.
+
+78
+00:02:58,832 --> 00:03:02,992
+Aqui chegam as denúncias das empresas
+
+79
+00:03:00,712 --> 00:03:05,672
+sobre um currículo e as dos candidatos
+
+80
+00:03:02,992 --> 00:03:08,032
+sobre uma empresa. Em cada uma você pode
+
+81
+00:03:05,672 --> 00:03:10,392
+arquivar, remover currículo ou bloquear
+
+82
+00:03:08,032 --> 00:03:12,672
+empresa, conforme o caso. O painel
+
+83
+00:03:10,392 --> 00:03:15,192
+sempre pede confirmação. Empresa
+
+84
+00:03:12,672 --> 00:03:17,872
+bloqueada não busca no banco e as vagas
+
+85
+00:03:15,192 --> 00:03:20,432
+dela saem do ar. Ela aparece em empresas
+
+86
+00:03:17,872 --> 00:03:22,712
+bloqueadas com o botão desbloquear.
+
+87
+00:03:20,432 --> 00:03:25,112
+Em quem viu, você acompanha qual empresa
+
+88
+00:03:22,712 --> 00:03:27,952
+abriu a ficha ou baixou o PDF de cada
+
+89
+00:03:25,112 --> 00:03:30,152
+currículo com dia e hora. E em buscas
+
+90
+00:03:27,952 --> 00:03:32,952
+sem resultado aparece o que as empresas
+
+91
+00:03:30,152 --> 00:03:35,272
+procuraram nos últimos 30 dias sem achar
+
+92
+00:03:32,952 --> 00:03:37,952
+ninguém. Vale divulgar o banco para esse
+
+93
+00:03:35,272 --> 00:03:39,992
+perfil. As empresas com plano de vagas
+
+94
+00:03:37,952 --> 00:03:42,272
+que inclui o banco consultam esses
+
+95
+00:03:39,992 --> 00:03:44,312
+currículos pela área delas. Temos um
+
+96
+00:03:42,272 --> 00:03:46,712
+vídeo só sobre isso.
+
+97
+00:03:44,312 --> 00:03:48,952
+Pronto! Agora você acompanha o banco de
+
+98
+00:03:46,712 --> 00:03:50,872
+talentos da sua cidade, do currículo
+
+99
+00:03:48,952 --> 00:03:53,112
+montado no portal até o contato da
+
+100
+00:03:50,872 --> 00:03:53,112
+empresa.
+

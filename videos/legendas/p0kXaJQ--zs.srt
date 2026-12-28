@@ -1,0 +1,672 @@
+1
+00:00:00,180 --> 00:00:04,340
+Com a função redes sociais, o portal
+
+2
+00:00:02,420 --> 00:00:06,820
+posta sozinho as suas notícias no
+
+3
+00:00:04,340 --> 00:00:09,260
+Instagram, no Facebook e nos grupos de
+
+4
+00:00:06,820 --> 00:00:11,380
+WhatsApp que você escolher. Antes de
+
+5
+00:00:09,260 --> 00:00:12,939
+começar, é importante conectar a sua
+
+6
+00:00:11,380 --> 00:00:14,699
+conta do ChatGPT.
+
+7
+00:00:12,939 --> 00:00:17,100
+Em configurações gerais, clique em
+
+8
+00:00:14,699 --> 00:00:20,180
+entrar com o ChatGPT e pode ser a conta
+
+9
+00:00:17,100 --> 00:00:22,819
+gratuita. No menu lateral, abra notícias
+
+10
+00:00:20,180 --> 00:00:25,020
+e clique em redes sociais. A mesma tela
+
+11
+00:00:22,819 --> 00:00:26,459
+também fica nos menus vagas de emprego e
+
+12
+00:00:25,020 --> 00:00:28,979
+especialistas.
+
+13
+00:00:26,459 --> 00:00:31,059
+No topo, três cartões resumem tudo.
+
+14
+00:00:28,979 --> 00:00:33,259
+Postagem automática nos seus grupos,
+
+15
+00:00:31,059 --> 00:00:35,779
+cada grupo recebe só o que interessa e
+
+16
+00:00:33,259 --> 00:00:38,380
+ou envie na mão, quando quiser. Logo
+
+17
+00:00:35,779 --> 00:00:40,580
+abaixo, em suas redes sociais, ficam os
+
+18
+00:00:38,380 --> 00:00:43,319
+cartões do WhatsApp, do Instagram e do
+
+19
+00:00:40,580 --> 00:00:45,680
+Facebook. Vamos começar pelo WhatsApp.
+
+20
+00:00:43,319 --> 00:00:48,759
+Use o WhatsApp do celular que participa
+
+21
+00:00:45,680 --> 00:00:51,560
+dos grupos. Clique em conectar WhatsApp.
+
+22
+00:00:48,759 --> 00:00:53,360
+Abre a janela com o QR code. No celular,
+
+23
+00:00:51,560 --> 00:00:55,439
+abra o WhatsApp, toque em aparelhos
+
+24
+00:00:53,360 --> 00:00:57,919
+conectados e depois em conectar um
+
+25
+00:00:55,439 --> 00:01:00,000
+aparelho. Aponte a câmera para o QR
+
+26
+00:00:57,919 --> 00:01:01,840
+code. Se ele expirar antes, clique em
+
+27
+00:01:00,000 --> 00:01:04,000
+gerar novo QR code.
+
+28
+00:01:01,840 --> 00:01:06,040
+Pronto. Assim que o número conecta, o
+
+29
+00:01:04,000 --> 00:01:09,400
+portal já abre a janela novo grupo de
+
+30
+00:01:06,040 --> 00:01:11,360
+notícias. Em qual grupo? Digite o nome
+
+31
+00:01:09,400 --> 00:01:13,760
+para achar o grupo. O grupo em que só
+
+32
+00:01:11,360 --> 00:01:16,879
+administradores mandam mensagens aparece
+
+33
+00:01:13,760 --> 00:01:19,000
+apagado, com cadeado. Nesse caso, peça
+
+34
+00:01:16,879 --> 00:01:22,120
+para virar administrador do grupo e ele
+
+35
+00:01:19,000 --> 00:01:24,199
+fica liberado. Escolha o grupo na lista.
+
+36
+00:01:22,120 --> 00:01:26,319
+Em quais notícias vão para este grupo?
+
+37
+00:01:24,199 --> 00:01:29,199
+Marque as origens, manuais escritas pela
+
+38
+00:01:26,319 --> 00:01:31,440
+redação com IA e RSS importadas de
+
+39
+00:01:29,199 --> 00:01:34,239
+outros sites. Se o grupo estiver
+
+40
+00:01:31,440 --> 00:01:36,360
+recebendo demais, desmarque a RSS.
+
+41
+00:01:34,239 --> 00:01:38,800
+Em de quais assuntos, escolha as
+
+42
+00:01:36,360 --> 00:01:41,239
+categorias e subcategorias como esportes
+
+43
+00:01:38,800 --> 00:01:43,879
+para o grupo de esportes. Sem escolher,
+
+44
+00:01:41,239 --> 00:01:46,239
+ele recebe todos. O resumo embaixo
+
+45
+00:01:43,879 --> 00:01:49,279
+confirma o que o grupo vai receber, até
+
+46
+00:01:46,239 --> 00:01:51,160
+15 por dia. Clique em salvar grupo. De
+
+47
+00:01:49,279 --> 00:01:53,199
+volta ao cartão, você vê o número
+
+48
+00:01:51,160 --> 00:01:55,680
+conectado, os grupos em uso e os
+
+49
+00:01:53,199 --> 00:01:58,120
+enviados hoje. Logo abaixo, em onde
+
+50
+00:01:55,680 --> 00:02:00,372
+postar, ficam três colunas: notícias,
+
+51
+00:01:58,120 --> 00:02:02,932
+artigos e vagas. Cada uma aceita até
+
+52
+00:02:00,372 --> 00:02:05,172
+cinco grupos e o mesmo grupo pode estar
+
+53
+00:02:02,932 --> 00:02:08,292
+em mais de uma coluna. Por exemplo, o
+
+54
+00:02:05,172 --> 00:02:10,451
+grupo principal recebe notícias e vagas.
+
+55
+00:02:08,292 --> 00:02:13,172
+Para mais um grupo, clique em adicionar
+
+56
+00:02:10,451 --> 00:02:15,732
+grupo na coluna. Em artigos, o filtro é
+
+57
+00:02:13,172 --> 00:02:18,012
+de quais especialistas. Em vagas,
+
+58
+00:02:15,732 --> 00:02:20,532
+escolha todas as vagas do portal e dos
+
+59
+00:02:18,012 --> 00:02:22,292
+contratantes ou só as vagas pagas dos
+
+60
+00:02:20,532 --> 00:02:24,572
+contratantes com plano.
+
+61
+00:02:22,292 --> 00:02:26,892
+Cada grupo mostra as etiquetas do filtro
+
+62
+00:02:24,572 --> 00:02:30,492
+e a barra de envios do dia, como três de
+
+63
+00:02:26,892 --> 00:02:32,812
+15 hoje. Cada grupo recebe no máximo 15
+
+64
+00:02:30,492 --> 00:02:35,132
+por dia de cada tipo. É um limite do
+
+65
+00:02:32,812 --> 00:02:37,732
+sistema para não incomodar quem está no
+
+66
+00:02:35,132 --> 00:02:39,932
+grupo. Para mudar o filtro, clique no
+
+67
+00:02:37,732 --> 00:02:42,212
+lápis do grupo. Para tirar o grupo,
+
+68
+00:02:39,932 --> 00:02:44,252
+clique na lixeira e confirme.
+
+69
+00:02:42,212 --> 00:02:47,172
+Se o WhatsApp parar de postar, o cartão
+
+70
+00:02:44,252 --> 00:02:49,572
+mostra não está postando com o motivo e
+
+71
+00:02:47,172 --> 00:02:52,132
+o portal avisa você por e-mail. Para
+
+72
+00:02:49,572 --> 00:02:53,612
+trocar de número, clique em desconectar
+
+73
+00:02:52,132 --> 00:02:56,012
+e conecte o novo.
+
+74
+00:02:53,612 --> 00:02:58,652
+O WhatsApp está pronto. Agora vamos
+
+75
+00:02:56,012 --> 00:03:01,012
+conectar o Instagram e o Facebook. É a
+
+76
+00:02:58,652 --> 00:03:03,812
+IA que escreve a legenda de cada post.
+
+77
+00:03:01,012 --> 00:03:05,932
+Sem ela, a postagem automática não liga.
+
+78
+00:03:03,812 --> 00:03:08,292
+Em suas redes sociais, à direita do
+
+79
+00:03:05,932 --> 00:03:11,212
+WhatsApp, ficam os cartões Instagram e
+
+80
+00:03:08,292 --> 00:03:13,332
+Facebook. Vamos começar pelo Instagram.
+
+81
+00:03:11,212 --> 00:03:16,212
+A conta precisa ser profissional, do
+
+82
+00:03:13,332 --> 00:03:18,892
+tipo empresa ou criador de conteúdo.
+
+83
+00:03:16,212 --> 00:03:20,532
+Se a sua ainda é pessoal, clique em como
+
+84
+00:03:18,892 --> 00:03:23,212
+transformo o meu Instagram em
+
+85
+00:03:20,532 --> 00:03:25,532
+profissional. A janela mostra o passo a
+
+86
+00:03:23,212 --> 00:03:27,772
+passo. No celular, abra o Instagram,
+
+87
+00:03:25,532 --> 00:03:29,172
+entre no seu perfil e toque no menu no
+
+88
+00:03:27,772 --> 00:03:31,572
+canto de cima.
+
+89
+00:03:29,172 --> 00:03:34,292
+Procure tipo de conta e ferramentas e
+
+90
+00:03:31,572 --> 00:03:36,572
+toque em mudar para conta profissional.
+
+91
+00:03:34,292 --> 00:03:38,932
+Escolha uma categoria e depois empresa
+
+92
+00:03:36,572 --> 00:03:41,172
+ou criador de conteúdo. É de graça.
+
+93
+00:03:38,932 --> 00:03:43,892
+Feito isso, volte ao painel e clique em
+
+94
+00:03:41,172 --> 00:03:46,652
+entendi. Agora, no cartão do Instagram,
+
+95
+00:03:43,892 --> 00:03:48,412
+clique em conectar Instagram. Abre uma
+
+96
+00:03:46,652 --> 00:03:50,292
+janela da Meta, que é a dona do
+
+97
+00:03:48,412 --> 00:03:52,172
+Instagram e do Facebook.
+
+98
+00:03:50,292 --> 00:03:54,572
+O painel continua aberto e mostra
+
+99
+00:03:52,172 --> 00:03:56,732
+aguardando sua autorização. Se você
+
+100
+00:03:54,572 --> 00:03:59,612
+fechar a janela sem querer, clique em
+
+101
+00:03:56,732 --> 00:04:01,852
+abrir de novo. Na janela da Meta, entre
+
+102
+00:03:59,612 --> 00:04:04,214
+com a sua conta se ela pedir.
+
+103
+00:04:01,852 --> 00:04:06,334
+Escolha o seu portfólio empresarial. Se
+
+104
+00:04:04,214 --> 00:04:09,294
+você ainda não tem um, a própria Meta
+
+105
+00:04:06,334 --> 00:04:11,294
+pede para criar. Depois, marque a conta
+
+106
+00:04:09,294 --> 00:04:12,394
+do Instagram do portal e confirme as
+
+107
+00:04:11,294 --> 00:04:14,374
+permissões.
+
+108
+00:04:12,394 --> 00:04:16,974
+Sem marcar a conta, o portal não
+
+109
+00:04:14,374 --> 00:04:19,534
+consegue postar. Quando você termina, a
+
+110
+00:04:16,974 --> 00:04:21,493
+janela fecha sozinha. Se a Meta liberou
+
+111
+00:04:19,534 --> 00:04:24,494
+mais de uma conta, escolha em qual o
+
+112
+00:04:21,493 --> 00:04:26,694
+portal deve postar e clique em salvar.
+
+113
+00:04:24,494 --> 00:04:28,694
+Pronto! O aviso Instagram conectado
+
+114
+00:04:26,694 --> 00:04:30,734
+aparece. O cartão mostra o nome da
+
+115
+00:04:28,694 --> 00:04:34,134
+conta, onde o portal posta e quando saiu
+
+116
+00:04:30,734 --> 00:04:36,414
+o último post. Agora, o Facebook.
+
+117
+00:04:34,134 --> 00:04:38,614
+O portal posta em página do Facebook e
+
+118
+00:04:36,414 --> 00:04:41,174
+não em perfil pessoal. Você precisa ser
+
+119
+00:04:38,614 --> 00:04:43,494
+administrador da página. Se você ainda
+
+120
+00:04:41,174 --> 00:04:45,514
+não tem uma página, clique em como crio
+
+121
+00:04:43,494 --> 00:04:48,754
+uma página? A janela mostra o passo a
+
+122
+00:04:45,514 --> 00:04:51,114
+passo e é de graça. No cartão, clique em
+
+123
+00:04:48,754 --> 00:04:52,794
+conectar Facebook. Na janela da Meta,
+
+124
+00:04:51,114 --> 00:04:54,834
+marque a página do seu portal e
+
+125
+00:04:52,794 --> 00:04:55,894
+confirme, sem desmarcar nenhuma
+
+126
+00:04:54,834 --> 00:04:58,234
+permissão.
+
+127
+00:04:55,894 --> 00:05:00,554
+Se você administra mais de uma página,
+
+128
+00:04:58,234 --> 00:05:03,074
+escolha em qual o portal deve postar e
+
+129
+00:05:00,554 --> 00:05:05,154
+clique em salvar. Com as duas redes
+
+130
+00:05:03,074 --> 00:05:07,194
+conectadas, desça até postagem
+
+131
+00:05:05,154 --> 00:05:09,394
+automática e ligue a chave.
+
+132
+00:05:07,194 --> 00:05:11,074
+Em onde postar, marque as redes,
+
+133
+00:05:09,394 --> 00:05:13,474
+Instagram feed, Instagram story,
+
+134
+00:05:11,074 --> 00:05:15,874
+Facebook post e WhatsApp grupo. Tudo
+
+135
+00:05:13,474 --> 00:05:18,234
+salva na hora. Se uma rede aparecer
+
+136
+00:05:15,874 --> 00:05:20,074
+apagada, com o texto não conectado,
+
+137
+00:05:18,234 --> 00:05:21,294
+volte ao cartão dela e clique em
+
+138
+00:05:20,074 --> 00:05:23,314
+conectar.
+
+139
+00:05:21,294 --> 00:05:25,394
+No feed e no Facebook, o post sai com o
+
+140
+00:05:23,314 --> 00:05:28,074
+card da matéria, a legenda escrita pela
+
+141
+00:05:25,394 --> 00:05:30,914
+IA, o link e as hashtags. No Stories,
+
+142
+00:05:28,074 --> 00:05:32,714
+sai só a imagem. Atenção, o filtro por
+
+143
+00:05:30,914 --> 00:05:34,914
+assunto vale só para os grupos de
+
+144
+00:05:32,714 --> 00:05:37,834
+WhatsApp. No Instagram e no Facebook,
+
+145
+00:05:34,914 --> 00:05:40,514
+saem todas as notícias e artigos novos.
+
+146
+00:05:37,834 --> 00:05:42,714
+Cada rede recebe até 30 posts por dia.
+
+147
+00:05:40,514 --> 00:05:44,954
+No Instagram, o feed e o story contam
+
+148
+00:05:42,714 --> 00:05:47,554
+separado. A mesma notícia nos dois conta
+
+149
+00:05:44,954 --> 00:05:49,834
+como dois posts. Se você não quer tudo
+
+150
+00:05:47,554 --> 00:05:52,514
+em uma rede, desmarque essa rede em onde
+
+151
+00:05:49,834 --> 00:05:54,234
+postar e poste só as matérias escolhidas
+
+152
+00:05:52,514 --> 00:05:56,154
+com o botão postar.
+
+153
+00:05:54,234 --> 00:05:58,354
+O portal posta o que for publicado
+
+154
+00:05:56,154 --> 00:06:01,234
+depois de ligar. O que já estava no ar
+
+155
+00:05:58,354 --> 00:06:03,674
+não sai sozinho. Para usar outra conta,
+
+156
+00:06:01,234 --> 00:06:06,015
+clique em trocar conta, no Instagram, ou
+
+157
+00:06:03,674 --> 00:06:08,375
+em trocar página, no Facebook. Para
+
+158
+00:06:06,015 --> 00:06:11,375
+parar de postar, clique em desconectar e
+
+159
+00:06:08,375 --> 00:06:13,495
+confirme. Se a conexão cair, o cartão
+
+160
+00:06:11,375 --> 00:06:16,015
+mostra não está postando com o motivo.
+
+161
+00:06:13,495 --> 00:06:18,455
+Clique em conectar de novo. Se você
+
+162
+00:06:16,015 --> 00:06:20,655
+cancelar no meio do caminho, aparece não
+
+163
+00:06:18,455 --> 00:06:23,695
+foi possível conectar. É só clicar em
+
+164
+00:06:20,655 --> 00:06:25,735
+conectar e tentar de novo. Pronto.
+
+165
+00:06:23,695 --> 00:06:27,975
+Agora cada notícia do seu portal também
+
+166
+00:06:25,735 --> 00:06:30,135
+vai para o Instagram, o Facebook e os
+
+167
+00:06:27,975 --> 00:06:32,335
+grupos de WhatsApp sem você sair do
+
+168
+00:06:30,135 --> 00:06:32,335
+painel.
+

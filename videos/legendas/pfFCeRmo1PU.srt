@@ -1,0 +1,288 @@
+1
+00:00:00,180 --> 00:00:04,699
+A prefeitura já divulgou a escala? Então
+
+2
+00:00:02,380 --> 00:00:07,460
+você não precisa lançar dia por dia. A
+
+3
+00:00:04,699 --> 00:00:09,699
+IA lê o arquivo ou pesquisa para você.
+
+4
+00:00:07,460 --> 00:00:11,779
+Antes de começar, é importante conectar
+
+5
+00:00:09,699 --> 00:00:13,699
+a sua conta do chat GPT. Em
+
+6
+00:00:11,779 --> 00:00:15,739
+configurações gerais, clique em entrar
+
+7
+00:00:13,699 --> 00:00:18,139
+com o chat GPT. E pode ser a conta
+
+8
+00:00:15,739 --> 00:00:20,540
+gratuita. No menu lateral, abra
+
+9
+00:00:18,139 --> 00:00:23,340
+farmácias de plantão e clique em escala
+
+10
+00:00:20,540 --> 00:00:25,219
+do mês. Escolha o mês no topo. Se você
+
+11
+00:00:23,340 --> 00:00:28,500
+tem um arquivo, clique em enviar escala
+
+12
+00:00:25,219 --> 00:00:30,459
+pronta. Vale PDF, Word ou foto. Arraste
+
+13
+00:00:28,500 --> 00:00:31,420
+o arquivo para a janela ou clique para
+
+14
+00:00:30,459 --> 00:00:33,700
+escolher.
+
+15
+00:00:31,420 --> 00:00:36,419
+Nada vai ao site antes de você conferir
+
+16
+00:00:33,700 --> 00:00:39,139
+e publicar. A leitura passa por quatro
+
+17
+00:00:36,419 --> 00:00:41,060
+etapas: lendo o arquivo, achando dias e
+
+18
+00:00:39,139 --> 00:00:43,680
+horários, conferindo farmácias no
+
+19
+00:00:41,060 --> 00:00:45,639
+cadastro e montando o rascunho.
+
+20
+00:00:43,680 --> 00:00:48,319
+Não tem o arquivo? Clique em pesquisar
+
+21
+00:00:45,639 --> 00:00:50,360
+com IA. O mês e a cidade já vêm da
+
+22
+00:00:48,319 --> 00:00:52,319
+escala aberta. Se souber onde está a
+
+23
+00:00:50,360 --> 00:00:54,840
+escala, cole o link da página da
+
+24
+00:00:52,319 --> 00:00:57,159
+prefeitura. É opcional. Clique em
+
+25
+00:00:54,840 --> 00:00:59,360
+pesquisar. A IA procura a escala na
+
+26
+00:00:57,159 --> 00:01:02,279
+prefeitura e na Secretaria de Saúde e
+
+27
+00:00:59,360 --> 00:01:03,279
+traz também as farmácias 24 horas da
+
+28
+00:01:02,279 --> 00:01:05,760
+cidade.
+
+29
+00:01:03,279 --> 00:01:07,680
+Nada vai ao ar pela IA. Se ela só achar
+
+30
+00:01:05,760 --> 00:01:10,040
+notícia ou rede social, avisa que a
+
+31
+00:01:07,680 --> 00:01:12,680
+fonte não é oficial. Quando a leitura
+
+32
+00:01:10,040 --> 00:01:15,440
+termina, a conferência abre sozinha.
+
+33
+00:01:12,680 --> 00:01:17,559
+Escala de dezembro, o que foi lido? No
+
+34
+00:01:15,440 --> 00:01:19,959
+topo, você vê de onde veio a escala, com
+
+35
+00:01:17,559 --> 00:01:22,559
+o botão abrir arquivo ou abrir fonte
+
+36
+00:01:19,959 --> 00:01:24,839
+para comparar. Farmácia que não estava
+
+37
+00:01:22,559 --> 00:01:27,040
+no cadastro aparece como nova e é
+
+38
+00:01:24,839 --> 00:01:29,279
+cadastrada sozinha quando você leva a
+
+39
+00:01:27,040 --> 00:01:31,440
+escala para o calendário.
+
+40
+00:01:29,279 --> 00:01:33,760
+Se o nome lido parece com uma farmácia
+
+41
+00:01:31,440 --> 00:01:36,599
+que você já tem, a tela avisa que ela
+
+42
+00:01:33,760 --> 00:01:38,599
+foi reconhecida. Na tabela, cada linha
+
+43
+00:01:36,599 --> 00:01:40,639
+tem o dia, a farmácia e o horário.
+
+44
+00:01:38,599 --> 00:01:43,279
+Desmarque na coluna levar o que não
+
+45
+00:01:40,639 --> 00:01:46,319
+quiser. Linha diferente do calendário,
+
+46
+00:01:43,279 --> 00:01:49,199
+escolha usar a do arquivo ou manter. As
+
+47
+00:01:46,319 --> 00:01:51,559
+farmácias 24 horas entram somando ao
+
+48
+00:01:49,199 --> 00:01:52,680
+plantão do dia, sem apagar a farmácia da
+
+49
+00:01:51,559 --> 00:01:54,519
+escala.
+
+50
+00:01:52,680 --> 00:01:57,279
+Linha ilegível ou que já está no
+
+51
+00:01:54,519 --> 00:01:59,932
+calendário, fica apagada e não entra.
+
+52
+00:01:57,279 --> 00:02:02,732
+Clique em levar para o calendário. As
+
+53
+00:01:59,932 --> 00:02:05,212
+entram como rascunho e você confere tudo
+
+54
+00:02:02,732 --> 00:02:07,492
+no próprio calendário. Não gostou do que
+
+55
+00:02:05,212 --> 00:02:09,692
+foi lido? Clique em descartar tudo e
+
+56
+00:02:07,492 --> 00:02:11,652
+nada muda. Pronto.
+
+57
+00:02:09,692 --> 00:02:14,332
+Agora é só conferir os dias e clicar em
+
+58
+00:02:11,652 --> 00:02:16,132
+publicar, como no vídeo anterior. E se a
+
+59
+00:02:14,332 --> 00:02:19,572
+sua cidade não tem escala de plantão,
+
+60
+00:02:16,132 --> 00:02:20,892
+escolha não só farmácias 24 horas no
+
+61
+00:02:19,572 --> 00:02:23,532
+topo da tela.
+
+62
+00:02:20,892 --> 00:02:26,892
+Aí aparecem os botões cadastrar farmácia
+
+63
+00:02:23,532 --> 00:02:30,012
+24 horas e buscar farmácias 24 horas com
+
+64
+00:02:26,892 --> 00:02:32,372
+IA. Na busca, a IA procura na internet
+
+65
+00:02:30,012 --> 00:02:35,612
+as farmácias da cidade que abrem 24
+
+66
+00:02:32,372 --> 00:02:37,492
+horas. Clique em buscar. Cada uma traz o
+
+67
+00:02:35,612 --> 00:02:39,972
+endereço e o link de onde veio a
+
+68
+00:02:37,492 --> 00:02:42,932
+informação. Marque as que entram no site
+
+69
+00:02:39,972 --> 00:02:44,892
+e clique em levar para o site. Pronto.
+
+70
+00:02:42,932 --> 00:02:47,052
+Com a IA lendo a escala, o plantão do
+
+71
+00:02:44,892 --> 00:02:49,412
+mês fica pronto em minutos, sem digitar
+
+72
+00:02:47,052 --> 00:02:49,412
+dia por dia.
+

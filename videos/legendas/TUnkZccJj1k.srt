@@ -1,0 +1,240 @@
+1
+00:00:00,180 --> 00:00:04,619
+Em classificados, moradores e empresas
+
+2
+00:00:02,339 --> 00:00:07,019
+da cidade anunciam o que querem vender,
+
+3
+00:00:04,619 --> 00:00:09,659
+alugar ou oferecer. E quem cria os
+
+4
+00:00:07,019 --> 00:00:12,380
+anúncios são os próprios clientes. No
+
+5
+00:00:09,659 --> 00:00:14,300
+menu lateral, abra classificados. Ali
+
+6
+00:00:12,380 --> 00:00:16,940
+estão listar anúncios, novo anúncio,
+
+7
+00:00:14,300 --> 00:00:19,059
+categorias e anunciantes. Em listar
+
+8
+00:00:16,940 --> 00:00:21,299
+anúncios, você acompanha tudo o que está
+
+9
+00:00:19,059 --> 00:00:23,459
+no portal. O total, quantos estão
+
+10
+00:00:21,299 --> 00:00:25,540
+publicados no site e quantos estão
+
+11
+00:00:23,459 --> 00:00:27,579
+incompletos, sem foto.
+
+12
+00:00:25,540 --> 00:00:29,620
+No topo, o aviso lembra que quem quer
+
+13
+00:00:27,579 --> 00:00:32,380
+vender pode criar a conta grátis e
+
+14
+00:00:29,620 --> 00:00:34,740
+publicar sozinho. Copie o link ou envie
+
+15
+00:00:32,380 --> 00:00:36,860
+no WhatsApp. Use as abas todos
+
+16
+00:00:34,740 --> 00:00:39,459
+publicados no site e incompletos, a
+
+17
+00:00:36,860 --> 00:00:40,759
+busca, a categoria e o status para achar
+
+18
+00:00:39,459 --> 00:00:42,840
+qualquer anúncio.
+
+19
+00:00:40,759 --> 00:00:45,080
+Cada linha mostra a foto, o título, o
+
+20
+00:00:42,840 --> 00:00:46,919
+anunciante, a categoria, o preço, o
+
+21
+00:00:45,080 --> 00:00:49,439
+local, os cliques no WhatsApp e o
+
+22
+00:00:46,919 --> 00:00:50,520
+status. O selo destaque aparece abaixo
+
+23
+00:00:49,439 --> 00:00:52,680
+do título.
+
+24
+00:00:50,520 --> 00:00:55,520
+Nas ações, você vê o anúncio no site,
+
+25
+00:00:52,680 --> 00:00:57,720
+edita, marca como vendido ou exclui. O
+
+26
+00:00:55,520 --> 00:00:59,880
+novo anúncio pelo painel é opcional,
+
+27
+00:00:57,720 --> 00:01:00,680
+para casos especiais, como ajudar um
+
+28
+00:00:59,880 --> 00:01:02,799
+cliente.
+
+29
+00:01:00,680 --> 00:01:05,480
+No dia a dia, cada anunciante publica
+
+30
+00:01:02,799 --> 00:01:07,599
+pela própria área. Em categorias, você
+
+31
+00:01:05,480 --> 00:01:09,879
+organiza as seções, como imóveis,
+
+32
+00:01:07,599 --> 00:01:12,160
+veículos e eletrônicos. Clique em nova
+
+33
+00:01:09,879 --> 00:01:13,959
+categoria, dê um nome, escolha um ícone
+
+34
+00:01:12,160 --> 00:01:16,400
+e uma cor e salve.
+
+35
+00:01:13,959 --> 00:01:18,480
+Cada categoria pode ter subcategorias
+
+36
+00:01:16,400 --> 00:01:21,400
+criadas em nova subcategoria e pode
+
+37
+00:01:18,480 --> 00:01:23,199
+ficar ativa ou inativa. Em anunciantes,
+
+38
+00:01:21,400 --> 00:01:25,360
+ficam as pessoas e empresas que
+
+39
+00:01:23,199 --> 00:01:26,879
+anunciam, com o e-mail de acesso e o
+
+40
+00:01:25,360 --> 00:01:29,480
+selo de verificado.
+
+41
+00:01:26,879 --> 00:01:31,400
+Temos um vídeo só sobre essa tela. Os
+
+42
+00:01:29,480 --> 00:01:33,839
+planos de classificados ficam em meus
+
+43
+00:01:31,400 --> 00:01:36,279
+planos. Os limites já vêm prontos.
+
+44
+00:01:33,839 --> 00:01:38,040
+Quantos anúncios no ar, por quantos dias
+
+45
+00:01:36,279 --> 00:01:40,279
+e com quantas fotos.
+
+46
+00:01:38,040 --> 00:01:42,639
+Ali você muda o nome do plano, o preço,
+
+47
+00:01:40,279 --> 00:01:45,239
+se ele está à venda. Quando o cliente
+
+48
+00:01:42,639 --> 00:01:48,199
+publica, o anúncio pode passar pela sua
+
+49
+00:01:45,239 --> 00:01:49,599
+aprovação em aprovações e denúncias. Lá
+
+50
+00:01:48,199 --> 00:01:52,319
+também chegam as denúncias dos
+
+51
+00:01:49,599 --> 00:01:54,559
+visitantes. No site, a página de
+
+52
+00:01:52,319 --> 00:01:56,639
+classificados tem busca, filtros por
+
+53
+00:01:54,559 --> 00:01:59,000
+categoria, condição e troca, e os
+
+54
+00:01:56,639 --> 00:02:01,492
+anúncios separados por categoria.
+
+55
+00:01:59,000 --> 00:02:04,012
+E o quadro anuncie classificado com o
+
+56
+00:02:01,492 --> 00:02:07,252
+botão quero anunciar, leva o visitante a
+
+57
+00:02:04,012 --> 00:02:09,292
+criar a conta e anunciar. Pronto. Você
+
+58
+00:02:07,252 --> 00:02:11,492
+cuida das categorias, dos planos e da
+
+59
+00:02:09,292 --> 00:02:13,932
+qualidade e os seus clientes publicam
+
+60
+00:02:11,492 --> 00:02:13,932
+sozinhos.
+

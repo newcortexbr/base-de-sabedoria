@@ -1,0 +1,292 @@
+1
+00:00:00,159 --> 00:00:04,880
+Fotos enviadas é a porta de entrada do
+
+2
+00:00:02,319 --> 00:00:06,679
+radar de preços. Aqui chegam as fotos de
+
+3
+00:00:04,880 --> 00:00:09,479
+preços que os moradores mandam pelo
+
+4
+00:00:06,679 --> 00:00:12,039
+site. Antes de começar, é importante
+
+5
+00:00:09,479 --> 00:00:13,960
+conectar a sua conta do chat GPT. Em
+
+6
+00:00:12,039 --> 00:00:16,000
+configurações gerais, clique em entrar
+
+7
+00:00:13,960 --> 00:00:19,079
+com o chat GPT e pode ser a conta
+
+8
+00:00:16,000 --> 00:00:21,159
+gratuita. É ela que lê as fotos. Sem a
+
+9
+00:00:19,079 --> 00:00:23,399
+conexão, a foto aprovada não é lida e
+
+10
+00:00:21,159 --> 00:00:26,040
+fica com erro pedindo a conexão.
+
+11
+00:00:23,399 --> 00:00:28,799
+No site, o morador clica em enviar preço
+
+12
+00:00:26,040 --> 00:00:31,079
+e segue quatro passos. Primeiro, escolhe
+
+13
+00:00:28,799 --> 00:00:33,319
+a categoria e o estabelecimento. Se o
+
+14
+00:00:31,079 --> 00:00:35,799
+estabelecimento ainda não está no radar,
+
+15
+00:00:33,319 --> 00:00:37,240
+ele procura no Google Maps ou cadastra
+
+16
+00:00:35,799 --> 00:00:38,959
+manualmente.
+
+17
+00:00:37,240 --> 00:00:41,560
+Depois, manda até cinco fotos de
+
+18
+00:00:38,959 --> 00:00:43,360
+produtos ou a foto de um encarte. No
+
+19
+00:00:41,560 --> 00:00:46,040
+posto, dá para mandar só o preço, sem
+
+20
+00:00:43,360 --> 00:00:48,779
+foto. Por último, ele deixa o nome e o
+
+21
+00:00:46,040 --> 00:00:51,180
+WhatsApp e clica em enviar preço.
+
+22
+00:00:48,779 --> 00:00:53,979
+No painel, abra radar de preços e clique
+
+23
+00:00:51,180 --> 00:00:56,259
+em fotos enviadas. No topo, os quadros
+
+24
+00:00:53,979 --> 00:00:58,659
+mostram quantas fotos aguardam você, os
+
+25
+00:00:56,259 --> 00:01:00,220
+preços retidos, os preços no site e os
+
+26
+00:00:58,659 --> 00:01:02,459
+envios na semana.
+
+27
+00:01:00,220 --> 00:01:05,180
+As fotos ficam separadas em três abas,
+
+28
+00:01:02,459 --> 00:01:07,860
+aguardando, lidos e recusados. Cada
+
+29
+00:01:05,180 --> 00:01:10,180
+cartão mostra o tipo, o estabelecimento,
+
+30
+00:01:07,860 --> 00:01:13,220
+o preço informado, quando houver, e quem
+
+31
+00:01:10,180 --> 00:01:15,980
+enviou com WhatsApp para tirar dúvidas.
+
+32
+00:01:13,220 --> 00:01:18,540
+Esses dados só a equipe vê. Clique na
+
+33
+00:01:15,980 --> 00:01:20,940
+foto para ampliar e conferir os preços.
+
+34
+00:01:18,540 --> 00:01:22,980
+Quando o morador manda mais de uma, elas
+
+35
+00:01:20,940 --> 00:01:25,300
+aparecem em outras fotos.
+
+36
+00:01:22,980 --> 00:01:27,419
+Se a foto chegou deitada, use os botões
+
+37
+00:01:25,300 --> 00:01:29,580
+de girar. A leitura fica bem mais
+
+38
+00:01:27,419 --> 00:01:31,620
+precisa com a foto em pé. Quando o
+
+39
+00:01:29,580 --> 00:01:34,019
+morador cadastrou um estabelecimento
+
+40
+00:01:31,620 --> 00:01:36,500
+novo, aparece a etiqueta estabelecimento
+
+41
+00:01:34,019 --> 00:01:38,959
+novo e o botão vira aprovar foto e
+
+42
+00:01:36,500 --> 00:01:41,839
+estabelecimento. Os dois são aprovados
+
+43
+00:01:38,959 --> 00:01:44,120
+juntos. Se o morador cadastrou de novo
+
+44
+00:01:41,839 --> 00:01:47,040
+um estabelecimento que já existe, clique
+
+45
+00:01:44,120 --> 00:01:49,639
+em corrigir. Escolha o estabelecimento
+
+46
+00:01:47,040 --> 00:01:52,199
+certo na lista e, se precisar, ajuste o
+
+47
+00:01:49,639 --> 00:01:54,879
+preço informado. Clique em salvar e o
+
+48
+00:01:52,199 --> 00:01:57,279
+cadastro duplicado é descartado. Foto
+
+49
+00:01:54,879 --> 00:01:59,239
+repetida, ilegível ou fora do tema,
+
+50
+00:01:57,279 --> 00:02:01,772
+clique em recusar e confirme. Nada é
+
+51
+00:01:59,239 --> 00:02:04,652
+lido e o morador não é avisado. Para
+
+52
+00:02:01,772 --> 00:02:06,932
+publicar, clique em aprovar e ler. Na
+
+53
+00:02:04,652 --> 00:02:09,292
+hora, a inteligência artificial começa a
+
+54
+00:02:06,932 --> 00:02:11,452
+ler o encarte. Pronto.
+
+55
+00:02:09,292 --> 00:02:13,612
+Em instantes aparece o resultado.
+
+56
+00:02:11,452 --> 00:02:16,132
+Quantos produtos foram lidos? Quantos
+
+57
+00:02:13,612 --> 00:02:18,612
+são novos? Quantos foram atualizados e
+
+58
+00:02:16,132 --> 00:02:20,652
+quantos ficaram retidos para conferir?
+
+59
+00:02:18,612 --> 00:02:23,532
+Se a leitura falhar, o cartão avisa em
+
+60
+00:02:20,652 --> 00:02:26,132
+vermelho. Confira a conexão do chat GPT
+
+61
+00:02:23,532 --> 00:02:28,412
+e clique em tentar de novo. O envio de
+
+62
+00:02:26,132 --> 00:02:30,692
+posto só com o preço não passa pela IA.
+
+63
+00:02:28,412 --> 00:02:32,392
+O cartão mostra os valores e você clica
+
+64
+00:02:30,692 --> 00:02:34,692
+em aprovar preços.
+
+65
+00:02:32,392 --> 00:02:37,652
+Na aba lidos fica o histórico das fotos
+
+66
+00:02:34,692 --> 00:02:39,932
+aprovadas com o resumo de cada leitura.
+
+67
+00:02:37,652 --> 00:02:42,852
+E na aba recusados, as fotos que você
+
+68
+00:02:39,932 --> 00:02:45,212
+descartou. No site, os preços lidos já
+
+69
+00:02:42,852 --> 00:02:46,652
+aparecem atualizados com a foto e a data
+
+70
+00:02:45,212 --> 00:02:49,252
+da atualização.
+
+71
+00:02:46,652 --> 00:02:51,092
+Pronto. Confira as fotos enviadas todos
+
+72
+00:02:49,252 --> 00:02:53,492
+os dias e mantenha o radar sempre
+
+73
+00:02:51,092 --> 00:02:53,492
+atualizado.
+
