@@ -4340,6 +4340,3528 @@
         "criar benefícios novos",
         "cadastrar o banner do anunciante"
       ]
+    },
+    {
+      "id": "E3XaLlcC6Yc",
+      "titulo": "Meus Anúncios > Classificados Pessoa Física",
+      "resumo": "Ensina a pessoa física a criar conta grátis nos classificados do portal (com código de confirmação por e-mail), completar o cadastro e publicar um anúncio com título, descrição, condição, preço, fotos e WhatsApp para contato. Mostra também como acompanhar, editar, pausar, marcar como vendido, excluir e corrigir anúncios reprovados, além de ver os planos de classificados. O anúncio passa por aprovação de 24 a 48 horas úteis, pelo menos uma foto é obrigatória e o plano grátis tem limite de anúncios no ar ao mesmo tempo.",
+      "perguntas": [
+        "como anunciar nos classificados como pessoa física",
+        "como criar conta para anunciar um classificado",
+        "não recebi o código de seis dígitos no e-mail, o que faço",
+        "por que meu anúncio não apareceu no site ainda",
+        "quanto tempo demora para aprovarem meu anúncio",
+        "meu anúncio foi reprovado, como corrigir e reenviar",
+        "como marcar meu anúncio como vendido",
+        "como pausar ou excluir um anúncio",
+        "por que não consigo publicar mais anúncios",
+        "como colocar preço a combinar ou aceitar troca",
+        "como mudar de plano nos classificados",
+        "como mudar o WhatsApp de contato dos próximos anúncios",
+        "como trocar minha senha",
+        "como entrar de novo na minha conta de anunciante"
+      ],
+      "cobre": [
+        "abrir a página classificados e clicar em quero anunciar",
+        "criar conta como pessoa física com nome, WhatsApp, e-mail e senha",
+        "confirmar a conta com o código de seis dígitos enviado por e-mail",
+        "completar o cadastro com foto e texto sobre você ou preencher depois",
+        "preencher título, categoria, subcategoria, cidade e bairro do anúncio",
+        "escrever a descrição e escolher a condição do item",
+        "informar o preço ou marcar preço a combinar",
+        "marcar aceito negociar ou aceito troca",
+        "adicionar fotos ao anúncio",
+        "conferir o contato e mostrar telefone no anúncio",
+        "publicar anúncio e aguardar aprovação",
+        "ver anúncios no ar, em análise e vendidos",
+        "abrir no site, editar, pausar, marcar como vendido ou excluir anúncio",
+        "ver o motivo da reprovação e corrigir e reenviar",
+        "comparar planos de classificados e contratar com quero este",
+        "alterar contato padrão, foto e apresentação em meus dados",
+        "trocar a senha em segurança"
+      ],
+      "telas": [
+        "Classificados › Anuncie seu classificado › Quero anunciar",
+        "Meus Anúncios",
+        "Planos de classificados",
+        "Meus dados",
+        "Segurança"
+      ],
+      "nao_cobre": [
+        "anúncios como empresa (opção Empresa é só citada)",
+        "detalhes do pagamento dos planos pagos",
+        "como responder e negociar com os interessados no WhatsApp",
+        "recuperação de senha esquecida"
+      ]
+    },
+    {
+      "id": "imT4b5ahApo",
+      "titulo": "Configurações > Aplicativos Conectados",
+      "resumo": "Ensina a conectar o assistente Muse ao portal para gerenciar o site pelo WhatsApp: copiar a mensagem de conexão, entrar na conta e autorizar, além de entender o cartão do Muse (acesso completo ou parcial, etiquetas, último uso) e desconectar. Só o administrador do portal consegue conectar; antes de mexer em dinheiro, planos, acessos ou tirar algo do ar, o Muse pede confirmação, e reconectar substitui a conexão anterior.",
+      "perguntas": [
+        "como conectar o Muse ao meu portal",
+        "como cuidar do portal pelo WhatsApp",
+        "como desconectar o Muse do portal",
+        "o que significa acesso completo e acesso parcial do Muse",
+        "por que não consigo conectar o Muse",
+        "como pedir para o Muse cadastrar uma notícia pelo WhatsApp",
+        "onde copio a mensagem de conexão do Muse",
+        "como copiar só o endereço de conexão",
+        "como entrar com a área do cliente na autorização",
+        "como saber quando o Muse foi usado pela última vez",
+        "o que acontece se eu reconectar o Muse",
+        "o Muse pede confirmação antes de apagar algo",
+        "como ver a mensagem inteira antes de copiar"
+      ],
+      "cobre": [
+        "abrir a tela Aplicativos Conectados",
+        "copiar a mensagem de conexão",
+        "colar a mensagem na conversa com o Muse no WhatsApp",
+        "abrir o link de autorização",
+        "entrar com e-mail e senha do painel",
+        "entrar com a área do cliente",
+        "conferir o nome do portal e autorizar",
+        "ver a mensagem inteira",
+        "copiar o endereço da conexão",
+        "entender acesso completo e acesso parcial",
+        "ver etiquetas de módulos liberados",
+        "ver último uso e data da conexão",
+        "cadastrar notícia pelo WhatsApp",
+        "desconectar o Muse",
+        "reconectar o Muse"
+      ],
+      "telas": [
+        "Sistema › Aplicativos Conectados"
+      ],
+      "nao_cobre": [
+        "como liberar só alguns módulos no acesso parcial (apenas citado)",
+        "cadastro e edição de notícias pelo painel",
+        "gerenciar usuários e permissões de administrador",
+        "configurar ou instalar o WhatsApp"
+      ]
+    },
+    {
+      "id": "s-IMda3k-m8",
+      "titulo": "Banners Publicitários > Mesmo Banner em Várias Páginas",
+      "resumo": "Ensina a cadastrar um banner publicitário uma única vez e publicá-lo em várias páginas do portal pelo botão \"Adicionar o mesmo banner em outras páginas\", que só lista páginas com o mesmo tamanho e tipo de posição. Mostra também como incluir ou tirar páginas depois, pela edição de qualquer cópia. Ressalvas: cada página recebe sua própria cópia, e trocar arte, link ou datas muda só a página aberta; posições como dentro da matéria, outdoor da página inicial, ponto turístico e carrossel do roteiro ficam de fora; a função existe só no painel, não na área do cliente.",
+      "perguntas": [
+        "como colocar o mesmo banner em várias páginas",
+        "como usar o botão adicionar o mesmo banner em outras páginas",
+        "por que algumas páginas não aparecem na janela mostrar este banner também",
+        "como tirar o banner de uma página só sem apagar das outras",
+        "como adicionar mais uma página a um banner já salvo",
+        "por que trocar a arte do banner não mudou nas outras páginas",
+        "o que fazer se alguma página falhar ao salvar o banner",
+        "por que não consigo colocar o banner dentro da matéria em várias páginas",
+        "por que o outdoor da página inicial não aparece na lista de páginas",
+        "como marcar todas as páginas para o banner",
+        "o que significa o aviso este banner já tem uma cópia nesta página",
+        "o cliente consegue colocar o banner em várias páginas pela área do cliente",
+        "como cadastrar um novo banner publicitário"
+      ],
+      "cobre": [
+        "criar novo banner com título, arte e posição",
+        "abrir a janela mostrar este banner também",
+        "marcar páginas compatíveis para o banner",
+        "usar marcar todas",
+        "confirmar as páginas escolhidas",
+        "salvar o banner em vários lugares de uma vez",
+        "reenviar apenas as páginas que falharam ao salvar",
+        "editar uma cópia e incluir novas páginas",
+        "desmarcar página para tirar o banner dela",
+        "entender o resumo de páginas que entram e saem",
+        "entender que alterar arte, link ou datas afeta só a página aberta"
+      ],
+      "telas": [
+        "Banners Publicitários › Novo Banner",
+        "Banners Publicitários › Editar"
+      ],
+      "nao_cobre": [
+        "banners nas posições do ponto turístico e do carrossel do roteiro (exigem escolher ponto ou roteiro)",
+        "compra de banners pelo anunciante na área do cliente",
+        "alterar arte, link ou datas de todas as cópias de uma vez",
+        "medidas e tamanhos exatos de cada posição de banner"
+      ]
+    },
+    {
+      "id": "qNsFubkXC88",
+      "titulo": "Banners Publicitários > Outdoor da Página Inicial",
+      "resumo": "Ensina a criar um banner na posição Home - Publicidade Outdoor (medida fixa de 1.200 x 310 pixels) e a escolher em quais blocos de publicidade da página inicial ele aparece, incluindo criar um bloco exclusivo para um anunciante. O bloco que mostra todos os banners vem marcado e travado; banners comprados pela área do cliente só entram sozinhos nesse tipo de bloco, e banner sem nenhum bloco fica fora da página inicial.",
+      "perguntas": [
+        "como colocar um banner outdoor na página inicial",
+        "qual o tamanho do banner outdoor",
+        "por que o portal recusou minha imagem do outdoor",
+        "como criar um bloco de publicidade só para um anunciante",
+        "por que meu banner não aparece na página inicial",
+        "o que significa o aviso fora da página inicial no banner",
+        "como escolher em qual bloco o banner entra",
+        "como mudar o lugar do bloco de publicidade na página inicial",
+        "de quanto em quanto tempo o outdoor troca de banner",
+        "por que o banner comprado pelo cliente não aparece no meu bloco",
+        "como ver em quais blocos cada banner passa",
+        "como criar um novo banner publicitário"
+      ],
+      "cobre": [
+        "criar novo banner",
+        "escolher a posição Home - Publicidade Outdoor",
+        "enviar arte de 1.200 x 310 pixels",
+        "marcar blocos de publicidade para o banner",
+        "criar novo bloco de publicidade com nome",
+        "criar o primeiro bloco de publicidade da página inicial",
+        "salvar banner",
+        "usar o botão Colocar na página inicial após salvar",
+        "conferir na lista de banners em quais blocos cada outdoor passa",
+        "identificar banner com aviso fora da página inicial"
+      ],
+      "telas": [
+        "Banners Publicitários › Novo Banner",
+        "Banners Publicitários (lista de banners)",
+        "Layout › Tela Início"
+      ],
+      "nao_cobre": [
+        "preenchimento dos demais campos do banner (link, datas, anunciante)",
+        "como mudar a ordem dos blocos em Layout › Tela Início (só mencionado)",
+        "compra de banner pelo anunciante na área do cliente",
+        "banners de outras posições além do outdoor da página inicial"
+      ]
+    },
+    {
+      "id": "oy0mMpFIcFo",
+      "titulo": "Banners Publicitários > Anunciantes do Turismo",
+      "resumo": "Ensina a cadastrar banners de anunciantes dentro das páginas de pontos turísticos e roteiros: escolher uma das três posições de turismo, ligar o banner a um ponto ou roteiro, definir título do card, distância, WhatsApp e endereço. Exige o módulo de turismo ligado com pontos e roteiros cadastrados; esses espaços não são comprados pela empresa na área do cliente, o administrador cadastra após combinar com o anunciante. Deixar o ponto ou roteiro em branco faz o banner virar reserva para os que não têm anunciante próprio.",
+      "perguntas": [
+        "como colocar um anunciante na página de um ponto turístico",
+        "como anunciar um restaurante dentro de um roteiro",
+        "quantos anunciantes cabem na página de um ponto turístico",
+        "qual o tamanho da arte do banner de ponto turístico e de roteiro",
+        "como mostrar a distância do anunciante até o ponto turístico",
+        "por que o botão contato ou como chegar não aparece no card",
+        "o que significa reserva na lista de banners",
+        "como funciona o carrossel de anunciantes no roteiro",
+        "como escrever o título do card como onde almoçar",
+        "por que a empresa não consegue comprar o banner de turismo pela área do cliente",
+        "como ligar o banner a uma empresa do guia comercial",
+        "o que preciso ativar para usar banners no turismo",
+        "como criar um novo banner publicitário"
+      ],
+      "cobre": [
+        "abrir novo banner em Banners Publicitários",
+        "filtrar posições digitando turístico",
+        "escolher posição dentro da página de um ponto",
+        "escolher posição lateral da página de um ponto",
+        "escolher posição dentro da página de um roteiro em carrossel",
+        "selecionar o ponto turístico do banner",
+        "selecionar o roteiro sugerido",
+        "deixar ponto ou roteiro em branco para banner reserva",
+        "preencher texto acima do banner com até 40 caracteres",
+        "ligar o banner a uma empresa do guia",
+        "digitar a distância em quilômetros",
+        "preencher WhatsApp para o botão contato",
+        "preencher endereço para o botão como chegar",
+        "preencher dados da venda e datas",
+        "salvar banner",
+        "conferir na lista de banners o ponto ou roteiro escolhido"
+      ],
+      "telas": [
+        "Banners Publicitários › Novo Banner",
+        "Banners Publicitários › lista de banners"
+      ],
+      "nao_cobre": [
+        "como ligar o módulo de turismo",
+        "cadastro de pontos turísticos e roteiros",
+        "cadastro da empresa e da localização no guia comercial",
+        "venda de banners pela área do cliente nas demais posições"
+      ]
+    },
+    {
+      "id": "QwlfEgWXjpI",
+      "titulo": "Benefícios Sociais",
+      "resumo": "Mostra o módulo Benefícios Sociais, que ajuda o morador a descobrir a quais programas do governo federal pode ter direito (Bolsa Família, Gás do Povo, Farmácia Popular). Os benefícios e regras já vêm prontos e são atualizados pelo sistema; o administrador só busca, liga ou desliga a exibição no site e pode adicionar o bloco na página inicial. A triagem do site é anônima, não grava respostas e é apenas uma orientação, não uma aprovação.",
+      "perguntas": [
+        "como esconder um benefício social do site",
+        "como mostrar de novo um benefício que desliguei",
+        "como buscar um benefício pelo nome ou órgão como INSS",
+        "como colocar o bloco Benefícios Sociais na página inicial",
+        "como funciona a triagem de benefícios para o morador",
+        "preciso cadastrar os benefícios sociais manualmente",
+        "quem atualiza os critérios e valores dos benefícios",
+        "as respostas do morador na triagem ficam gravadas",
+        "por que a triagem não pede nome nem CPF",
+        "o resultado da triagem garante que o morador vai receber o benefício",
+        "como ver a página pública de um benefício",
+        "quantos benefícios aparecem no meu site",
+        "o que significa a etiqueta pronto no sistema"
+      ],
+      "cobre": [
+        "abrir o módulo Benefícios Sociais",
+        "ver quantos benefícios há no catálogo e quantos aparecem no site",
+        "buscar benefício por nome ou órgão",
+        "ligar ou desligar a exibição de um benefício no site",
+        "abrir a página pública pelo botão ver no site",
+        "conhecer a triagem completa e a verificação de um benefício só",
+        "conhecer a página de cada benefício com documentos, passo a passo e link oficial",
+        "adicionar o bloco Benefícios Sociais na tela início"
+      ],
+      "telas": [
+        "Benefícios Sociais",
+        "Configurações › Layout › Tela Início"
+      ],
+      "nao_cobre": [
+        "cadastrar ou editar benefícios próprios ou critérios (vêm prontos do sistema)",
+        "programas estaduais ou municipais",
+        "personalizar as perguntas da triagem",
+        "demais blocos e ajustes de layout da página inicial"
+      ]
+    },
+    {
+      "id": "2bHVKE7adOE",
+      "titulo": "Classificados > Anunciantes",
+      "resumo": "Ensina a gerenciar os anunciantes dos classificados do portal: buscar e filtrar por verificado, cadastrar um novo anunciante com logo, localização, redes sociais e acesso do proprietário (pessoa física ou empresa), editar, redefinir senha, remover acesso e excluir. A maioria dos anunciantes cria conta sozinha pelo portal; cadastrar pelo painel é só para ajudar alguém. Excluir um anunciante faz os anúncios dele perderem o vínculo.",
+      "perguntas": [
+        "como cadastrar um anunciante nos classificados",
+        "como marcar um anunciante como verificado",
+        "como criar o acesso do proprietário de um anunciante",
+        "qual a diferença entre anunciante pessoa física e empresa",
+        "como redefinir a senha de um anunciante",
+        "como remover o acesso de um anunciante",
+        "como excluir um anunciante",
+        "o que acontece com os anúncios quando excluo o anunciante",
+        "como buscar um anunciante pelo nome ou e-mail",
+        "como filtrar anunciantes verificados e não verificados",
+        "como editar os dados de um anunciante",
+        "como colocar logo ou foto no anunciante",
+        "como o anunciante recebe a senha de acesso",
+        "como colocar WhatsApp e Instagram do anunciante"
+      ],
+      "cobre": [
+        "buscar anunciante por nome ou e-mail",
+        "filtrar por verificado ou não verificado",
+        "ver se o anunciante tem acesso",
+        "criar novo anunciante",
+        "preencher nome e descrição",
+        "enviar logo ou foto ou escolher cor do logo",
+        "marcar anunciante como verificado",
+        "escolher cidade e bairro",
+        "preencher redes sociais e contato",
+        "escolher pessoa física ou empresa",
+        "preencher nome do responsável e e-mail de login",
+        "gerar senha",
+        "ver os dados de acesso no quadro painel do proprietário",
+        "editar anunciante",
+        "redefinir senha do proprietário",
+        "remover acesso do proprietário",
+        "excluir anunciante com confirmação"
+      ],
+      "telas": [
+        "Classificados › Anunciantes",
+        "Classificados › Anunciantes › Novo anunciante",
+        "Classificados › Anunciantes › Editar"
+      ],
+      "nao_cobre": [
+        "criação e gestão dos anúncios em si",
+        "configuração dos planos dos anunciantes",
+        "como o anunciante cria conta sozinho pelo portal (apenas citado)",
+        "uso da área do cliente pelo anunciante (apenas citada)"
+      ]
+    },
+    {
+      "id": "1tBYdXTnjoQ",
+      "titulo": "Comercial > Contratos",
+      "resumo": "Ensina a configurar os contratos de venda de planos do portal: preencher os dados da empresa (razão social, CNPJ e cidade), ligar a chave que exige o aceite do contrato na contratação, editar o texto do contrato de cada categoria com campos automáticos e consultar os aceites com PDF. Alterações no texto valem só para novas contratações; quem já aceitou mantém o texto aceito, e plano grátis não tem contrato.",
+      "perguntas": [
+        "como fazer o cliente aceitar um contrato ao contratar um plano",
+        "como editar o texto do contrato de uma categoria",
+        "como colocar o nome do cliente e o valor do plano automaticamente no contrato",
+        "como ver quais clientes aceitaram o contrato",
+        "como baixar o PDF do contrato aceito por um cliente",
+        "como voltar ao texto padrão do contrato",
+        "como preencher razão social e CNPJ da minha empresa no contrato",
+        "como desligar o contrato na contratação",
+        "por que mudei o contrato e o cliente antigo continua com o texto antigo",
+        "por que o plano grátis não pede contrato",
+        "o cliente recebe cópia do contrato por e-mail",
+        "como o cliente vê o contrato antes de pagar",
+        "plano novo precisa de contrato próprio"
+      ],
+      "cobre": [
+        "abrir a tela de contratos",
+        "ver os números de categorias com contrato, aceites e textos ajustados",
+        "preencher razão social, CNPJ e cidade da empresa",
+        "salvar dados da empresa",
+        "alterar dados da empresa",
+        "ligar ou desligar a chave pedir aceite do contrato na contratação",
+        "ver os planos que usam cada contrato",
+        "editar o texto do contrato",
+        "inserir campos automáticos clicando ou arrastando blocos",
+        "salvar contrato",
+        "voltar ao texto padrão",
+        "ver o aceite do contrato na área do cliente",
+        "consultar a lista de aceites por categoria",
+        "baixar o PDF do contrato de um cliente"
+      ],
+      "telas": [
+        "Comercial › Contratos",
+        "Comercial › Contratos › Ver e editar",
+        "Área do cliente › Planos › Quero este"
+      ],
+      "nao_cobre": [
+        "criação e configuração de planos e preços",
+        "configuração do pagamento e meios de pagamento",
+        "contratos para planos grátis",
+        "cancelamento ou gestão de assinaturas dos clientes"
+      ]
+    },
+    {
+      "id": "KxzFZwMCm90",
+      "titulo": "Cursos Gratuitos > Cadastrar Curso",
+      "resumo": "Ensina a cadastrar um curso gratuito no portal em cinco etapas (o curso, aulas, inscrições, local, capa e revisão), com datas de inscrição que mudam o selo automaticamente, link ou instruções de inscrição e imagem de capa opcional (ideal 1200 x 675 pixels). Também mostra como gerenciar a lista de cursos e exibi-los no site. Apagar um curso é definitivo; para só esconder, use tirar do site.",
+      "perguntas": [
+        "como cadastrar um curso gratuito no portal",
+        "como definir a data de abertura e encerramento das inscrições do curso",
+        "por que o selo do curso mudou para últimos dias ou encerradas",
+        "como colocar o link de inscrição do curso",
+        "como cadastrar curso sem link de inscrição",
+        "qual o tamanho ideal da imagem de capa do curso",
+        "como criar uma nova categoria de curso",
+        "por que o menu Cursos Gratuitos não aparece",
+        "como salvar o curso como rascunho",
+        "como tirar um curso do site sem apagar",
+        "como apagar um curso",
+        "como mostrar os cursos gratuitos na página inicial",
+        "como cadastrar curso online sem endereço",
+        "como buscar e filtrar cursos na lista"
+      ],
+      "cobre": [
+        "ativar o módulo Cursos Gratuitos",
+        "cadastrar novo curso",
+        "preencher título e instituição",
+        "escolher ou criar categoria",
+        "escolher modalidade presencial, online ou híbrido",
+        "informar carga horária e turno",
+        "preencher datas das aulas, descrição, requisitos e certificado",
+        "definir datas de abertura e fechamento das inscrições",
+        "informar link ou forma de inscrição",
+        "preencher vagas, custo e fonte",
+        "preencher endereço pelo CEP",
+        "enviar imagem de capa",
+        "revisar e publicar curso",
+        "salvar curso como rascunho",
+        "buscar e filtrar cursos na lista",
+        "publicar ou tirar curso do site",
+        "editar curso",
+        "abrir curso no site",
+        "apagar curso",
+        "adicionar bloco cursos gratuitos na página inicial"
+      ],
+      "telas": [
+        "Configurações › Módulos do portal",
+        "Cursos Gratuitos › Cursos",
+        "Cursos Gratuitos › Cursos › Novo curso",
+        "Configurações › Layout › Tela início"
+      ],
+      "nao_cobre": [
+        "rascunhos gerados pela IA (apenas citados no quadro)",
+        "inscrição do aluno, feita no site da instituição",
+        "edição detalhada ou exclusão de categorias de cursos",
+        "personalização visual da página cursos gratuitos no site"
+      ]
+    },
+    {
+      "id": "9pEGjxkcvGM",
+      "titulo": "Cursos Gratuitos > Pesquisar com IA",
+      "resumo": "Ensina a usar o Pesquisar com IA em Cursos Gratuitos: a IA busca cursos gratuitos da cidade (SENAI, SENAC, IFES, prefeitura, escolas públicas), você marca os desejados e cria rascunhos, que recebem foto conferida pela IA e entram com a etiqueta rascunho IA para revisar e publicar. Também mostra como criar, editar e apagar categorias de cursos. É preciso conectar a conta do ChatGPT antes, a pesquisa é limitada a 10 vezes por dia, curso sem foto certa não é criado e categoria com cursos não pode ser apagada.",
+      "perguntas": [
+        "como pesquisar cursos gratuitos com IA",
+        "como criar rascunhos dos cursos sugeridos pela IA",
+        "por que um curso sugerido pela IA não foi criado",
+        "como publicar todos os cursos da IA de uma vez",
+        "o que significa a etiqueta rascunho IA",
+        "por que aparece já cadastrado na sugestão da IA",
+        "quantas vezes por dia posso pesquisar com IA",
+        "como conferir as datas e o link de inscrição antes de publicar",
+        "de onde a IA tira os cursos gratuitos",
+        "como criar uma categoria de cursos",
+        "como editar ou apagar uma categoria de cursos",
+        "por que não consigo apagar uma categoria",
+        "posso continuar usando o painel enquanto a IA trabalha",
+        "como conectar o ChatGPT no painel"
+      ],
+      "cobre": [
+        "conectar a conta do ChatGPT em Configurações Gerais",
+        "abrir a lista de cursos",
+        "iniciar a pesquisa com IA",
+        "ver sugestões com título, instituição e prazo",
+        "marcar cursos sugeridos",
+        "criar rascunhos a partir das sugestões",
+        "acompanhar o andamento no topo da lista",
+        "revisar o rascunho no lápis conferindo datas e link de inscrição",
+        "publicar todos os rascunhos pela faixa no topo da lista",
+        "publicar só os cursos marcados",
+        "criar categoria com nome, ícone e cor",
+        "editar categoria",
+        "apagar categoria"
+      ],
+      "telas": [
+        "Configurações Gerais › Entrar com o ChatGPT",
+        "Cursos Gratuitos › Cursos › Pesquisar com IA",
+        "Cursos Gratuitos › Categorias › Nova categoria"
+      ],
+      "nao_cobre": [
+        "cadastrar um curso manualmente, sem IA",
+        "como mover cursos de uma categoria para outra (apenas citado)",
+        "detalhes da conexão e da conta do ChatGPT",
+        "como o visitante vê e se inscreve nos cursos no site"
+      ]
+    },
+    {
+      "id": "6eeYhks_ID0",
+      "titulo": "Área do Cliente > Matéria Patrocinada",
+      "resumo": "Ensina o cliente a contratar uma matéria patrocinada pela Área do Cliente: abrir Notícias, ver os temas aceitos, aceitar o contrato, pagar por Pix ou cartão (pagamento único por matéria, sem mensalidade) e depois falar com a equipe no WhatsApp para enviar o conteúdo e as fotos. A matéria não é publicada sozinha após o pagamento: a equipe escreve, o cliente aprova e o portal publica. O conteúdo sai identificado como patrocinado, temas políticos passam por análise editorial e jurídica antes da contratação, e a opção só aparece se o portal estiver vendendo matérias patrocinadas.",
+      "perguntas": [
+        "como contratar uma matéria patrocinada",
+        "paguei a matéria patrocinada e ela não foi publicada, o que fazer",
+        "como enviar as fotos e o texto da matéria para a equipe",
+        "quanto custa a matéria patrocinada, é mensalidade",
+        "como contratar outra matéria patrocinada",
+        "por que não aparece a opção de matéria patrocinada",
+        "quais temas podem virar matéria no portal",
+        "posso fazer matéria patrocinada sobre político",
+        "onde vejo as matérias que já paguei",
+        "como aceitar o contrato do plano de notícias",
+        "como pagar a matéria com pix ou cartão",
+        "por que aparece aguardando pagamento",
+        "como compartilhar a matéria nas redes sociais",
+        "a matéria aparece como patrocinada?"
+      ],
+      "cobre": [
+        "abrir Notícias na área do cliente",
+        "ver os temas que dão notícia",
+        "ver o exemplo de matéria no portal",
+        "contratar matéria patrocinada",
+        "ler e aceitar o contrato do plano",
+        "pagar com Pix ou cartão",
+        "acompanhar o pagamento pendente",
+        "ver quantas matérias tem direito",
+        "falar com a equipe no WhatsApp para enviar conteúdo e fotos",
+        "aprovar o texto da matéria",
+        "conferir as matérias pagas em Suas compras",
+        "contratar outra matéria"
+      ],
+      "telas": [
+        "Área do Cliente › O que eu publico › Notícias",
+        "Notícias › Contratar matéria patrocinada",
+        "Notícias › Plano de notícias › Contratar minha notícia",
+        "Notícias › Falar com a equipe no WhatsApp",
+        "Notícias › Suas compras",
+        "Notícias › Contratar outra matéria"
+      ],
+      "nao_cobre": [
+        "como o administrador do portal ativa ou define o preço das matérias patrocinadas",
+        "como a equipe escreve e publica a matéria no painel do portal",
+        "contratação de banners ou outros anúncios",
+        "cancelamento ou reembolso de matéria paga"
+      ]
+    },
+    {
+      "id": "kIpf7SbCWJ0",
+      "titulo": "Área do Cliente > Segurança",
+      "resumo": "Ensina a trocar a senha da conta na tela Segurança da Área do Cliente (senha atual, nova senha com pelo menos 8 caracteres, não só números nem comum) e a criar nova senha pelo \"Esqueci minha senha\" com código de 6 dígitos enviado por e-mail, válido por 15 minutos. Ao trocar a senha, os outros aparelhos são desconectados e chega um e-mail avisando da alteração.",
+      "perguntas": [
+        "como trocar a senha da minha conta",
+        "esqueci minha senha, como entro",
+        "o código de recuperação não chegou no e-mail",
+        "quanto tempo vale o código de recuperação de senha",
+        "por que minha nova senha não é aceita",
+        "por que fui desconectado do celular depois de trocar a senha",
+        "quais as regras para criar uma senha",
+        "como ver a senha que estou digitando",
+        "recebi um e-mail dizendo que minha senha foi alterada, o que é isso",
+        "onde fica a tela de segurança",
+        "como reenviar o código de recuperação",
+        "como deixar minha conta mais segura"
+      ],
+      "cobre": [
+        "abrir a tela Segurança",
+        "digitar a senha atual",
+        "criar nova senha",
+        "confirmar nova senha",
+        "mostrar senhas digitadas",
+        "salvar nova senha",
+        "recuperar senha pelo Esqueci minha senha",
+        "enviar código para o e-mail do cadastro",
+        "digitar código de seis dígitos",
+        "reenviar código",
+        "criar nova senha e entrar na conta"
+      ],
+      "telas": [
+        "Minha Conta › Segurança",
+        "Tela de entrada da Área do Cliente › Esqueci minha senha"
+      ],
+      "nao_cobre": [
+        "trocar o e-mail do cadastro",
+        "alterar dados pessoais da conta",
+        "ver ou desconectar aparelhos individualmente",
+        "verificação em duas etapas"
+      ]
+    },
+    {
+      "id": "VPF6SHBGVyc",
+      "titulo": "Farmácias de Plantão > Farmácias",
+      "resumo": "Ensina a cadastrar e gerenciar as farmácias do módulo Farmácias de Plantão: criar nova farmácia com nome, CEP (endereço preenchido automaticamente), telefone, WhatsApp, ativa e 24 horas, além de buscar, filtrar, ativar/desativar, editar e excluir. Farmácia que já tem plantão não pode ser excluída, só desativada; a lista é separada do radar de preços e a escala do mês fica para o próximo vídeo.",
+      "perguntas": [
+        "como cadastrar uma farmácia de plantão",
+        "por que não consigo excluir uma farmácia de plantão",
+        "como marcar uma farmácia que funciona 24 horas",
+        "por que o botão ligar não aparece no site da farmácia",
+        "como desativar uma farmácia de plantão",
+        "o que significa a etiqueta veio do arquivo ou veio da IA",
+        "como editar o telefone de uma farmácia que já está na escala",
+        "como colocar o WhatsApp da farmácia",
+        "como buscar uma farmácia na lista",
+        "como filtrar farmácias ativas ou inativas",
+        "por que o menu farmácias de plantão não aparece",
+        "as farmácias do plantão são as mesmas do radar de preços",
+        "como montar a escala do mês das farmácias"
+      ],
+      "cobre": [
+        "ativar o módulo farmácias de plantão em configurações",
+        "cadastrar nova farmácia",
+        "preencher endereço pelo CEP",
+        "informar telefone e WhatsApp",
+        "marcar farmácia como ativa",
+        "marcar funciona 24 horas todos os dias",
+        "buscar farmácia por nome ou endereço",
+        "filtrar por situação (todas, só ativas, só inativas)",
+        "ativar ou desativar farmácia pela chave",
+        "editar farmácia pelo lápis",
+        "excluir farmácia pela lixeira"
+      ],
+      "telas": [
+        "Farmácias de Plantão › Farmácias",
+        "Configurações › Módulos do portal"
+      ],
+      "nao_cobre": [
+        "montar a escala mensal de plantões (próximo vídeo)",
+        "importar farmácias por arquivo ou pesquisa com IA",
+        "cadastro de farmácias do radar de preços"
+      ]
+    },
+    {
+      "id": "BAdQB8JhT2Q",
+      "titulo": "Farmácias de Plantão > Escala do Mês",
+      "resumo": "Ensina a montar a escala mensal de farmácias de plantão: escolher se a cidade tem regime de plantão, navegar entre meses e cidades, lançar farmácias em cada dia com horário (dia inteiro, noturno ou personalizado) e observação, conferir dias sem plantão e publicar a escala. Nada aparece no site até clicar em publicar, e qualquer alteração posterior exige publicar de novo.",
+      "perguntas": [
+        "como montar a escala de farmácias de plantão do mês",
+        "como colocar uma farmácia de plantão em um dia",
+        "como publicar a escala de plantão no site",
+        "por que a escala de plantão não aparece no site",
+        "como fazer um plantão que passa da meia-noite",
+        "como mostrar só farmácias 24 horas no site",
+        "como editar ou remover um plantão de um dia",
+        "como colocar mais de uma farmácia no mesmo dia",
+        "como escrever um aviso no plantão, tipo atendimento pela janela",
+        "como ver quais dias estão sem plantão antes de publicar",
+        "como trocar de mês ou de cidade na escala",
+        "como cadastrar uma farmácia nova pela escala",
+        "como colocar o bloco de farmácias de plantão na página inicial"
+      ],
+      "cobre": [
+        "escolher se a cidade tem regime de plantão ou só farmácias 24 horas",
+        "navegar entre meses com as setas",
+        "escolher a cidade da escala",
+        "lançar plantão clicando no dia do calendário",
+        "buscar e escolher farmácia",
+        "cadastrar farmácia nova sem sair da janela do dia",
+        "definir horário dia inteiro, noturno ou personalizado",
+        "criar plantão que passa da meia-noite",
+        "escrever observação no site",
+        "adicionar mais de uma farmácia no mesmo dia",
+        "editar plantão pelo lápis",
+        "excluir plantão pela lixeira",
+        "conferir dias sem plantão e farmácias sem telefone",
+        "publicar a escala do mês",
+        "publicar alterações após mudar a escala",
+        "adicionar o bloco farmácias de plantão na página inicial"
+      ],
+      "telas": [
+        "Farmácias de Plantão › Escala do Mês",
+        "Configurações › Layout › Tela Início › Adicionar bloco"
+      ],
+      "nao_cobre": [
+        "importar a escala pronta de um arquivo ou com ajuda da IA (próximo vídeo)",
+        "cadastro completo e edição das fichas das farmácias, como telefone e marcação de 24 horas",
+        "configuração das horas padrão dos tipos dia inteiro e noturno"
+      ]
+    },
+    {
+      "id": "pfFCeRmo1PU",
+      "titulo": "Farmácias de Plantão > Escala com IA",
+      "resumo": "Ensina a montar a escala de farmácias de plantão do mês com IA: enviar a escala pronta da prefeitura (PDF, Word ou foto) ou pedir para a IA pesquisar na prefeitura e na Secretaria de Saúde, conferir o que foi lido e levar para o calendário como rascunho. Mostra também a opção para cidades sem escala, buscando farmácias 24 horas com IA. Requer a conta do ChatGPT conectada (pode ser gratuita), nada vai ao site sem conferência e publicação, e a publicação em si é explicada no vídeo anterior.",
+      "perguntas": [
+        "como enviar a escala de plantão da prefeitura em PDF ou foto",
+        "como a IA pesquisa a escala de plantão da prefeitura",
+        "como conferir a escala lida pela IA antes de publicar",
+        "como desmarcar uma farmácia que não quero levar para o calendário",
+        "como descartar a escala lida pela IA",
+        "como buscar farmácias 24 horas com IA quando a cidade não tem escala",
+        "por que apareceu farmácia nova na escala lida",
+        "por que algumas linhas ficaram apagadas na conferência",
+        "o que fazer quando a IA avisa que a fonte não é oficial",
+        "como escolher entre a linha do arquivo e a do calendário",
+        "as farmácias 24 horas apagam a farmácia de plantão do dia",
+        "a escala lida pela IA já vai direto para o site",
+        "como conectar o ChatGPT para usar a IA"
+      ],
+      "cobre": [
+        "abrir a escala do mês e escolher o mês",
+        "enviar escala pronta em PDF, Word ou foto",
+        "pesquisar a escala com IA informando opcionalmente o link da prefeitura",
+        "acompanhar as etapas de leitura do arquivo",
+        "abrir o arquivo ou a fonte para comparar",
+        "conferir farmácias novas e reconhecidas",
+        "desmarcar linhas na coluna levar",
+        "escolher usar a linha do arquivo ou manter a do calendário",
+        "levar a escala para o calendário como rascunho",
+        "descartar tudo o que foi lido",
+        "escolher só farmácias 24 horas",
+        "buscar farmácias 24 horas com IA e levar para o site"
+      ],
+      "telas": [
+        "Configurações Gerais › Entrar com o ChatGPT",
+        "Farmácias de Plantão › Escala do mês",
+        "Farmácias de Plantão › Escala do mês › Enviar escala pronta",
+        "Farmácias de Plantão › Escala do mês › Pesquisar com IA",
+        "Farmácias de Plantão › Escala do mês › Só farmácias 24 horas › Buscar farmácias 24 horas com IA"
+      ],
+      "nao_cobre": [
+        "conferir os dias no calendário e publicar a escala (vídeo anterior)",
+        "lançar a escala manualmente dia por dia",
+        "cadastro e edição detalhada das farmácias",
+        "cadastrar farmácia 24 horas manualmente (botão só citado)"
+      ]
+    },
+    {
+      "id": "TtDuhA7F148",
+      "titulo": "Financeiro",
+      "resumo": "Mostra a tela Financeiro, que reúne as faturas dos clientes: ver se a cobrança automática (ASAAS) está ligada, ler os quadros de vencido, a vencer, recebido no mês e comissões a repassar a parceiros, filtrar faturas, cobrar pelo WhatsApp, reenviar o link de pagamento e dar baixa manual com 'Já recebi'. A cobrança automática não é ligada nesta tela, e sim em Configurações › Cobrança, que o vídeo não mostra. 'Cobrança não enviada' quase sempre é falta de CPF ou e-mail do cliente.",
+      "perguntas": [
+        "como dar baixa numa fatura que o cliente pagou em pix ou dinheiro",
+        "por que aparece cobrança não enviada na fatura",
+        "como cobrar o cliente pelo WhatsApp",
+        "como reenviar o link de pagamento para o cliente",
+        "como saber se a cobrança automática está ligada",
+        "como ver as comissões que devo pagar aos parceiros",
+        "como ver as faturas vencidas",
+        "como filtrar faturas por cliente, módulo ou período",
+        "como ver só as faturas aguardando pix",
+        "o que fazer com o aviso de fatura com link da conta ASAAS anterior",
+        "como ver todas as faturas e planos de um cliente",
+        "como limpar os filtros do financeiro",
+        "como ligar a cobrança automática"
+      ],
+      "cobre": [
+        "abrir o Financeiro pelo menu lateral",
+        "consultar a etiqueta de cobrança automática ligada ou desligada",
+        "ler e dispensar avisos de faturas da conta ASAAS anterior",
+        "consultar os quadros de vencido, a vencer, recebido no mês e aguardando pix",
+        "abrir as comissões a repassar em Ver e pagar",
+        "alternar entre as abas a vencer, vencidas, pagas e canceladas",
+        "filtrar por como paga, cliente, módulo e período",
+        "limpar filtros",
+        "copiar link de pagamento",
+        "cobrar o cliente pelo WhatsApp",
+        "preencher CPF/CNPJ e e-mail e clicar em Salvar e enviar cobrança",
+        "registrar pagamento recebido por fora com Já recebi",
+        "abrir as faturas e planos do cliente em Ver cliente"
+      ],
+      "telas": [
+        "Comercial › Financeiro",
+        "Configurações › Cobrança"
+      ],
+      "nao_cobre": [
+        "como ligar e configurar a cobrança automática e a conta ASAAS (só citado)",
+        "como pagar as comissões dos parceiros em detalhe",
+        "criação de planos e faturas para clientes",
+        "cancelamento de faturas"
+      ]
+    },
+    {
+      "id": "nrNjvgw6jpc",
+      "titulo": "Grupos de WhatsApp > Grupos",
+      "resumo": "Ensina a gerenciar a vitrine de grupos de WhatsApp da cidade: ver os quadros de grupos no ar, cliques e visitas, filtrar e buscar grupos, cadastrar um grupo novo com link de convite, capa, categoria, descrição, regras e responsável, e usar os três pontinhos para ver no site, editar, trocar responsável, tirar do ar e voltar ao ar. Grupo cadastrado pelo painel entra no ar na hora, sem aprovação; ao trocar o responsável, o código para editar o grupo passa a ir para o novo e-mail.",
+      "perguntas": [
+        "como cadastrar um grupo de WhatsApp no portal",
+        "como trocar o responsável de um grupo de WhatsApp",
+        "como tirar um grupo de WhatsApp do ar",
+        "como colocar um grupo de volta no ar",
+        "como adicionar regras ao grupo, como sem spam",
+        "onde colo o link de convite do grupo",
+        "como ver quantos cliques o grupo teve no mês",
+        "como filtrar grupos em revisão, fora do ar ou recusados",
+        "como editar um grupo de WhatsApp",
+        "como colocar a capa do grupo",
+        "por que o grupo que cadastrei já apareceu sem aprovação",
+        "como o grupo aparece no site para o morador",
+        "como falar com o responsável pelo grupo"
+      ],
+      "cobre": [
+        "ver quadros de grupos no ar, cliques em entrar no mês e visitas",
+        "filtrar grupos pela situação",
+        "buscar por grupo ou responsável",
+        "cadastrar novo grupo",
+        "colar o link de convite do WhatsApp",
+        "enviar a capa do grupo",
+        "escolher a categoria e escrever a descrição",
+        "adicionar regras sugeridas ou personalizadas",
+        "preencher nome, e-mail e WhatsApp do responsável",
+        "ver a prévia do cartão no site",
+        "ver o grupo no site",
+        "editar grupo",
+        "trocar responsável",
+        "tirar grupo do ar",
+        "voltar grupo ao ar",
+        "contatar o responsável por WhatsApp ou e-mail"
+      ],
+      "telas": [
+        "Grupos de WhatsApp › Grupos",
+        "Grupos de WhatsApp › Grupos › Novo grupo",
+        "Grupos de WhatsApp › Grupos › três pontinhos › Trocar responsável"
+      ],
+      "nao_cobre": [
+        "como o visitante envia o grupo dele e onde aprovar (próximo vídeo)",
+        "criação e edição das categorias de grupos",
+        "criar o grupo ou o link de convite dentro do próprio WhatsApp"
+      ]
+    },
+    {
+      "id": "9PXI874Nsuk",
+      "titulo": "Grupos de WhatsApp > Configurações e Envios",
+      "resumo": "Ensina a permitir que visitantes divulguem grupos de WhatsApp no portal sem criar conta: ligar Aceitar envio de visitantes, gerenciar categorias dos grupos e mostra o envio pelo visitante (link, nome, categoria, descrição, regras e confirmação por código no e-mail). Os grupos enviados e as edições vão para Aprovações e denúncias; a versão antiga fica no ar até a aprovação. Desligar o envio faz o botão sumir do site, e a revisão pela IA é ligada na tela de aprovações.",
+      "perguntas": [
+        "como deixar visitantes enviarem grupos de WhatsApp no portal",
+        "como desligar o envio de grupos pelos visitantes",
+        "por que o botão Enviar meu grupo sumiu do site",
+        "como criar uma categoria de grupos de WhatsApp",
+        "como editar nome, ícone e cor de uma categoria de grupos",
+        "como o visitante edita o grupo que já enviou",
+        "onde aprovo os grupos enviados pelos visitantes",
+        "como ver quantos grupos estão esperando aprovação",
+        "o visitante precisa criar conta para enviar um grupo",
+        "como o visitante confirma o envio do grupo",
+        "por que a edição do grupo ainda não apareceu no site",
+        "como ligar a revisão pela IA dos grupos",
+        "como ligar ou desligar uma categoria de grupos",
+        "como recusar um grupo enviado"
+      ],
+      "cobre": [
+        "ligar Aceitar envio de visitantes",
+        "desligar envio de visitantes",
+        "acessar aprovações pelo botão Ir para aprovações",
+        "ligar ou desligar categoria",
+        "editar nome, ícone e cor da categoria",
+        "criar nova categoria",
+        "enviar grupo pelo site como visitante",
+        "confirmar envio com código no e-mail",
+        "ver grupo enviado em Aprovações e denúncias",
+        "ver fila pelo botão Esperando em aprovações",
+        "editar grupo já enviado pelo site"
+      ],
+      "telas": [
+        "Grupos de WhatsApp › Configurações dos grupos",
+        "Aprovações e denúncias",
+        "Site › Enviar meu grupo",
+        "Site › Já enviou, editar meu grupo"
+      ],
+      "nao_cobre": [
+        "detalhes de aprovar, recusar e tratar denúncias (vídeo Aprovações e denúncias)",
+        "configuração detalhada da revisão pela IA",
+        "cadastro manual de grupos pelo administrador"
+      ]
+    },
+    {
+      "id": "aHPoQ8s_TYs",
+      "titulo": "Guia Comercial > Como Importar Empresas do Maps",
+      "resumo": "Ensina a importar em lote empresas do Google Maps para o guia comercial, usando a planilha \"base para portal\" (Excel) gerada pelo extrator Google Maps da área do cliente: enviar o arquivo, revisar a prévia, associar cada tipo do Google a uma categoria do portal e acompanhar a importação. Cada planilha aceita até 2.000 empresas e 10 MB; empresas repetidas são ignoradas, as importadas entram ativas no plano grátis (só a ficha básica aparece) e é possível pausar, continuar ou desfazer a importação.",
+      "perguntas": [
+        "como importar empresas do Google Maps para o guia comercial",
+        "como associar os tipos do Google às categorias do portal",
+        "por que o botão importar não libera",
+        "como desfazer uma importação de planilha errada",
+        "como continuar uma importação que parou ou fechou no meio",
+        "por que algumas linhas da planilha aparecem com problema",
+        "onde baixo a planilha do extrator Google Maps",
+        "se eu importar a mesma região de novo as empresas duplicam",
+        "qual o limite de empresas por planilha",
+        "por que a foto da empresa importada não veio",
+        "em qual plano entram as empresas importadas",
+        "como convidar a empresa a assumir a própria página",
+        "como editar uma empresa do guia comercial"
+      ],
+      "cobre": [
+        "baixar o arquivo base para portal no extrator Google Maps",
+        "abrir a importação do Google Maps em Listar empresas",
+        "enviar a planilha e ver a prévia",
+        "conferir linhas novas, existentes e com problema",
+        "ver o motivo das linhas com problema",
+        "escolher a categoria do portal para cada tipo do Google",
+        "usar as sugestões e escolhas anteriores de categoria",
+        "iniciar a importação",
+        "acompanhar progresso, contadores e últimas empresas",
+        "pausar e continuar a importação",
+        "ver os avisos de cada empresa ao concluir",
+        "desfazer importação",
+        "consultar importações anteriores",
+        "retomar uma importação pausada",
+        "convidar empresas a contratar plano pelo link do aviso amarelo"
+      ],
+      "telas": [
+        "Área do cliente › Ferramentas › Extrator Google Maps",
+        "Guia Comercial › Listar empresas › Importar do Google Maps"
+      ],
+      "nao_cobre": [
+        "como usar o extrator Google Maps para gerar a planilha (apenas citado)",
+        "criação e edição de categorias do guia",
+        "edição completa de uma empresa, incluindo envio manual de foto (apenas citado)",
+        "configuração e recursos dos planos pagos"
+      ]
+    },
+    {
+      "id": "s4wD7x1yDUs",
+      "titulo": "Guia de Saúde > Buscar Unidades",
+      "resumo": "Ensina a importar automaticamente os postos, UPAs e hospitais da cidade no Guia de Saúde: o portal baixa a lista oficial do governo (CNES) e a IA completa horário, WhatsApp, serviços e redes; depois você confere os rascunhos, aprova e publica ou descarta. Só entram unidades públicas ou do SUS (clínicas particulares ficam de fora), e sem conectar o ChatGPT a busca traz apenas a lista do governo, sem horários, WhatsApp e serviços.",
+      "perguntas": [
+        "como buscar os postos de saúde e hospitais da minha cidade",
+        "como conferir e publicar os rascunhos das unidades de saúde",
+        "por que as clínicas particulares não aparecem no guia de saúde",
+        "por que as unidades vieram sem horário e sem WhatsApp",
+        "como ver onde a IA achou a informação da unidade",
+        "como aceitar as mudanças de uma unidade que já está no site",
+        "como aprovar todas as unidades de uma vez",
+        "como descartar uma unidade de saúde",
+        "o que fazer quando uma unidade sumiu do cadastro do governo",
+        "como buscar as unidades de novo sem duplicar",
+        "posso fechar a tela enquanto a busca está rodando",
+        "o que significa o aviso vermelho e amarelo no cartão da unidade",
+        "como conectar o ChatGPT no portal"
+      ],
+      "cobre": [
+        "buscar unidades de saúde da cidade pela lista do governo (CNES)",
+        "deixar a IA completar horário, WhatsApp, serviços e telefones",
+        "fechar a janela e continuar a busca em segundo plano",
+        "conferir rascunhos novos",
+        "corrigir nome, telefone e endereço vindos do governo",
+        "conferir na fonte com o link ver onde a IA achou",
+        "aprovar e publicar uma unidade",
+        "descartar uma unidade",
+        "aprovar todos os rascunhos de uma vez",
+        "buscar de novo sem duplicar unidades",
+        "ver mudanças e aceitar, ignorar ou aceitar todas",
+        "manter no site ou tirar do site uma unidade que sumiu do cadastro do governo"
+      ],
+      "telas": [
+        "Configurações gerais › Entrar com o ChatGPT",
+        "Guia de Saúde › Unidades",
+        "Guia de Saúde › Buscar Unidades"
+      ],
+      "nao_cobre": [
+        "cadastro manual de clínicas particulares",
+        "passo a passo detalhado de conexão da conta do ChatGPT",
+        "como o visitante do site navega e usa o guia de saúde"
+      ]
+    },
+    {
+      "id": "slH9odEiPjU",
+      "titulo": "Guia de Saúde > Unidades",
+      "resumo": "Ensina a gerenciar as unidades do Guia de Saúde: ver os quadros de resumo, buscar e filtrar unidades, conferir rascunhos, ativar ou desativar com a chave ativo e cadastrar uma unidade à mão em quatro passos (local, horário, serviços e contatos, mais informações). Mostra também o que o morador vê no site e como colocar o bloco na página inicial. Desligar a chave ativo só tira a unidade do site sem apagar; num rascunho, ligar a chave aprova e publica. A busca com IA só aparece com o ChatGPT conectado.",
+      "perguntas": [
+        "como cadastrar uma unidade de saúde à mão",
+        "como aprovar e publicar um rascunho de unidade de saúde",
+        "como tirar uma unidade de saúde do site sem apagar",
+        "como configurar o horário de funcionamento de uma unidade",
+        "como colocar duas faixas de horário no mesmo dia",
+        "como adicionar outros telefones e WhatsApp na unidade",
+        "como conferir as unidades que estão em rascunho",
+        "como filtrar unidades por situação no site, rascunho ou desativado",
+        "como marcar os serviços que a unidade oferece, como vacinação",
+        "como excluir uma unidade de saúde",
+        "como o morador encontra a unidade mais perto no mapa",
+        "como colocar o guia de saúde na página inicial",
+        "por que a busca com IA não aparece no guia de saúde",
+        "como conectar o ChatGPT"
+      ],
+      "cobre": [
+        "ver quantas unidades estão no site, esperando conferência e a última busca",
+        "abrir os rascunhos pelo botão Conferir agora",
+        "buscar unidade por nome, bairro ou tipo",
+        "filtrar unidades por situação",
+        "ativar ou desativar unidade com a chave ativo",
+        "aprovar e publicar rascunho ligando a chave",
+        "editar, abrir no site ou excluir unidade",
+        "cadastrar unidade à mão",
+        "escolher o tipo de unidade",
+        "preencher nome e CEP com endereço automático",
+        "definir horário por atalho ou personalizado",
+        "adicionar mais de uma faixa de horário no mesmo dia",
+        "marcar serviços da unidade",
+        "informar telefone e WhatsApp oficial",
+        "adicionar outros telefones e WhatsApps",
+        "informar site, Instagram e observação para o público",
+        "publicar ou salvar rascunho",
+        "adicionar o bloco guia de saúde na tela início"
+      ],
+      "telas": [
+        "Guia de Saúde › Unidades",
+        "Guia de Saúde › Unidades › Cadastrar à mão",
+        "Configurações › Layout › Tela início"
+      ],
+      "nao_cobre": [
+        "como conectar o ChatGPT para ativar a busca com IA",
+        "como funciona a busca automática de unidades que gera os rascunhos",
+        "outros blocos e personalização do layout da página inicial"
+      ]
+    },
+    {
+      "id": "bfLJEoNsC08",
+      "titulo": "Notícias > Jornalistas",
+      "resumo": "Ensina a dar login próprio a jornalistas e colaboradores que escrevem no portal: cadastrar com nome, e-mail de login e senha inicial (digitada ou gerada), copiar os dados de acesso, resetar senha, editar o nome e bloquear ou desbloquear o acesso. O jornalista entra pela área do cliente (não pelo painel), vê só as próprias matérias e publica direto; a senha só aparece uma vez na tela de confirmação, o e-mail de login não pode ser alterado e bloquear não apaga o cadastro nem as matérias.",
+      "perguntas": [
+        "como cadastrar um jornalista no portal",
+        "como dar acesso para um colaborador escrever notícias",
+        "como gerar senha para o jornalista",
+        "como resetar a senha de um jornalista",
+        "como bloquear um jornalista",
+        "como desbloquear um jornalista",
+        "onde o jornalista faz login",
+        "por que não consigo mudar o e-mail do jornalista",
+        "o jornalista não recebeu o e-mail com a senha, o que fazer",
+        "como editar o nome do jornalista",
+        "o que acontece com as matérias quando bloqueio o jornalista",
+        "o jornalista esqueceu a senha, como recupera",
+        "como ver quais notícias cada jornalista publicou"
+      ],
+      "cobre": [
+        "abrir a lista de jornalistas",
+        "cadastrar novo jornalista",
+        "preencher nome do responsável e e-mail de login",
+        "gerar senha segura automaticamente",
+        "mostrar a senha digitada",
+        "copiar os dados de acesso",
+        "resetar senha do jornalista",
+        "editar nome do jornalista",
+        "bloquear jornalista",
+        "desbloquear jornalista",
+        "ver matérias por jornalista na coluna postado por"
+      ],
+      "telas": [
+        "Notícias › Jornalistas",
+        "Notícias › Jornalistas › Novo jornalista",
+        "Notícias › Listar notícias"
+      ],
+      "nao_cobre": [
+        "como o jornalista escreve e publica a notícia pela área do cliente (vídeo próprio)",
+        "alterar o e-mail de login de um jornalista",
+        "excluir um jornalista",
+        "criação e edição de notícias pelo painel"
+      ]
+    },
+    {
+      "id": "OkNdYOMOJ0o",
+      "titulo": "Configurações > Módulos do Portal",
+      "resumo": "Ensina a ligar e desligar os módulos (áreas) do portal, como notícias, guia comercial, vagas de emprego e ofertas relâmpago, usando a chave ao lado de cada um e salvando com confirmação. Desligar um módulo tira a área do ar para visitantes e do menu do painel na hora, mas nenhum dado é apagado e tudo volta ao religar; módulos marcados como versão avançado não ligam na versão padrão da licença. Exceção: o programa de parceiros desligado mantém a aba Parceiros no painel para pagar comissões já geradas.",
+      "perguntas": [
+        "como ligar ou desligar um módulo do portal",
+        "se eu desligar um módulo perco os dados",
+        "por que um módulo não liga no meu portal",
+        "por que sumiu o guia comercial do meu menu do painel",
+        "o que acontece quando desligo o programa de parceiros",
+        "como pagar comissões de parceiros com o programa desligado",
+        "como tirar uma área do site para os visitantes",
+        "como salvar as mudanças nos módulos",
+        "como cancelar a alteração dos módulos",
+        "quais áreas o portal tem disponíveis",
+        "como religar um módulo desligado",
+        "o que significa módulo só na versão avançado",
+        "onde pego o link de um módulo novo para divulgar"
+      ],
+      "cobre": [
+        "abrir a tela de módulos do portal",
+        "ver a lista de módulos disponíveis",
+        "ligar módulo pela chave",
+        "desligar módulo pela chave",
+        "identificar módulos exclusivos da versão avançado",
+        "salvar módulos",
+        "cancelar alterações",
+        "confirmar o desligamento no aviso",
+        "voltar sem desligar",
+        "religar módulo e recuperar o conteúdo",
+        "desligar o programa de parceiros mantendo a aba Parceiros"
+      ],
+      "telas": [
+        "Configurações › Módulos do Portal",
+        "Meus Links"
+      ],
+      "nao_cobre": [
+        "como configurar ou usar cada módulo individualmente (notícias, guia comercial, vagas etc.)",
+        "como pagar as comissões na aba Parceiros",
+        "como fazer upgrade da licença para a versão avançado",
+        "como usar a tela Meus Links em detalhe (apenas citada)"
+      ]
+    },
+    {
+      "id": "_L1IAaRrI_k",
+      "titulo": "Notícias > Google e Termos Buscados",
+      "resumo": "Explica que as notícias publicadas já saem prontas para o Google Notícias e o Google Discover (título, foto grande, data, autor, nome e logo do portal, e mapa das últimas 48 horas), ensina a verificar o portal no Google Search Console colando a tag HTML em Pixels de rastreamento e mostra o cartão Termos mais buscados do painel, com destaque para os termos sem nenhum resultado como ideias de pauta. A parte do Google é automática; o portal não guarda quem buscou e cada pessoa conta uma vez por termo por dia.",
+      "perguntas": [
+        "como conectar o portal ao Google Search Console",
+        "onde colar a tag de verificação do Google Search Console",
+        "como ver os termos mais buscados no portal",
+        "o que significa nenhum resultado nos termos buscados",
+        "o que é a etiqueta novo nos termos mais buscados",
+        "como descobrir ideias de pauta pelo que os leitores procuram",
+        "minhas notícias aparecem no Google Notícias e no Google Discover",
+        "preciso fazer algo para a notícia ir para o Google",
+        "como baixar o relatório PDF com os termos buscados",
+        "como mudar o período dos termos mais buscados",
+        "por que as notícias aparecem por último na busca do site",
+        "o portal guarda quem fez a busca",
+        "como funciona a contagem de buscas",
+        "como ver o tráfego do portal"
+      ],
+      "cobre": [
+        "verificar o portal no Google Search Console por tag HTML",
+        "colar a tag em Código do pixel",
+        "clicar em Identificar pixel",
+        "salvar a verificação e conferir em Ativos no site",
+        "confirmar a verificação no Search Console",
+        "abrir Tráfego do portal no painel",
+        "escolher o período (7 dias, 30 dias, este mês ou personalizado)",
+        "ler o cartão Termos mais buscados",
+        "identificar termos com nenhum resultado",
+        "comparar com o período anterior",
+        "abrir a lista completa em Ver os termos",
+        "baixar os termos em Baixar relatório PDF"
+      ],
+      "telas": [
+        "Configurações › Configurações gerais › Pixels de rastreamento",
+        "Painel › Tráfego do portal › Termos mais buscados"
+      ],
+      "nao_cobre": [
+        "como escrever e publicar uma notícia",
+        "como ler os relatórios dentro do Google Search Console",
+        "configuração de outros pixels de rastreamento (ex.: Facebook, Google Analytics)",
+        "como mudar a ordem dos resultados na busca do site"
+      ]
+    },
+    {
+      "id": "OdsmNEVWpFk",
+      "titulo": "[Parceiro] - Meus Clientes",
+      "resumo": "Mostra a tela Meus Clientes do painel do parceiro, onde se acompanham as empresas e pessoas que entraram pelo link de indicação: quadros de resumo (total de clientes, ativos e total rendido), botão para compartilhar o link, filtros por nome, situação e período, e a tabela com situação e comissões de cada cliente. O link de indicação só funciona com plano ativo; sem plano, a tela avisa.",
+      "perguntas": [
+        "como ver os clientes que entraram pelo meu link de indicação",
+        "quanto cada cliente já rendeu de comissão para mim",
+        "o que significa cliente cadastrado, ativo ou inativo",
+        "como filtrar meus clientes por situação",
+        "como ver os clientes que entraram em um período",
+        "por que meu link de indicação não funciona",
+        "como copiar e compartilhar meu link de indicação",
+        "como buscar um cliente pelo nome",
+        "como limpar os filtros da lista de clientes",
+        "quantos clientes ativos eu tenho",
+        "onde vejo o total que já ganhei como parceiro",
+        "o que fazer com clientes que só se cadastraram",
+        "como escolher um plano de parceiro"
+      ],
+      "cobre": [
+        "abrir a tela Meus Clientes",
+        "ver total de clientes, clientes ativos e total rendido",
+        "copiar o link de indicação pelo botão Compartilhar meu link",
+        "buscar cliente pelo nome",
+        "filtrar clientes por situação (ativo, cadastrado ou inativo)",
+        "filtrar clientes pelo período de entrada nos campos Desde",
+        "limpar filtros",
+        "consultar desde quando, a situação e as comissões de cada cliente",
+        "ver quantos clientes aparecem do total no pé da tabela"
+      ],
+      "telas": [
+        "Painel do Parceiro › Minhas Vendas › Meus Clientes"
+      ],
+      "nao_cobre": [
+        "como escolher ou contratar o plano de parceiro (apenas mencionado)",
+        "como sacar ou receber as comissões",
+        "como desativar ou reativar a conta de um cliente",
+        "como contatar clientes pelo WhatsApp (apenas dica)"
+      ]
+    },
+    {
+      "id": "ug_E-vX-aGg",
+      "titulo": "[Parceiro] - Minhas Comissões",
+      "resumo": "Mostra como o parceiro acompanha suas comissões no painel: quadros de total a receber, recebido e número de lançamentos, filtros por tipo (venda ou residual), status, período, e a leitura de cada linha da tabela (base, percentual e valor). Explica quando o dinheiro cai no repasse automático Asaas (pix logo após o pagamento, cartão cerca de 30 dias) e pagamentos por fora com comprovante; a configuração da carteira Asaas em Perfil é tratada em outro vídeo.",
+      "perguntas": [
+        "onde vejo minhas comissões de parceiro",
+        "qual a diferença entre comissão de venda e residual",
+        "como ver só as comissões que ainda vou receber",
+        "quando o dinheiro da comissão cai na minha conta",
+        "por que a comissão no cartão demora 30 dias",
+        "como ver o comprovante de pagamento da comissão",
+        "por que não aparece nenhuma comissão no painel",
+        "como filtrar comissões por período",
+        "como limpar os filtros das comissões",
+        "como conferir o percentual da minha comissão",
+        "o que significa repasse Asaas",
+        "quanto já recebi de comissão",
+        "como receber as comissões direto na minha conta"
+      ],
+      "cobre": [
+        "abrir Minhas Comissões no painel do parceiro",
+        "ver total a receber, total recebido e quantidade de lançamentos",
+        "filtrar por tipo venda ou residual",
+        "filtrar por status pendente ou recebido",
+        "filtrar por período com De e Até",
+        "limpar filtros",
+        "conferir data, cliente, tipo, base, percentual e valor de cada comissão",
+        "ver data de repasse Asaas",
+        "identificar pagamento por pix ou transferência",
+        "ver comprovante de pagamento"
+      ],
+      "telas": [
+        "Minhas Vendas › Minhas Comissões"
+      ],
+      "nao_cobre": [
+        "cadastrar a carteira do Asaas em Perfil (vídeo próprio)",
+        "obter ou divulgar o link de parceiro",
+        "como o percentual de comissão é definido"
+      ]
+    },
+    {
+      "id": "tlHcaaR8amM",
+      "titulo": "Parceiros > Cobrança e Comissões",
+      "resumo": "Ensina a parte financeira do programa de parceiros: cobrar o plano do parceiro (marcando como já pago por fora ou gerando link de pagamento automático pelo Asaas) e pagar as comissões, registrando a baixa com data, forma de pagamento e comprovante, além de consultar o extrato de comissões pagas e exportar CSV. A opção do Asaas só aparece com a conta Asaas conectada, e marcar comissão como paga não pode ser desfeito.",
+      "perguntas": [
+        "como cobrar o plano do parceiro pelo Asaas",
+        "como gerar link de pagamento para o parceiro",
+        "como marcar uma comissão como paga",
+        "como anexar comprovante de pagamento da comissão",
+        "como ver o extrato de comissões pagas",
+        "como exportar as comissões em CSV para o contador",
+        "por que não aparece a opção cobrar pelo Asaas",
+        "como enviar o link de pagamento pelo WhatsApp",
+        "como ativar o plano do parceiro que já me pagou por fora",
+        "por que o plano do parceiro está aguardando pagamento",
+        "como desfazer uma comissão marcada como paga",
+        "o que significa precisa da sua atenção nas comissões",
+        "como conectar a conta Asaas",
+        "como cadastrar um novo parceiro"
+      ],
+      "cobre": [
+        "escolher plano pago para o parceiro",
+        "marcar plano como já pago por fora",
+        "cobrar plano pelo Asaas automático",
+        "preencher CPF ou CNPJ e e-mail da cobrança",
+        "gerar link de pagamento",
+        "copiar link de pagamento",
+        "enviar link de pagamento pelo WhatsApp",
+        "reabrir o link de pagamento",
+        "ver comissões para pagar por fora",
+        "marcar comissão como paga",
+        "informar data e forma de pagamento da comissão",
+        "anexar comprovante de até 5 MB",
+        "consultar extrato de comissões pagas",
+        "filtrar extrato por parceiro, datas e forma",
+        "ver, anexar ou trocar comprovante no extrato",
+        "exportar CSV"
+      ],
+      "telas": [
+        "Comercial › Parceiros",
+        "Parceiros › Novo parceiro",
+        "Parceiros › Comissões",
+        "Parceiros › Extrato de pagas",
+        "Configurações › Cobrança",
+        "Área do parceiro › Meu plano"
+      ],
+      "nao_cobre": [
+        "como conectar a conta Asaas (vídeo próprio)",
+        "criação dos planos e grupo de WhatsApp do programa (primeiro vídeo de parceiros)",
+        "configuração dos percentuais de comissão",
+        "desfazer uma comissão marcada como paga (não é possível)"
+      ]
+    },
+    {
+      "id": "sq4GeEZ08so",
+      "titulo": "Rádio e TV > Ao Vivo",
+      "resumo": "Ensina a colocar o player da rádio e a transmissão da TV ao vivo na página inicial do portal, logo abaixo do banner: ligar a exibição, enviar logo, preencher nome, frequência, descrição, programa no ar agora e colar o link do player (https; YouTube, Facebook, Twitch, Vimeo ou código do player), depois salvar e publicar. O recurso precisa ser liberado pela equipe; desligar a chave só esconde do portal sem apagar os dados, e o som só toca quando o visitante clica.",
+      "perguntas": [
+        "como colocar minha rádio ao vivo na página inicial do portal",
+        "como colocar a live da minha TV no portal",
+        "onde colo o link do player da rádio",
+        "por que o link do player da rádio não funciona",
+        "como mostrar o programa que está no ar agora na TV",
+        "por que o menu Rádio e TV não aparece para mim",
+        "como tirar a rádio do portal sem perder os dados",
+        "como colocar live do YouTube ou Facebook no portal",
+        "como trocar o logo da rádio ou da TV",
+        "como colocar a frequência da rádio",
+        "por que o som da rádio não começa sozinho",
+        "como ver se a rádio está no ar ou desligada",
+        "como conferir a rádio e a TV no portal depois de salvar"
+      ],
+      "cobre": [
+        "abrir o menu Rádio e TV",
+        "escolher editar rádio ou TV",
+        "ver se a rádio ou TV está no ar ou desligada",
+        "ligar a chave mostrar a rádio na página inicial",
+        "desligar a rádio sem apagar os dados",
+        "enviar foto do logo da rádio",
+        "preencher nome, frequência e descrição da rádio",
+        "colar o link do player da rádio com https",
+        "acompanhar a prévia no portal",
+        "ligar mostrar a TV na página inicial",
+        "enviar foto ou logo da TV",
+        "preencher nome da TV",
+        "preencher o programa no ar agora",
+        "preencher descrição do cartão da TV",
+        "colar link da live do YouTube, Facebook, Twitch ou Vimeo ou código do player",
+        "salvar e publicar",
+        "conferir com ver no portal"
+      ],
+      "telas": [
+        "Rádio e TV › Rádio",
+        "Rádio e TV › TV"
+      ],
+      "nao_cobre": [
+        "como obter o link de streaming ou criar a live na plataforma de vídeo",
+        "liberação do recurso (feita pela equipe, apenas mencionada)",
+        "configuração do banner da página inicial"
+      ]
+    },
+    {
+      "id": "8KkJ4AJ4yIg",
+      "titulo": "Painel > Sugestões de Funções",
+      "resumo": "Ensina a enviar uma sugestão de nova função para a equipe que desenvolve o portal: preencher título e descrição, anexar fotos, vídeos ou documentos (opcional), conferir nome e WhatsApp para retorno e clicar em Enviar sugestão. Com anexos, é preciso esperar a janela \"Enviando sua sugestão\" terminar sem fechar a página; as sugestões enviadas ficam listadas com título e data.",
+      "perguntas": [
+        "como enviar uma sugestão de função para a equipe do portal",
+        "onde fica o cartão Sugestões de Funções",
+        "como anexar foto ou vídeo na sugestão",
+        "como tirar um anexo da sugestão antes de enviar",
+        "como ver as sugestões que eu já enviei",
+        "por que a sugestão demora para enviar quando tem anexo",
+        "que tipos de arquivo posso anexar na sugestão",
+        "qual o limite de tamanho dos anexos",
+        "como mudar o WhatsApp de retorno da sugestão",
+        "o que escrever na descrição da sugestão",
+        "posso mandar várias ideias na mesma sugestão",
+        "como pedir uma função nova no portal",
+        "como falar com quem desenvolve o portal"
+      ],
+      "cobre": [
+        "abrir o cartão Sugestões de Funções no rodapé do menu lateral",
+        "escrever o título da sugestão",
+        "descrever a sugestão em detalhes",
+        "anexar fotos, vídeos e documentos (PDF, Word, Excel)",
+        "arrastar arquivos para a área de anexos",
+        "remover um anexo clicando no X",
+        "conferir nome e WhatsApp para retorno",
+        "enviar a sugestão",
+        "aguardar o envio dos anexos sem fechar a página",
+        "consultar a lista de sugestões enviadas com título e data"
+      ],
+      "telas": [
+        "Menu lateral › Sugestões de Funções",
+        "Sugestões de Funções › Suas sugestões enviadas"
+      ],
+      "nao_cobre": [
+        "acompanhar resposta ou andamento da sugestão pela equipe",
+        "editar ou excluir uma sugestão já enviada",
+        "alterar o e-mail da conta (vem preenchido automaticamente)",
+        "suporte técnico para relatar erros no portal"
+      ]
+    },
+    {
+      "id": "PGFIpgWA9uQ",
+      "titulo": "Vagas de Emprego > Contratantes",
+      "resumo": "Ensina a gerenciar as empresas contratantes do portal de vagas: buscar e filtrar a lista, cadastrar contratante com logo, selo de verificado, localização, redes sociais e áreas de atuação, e criar o acesso do proprietário com senha gerada. Mostra também editar, redefinir ou remover acesso e excluir; ao excluir, as vagas ligadas ficam sem contratante, por isso o portal pede confirmação. A empresa também pode se cadastrar de graça sozinha pelo portal.",
+      "perguntas": [
+        "como cadastrar uma empresa contratante de vagas",
+        "como criar o login do responsável pela empresa contratante",
+        "como marcar uma empresa como verificada",
+        "como redefinir a senha do proprietário do contratante",
+        "como excluir um contratante",
+        "o que acontece com as vagas quando excluo o contratante",
+        "como trocar o logo da empresa contratante",
+        "por que aparecem as iniciais no lugar do logo",
+        "como buscar contratante por nome ou e-mail",
+        "como filtrar contratantes verificados",
+        "como remover o acesso de um contratante",
+        "como escolher a empresa ao cadastrar uma vaga",
+        "a empresa pode se cadastrar sozinha no portal"
+      ],
+      "cobre": [
+        "buscar contratante por nome ou e-mail",
+        "filtrar por verificado ou não verificado",
+        "criar contratante",
+        "enviar logo e escolher cor do logo",
+        "marcar contratante como verificado",
+        "definir cidade e bairro",
+        "preencher redes sociais e contato",
+        "escolher áreas de atuação",
+        "criar acesso do proprietário com senha gerada",
+        "anotar os dados de acesso no painel do proprietário",
+        "editar contratante",
+        "redefinir senha do proprietário",
+        "remover ou criar acesso do proprietário",
+        "excluir contratante",
+        "vincular a empresa contratante a uma vaga"
+      ],
+      "telas": [
+        "Vagas de Emprego › Contratantes"
+      ],
+      "nao_cobre": [
+        "cadastro completo de vagas de emprego",
+        "como o candidato se candidata às vagas",
+        "como a empresa faz o cadastro gratuito pelo portal (apenas mencionado)",
+        "uso da área do cliente pelo proprietário"
+      ]
+    },
+    {
+      "id": "2YYwo-f6MJ0",
+      "titulo": "Vagas de Emprego > Insights da Vaga",
+      "resumo": "Mostra como abrir os insights de uma vaga de emprego e entender os quadros: visualizações totais, média por dia, dias restantes, linha do tempo e dicas para aumentar visualizações. Explica que as dicas (ativar urgente, ativar destaque, renovar prazo, reescrever título) são seguidas pelo botão Editar vaga, onde o quadro Estatísticas também mostra visualizações e cliques no WhatsApp.",
+      "perguntas": [
+        "como ver quantas pessoas viram minha vaga",
+        "como abrir os insights de uma vaga",
+        "o que significa média por dia nos insights da vaga",
+        "por que minha vaga aparece como expirada",
+        "por que aparece sem prazo definido na vaga",
+        "como fazer minha vaga ter mais visualizações",
+        "como ver quantos dias faltam para a vaga sair do ar",
+        "como renovar uma vaga que está para expirar",
+        "como ativar o selo urgente na vaga",
+        "como colocar a vaga em destaque",
+        "como ver os cliques no WhatsApp da vaga",
+        "como mudar a data de expiração da vaga",
+        "o que fazer se minha vaga tem poucas visualizações",
+        "como listar as vagas de emprego no painel"
+      ],
+      "cobre": [
+        "abrir os insights de uma vaga",
+        "ver cargo, empresa, status e selos urgente e destaque",
+        "ver visualizações totais da vaga",
+        "ver média de visualizações por dia",
+        "ver dias restantes e data de expiração",
+        "consultar a linha do tempo (publicada em, expira em, dias ativos)",
+        "ler as dicas para aumentar visualizações",
+        "acessar Editar vaga a partir dos insights",
+        "ativar urgente e destaque na edição da vaga",
+        "alterar a data em Expira em",
+        "ver visualizações e cliques no WhatsApp no quadro Estatísticas"
+      ],
+      "telas": [
+        "Vagas de Emprego › Listar Vagas › Insights",
+        "Vagas de Emprego › Listar Vagas › Insights › Editar vaga"
+      ],
+      "nao_cobre": [
+        "como cadastrar uma nova vaga do zero",
+        "como reescrever o título da vaga passo a passo (só sugerido)",
+        "como receber e gerenciar candidatos",
+        "custos ou planos para usar urgente e destaque"
+      ]
+    },
+    {
+      "id": "qwih3dwknig",
+      "titulo": "Configurações > Layout > Tela Início",
+      "resumo": "Ensina a montar a página inicial do site em Configurações › Layout › Tela Início: adicionar blocos (escolhendo tipo, modelo e configurando título, subtítulo e categoria), reordenar arrastando, ocultar, editar, remover e alterar o estilo de layout. Mostra também como configurar blocos de publicidade (outdoor 1200x310) com nome e banners próprios. Só aparecem os tipos dos módulos ligados no portal, e um bloco de publicidade sem banner no ar some do site.",
+      "perguntas": [
+        "como mudar a ordem dos blocos da página inicial",
+        "como adicionar um bloco na tela início",
+        "como colocar publicidade no meio da página inicial",
+        "como escolher quais banners aparecem em cada bloco de publicidade",
+        "por que o bloco de publicidade não aparece no site",
+        "como ocultar um bloco da página inicial sem apagar",
+        "como mudar o visual de um bloco que já existe",
+        "como remover um bloco da página inicial",
+        "qual o tamanho do banner outdoor",
+        "por que não aparece o tipo de bloco que eu quero",
+        "como colocar farmácias de plantão na página inicial",
+        "como mostrar ou esconder o título do bloco",
+        "onde configurar o player de rádio e TV ao vivo",
+        "como cadastrar um banner"
+      ],
+      "cobre": [
+        "abrir a configuração da tela início",
+        "reordenar blocos arrastando pelos pontinhos",
+        "ocultar bloco pelo ícone de olho",
+        "editar bloco pelo lápis",
+        "remover bloco pela lixeira",
+        "adicionar bloco escolhendo tipo, modelo e configuração",
+        "definir título, subtítulo e exibição do título",
+        "escolher categoria do bloco",
+        "alterar estilo de layout de um bloco existente",
+        "criar bloco de publicidade com nome",
+        "escolher todos os banners ou banners específicos para o bloco",
+        "cadastrar banner a partir do aviso de bloco sem banner no ar"
+      ],
+      "telas": [
+        "Configurações › Layout › Tela Início",
+        "Tela Início › Adicionar bloco",
+        "Tela Início › lápis › Alterar estilo de layout"
+      ],
+      "nao_cobre": [
+        "cadastro completo de banners e anunciantes",
+        "configuração do player de rádio e TV (menu Rádio e TV)",
+        "como ligar módulos do portal",
+        "cadastro do conteúdo dos blocos (notícias, vagas, eventos)"
+      ]
+    },
+    {
+      "id": "Pm6F4zYgzAQ",
+      "titulo": "Planos > Publicidade / Banners",
+      "resumo": "Ensina a definir os planos de publicidade do portal: em Meus Planos › Gerenciar espaços, escolher a página, identificar cada espaço de banner no desenho e criar, editar ou excluir preços (semanal, mensal, semestral ou anual, até três por espaço). Mostra também como a empresa contrata um banner pela área do cliente. Espaço sem preço fica fora de venda, e os espaços dentro de categoria do guia, ponto turístico ou roteiro não são vendidos sozinhos: são combinados com o anunciante e cadastrados em Banners publicitários.",
+      "perguntas": [
+        "como colocar um espaço de banner à venda",
+        "como definir o preço de um banner",
+        "como saber onde cada banner aparece na página",
+        "por que um espaço de banner não aparece para a empresa contratar",
+        "como oferecer preço mensal e semestral para o mesmo banner",
+        "o que significa a bolinha verde, laranja e cinza nos espaços de publicidade",
+        "como mudar ou excluir o preço de um espaço de banner",
+        "quantos preços posso criar para um espaço de banner",
+        "como vender banner dentro de uma categoria do guia ou ponto turístico",
+        "como a empresa contrata um banner sozinha",
+        "onde fica o banner outdoor da página inicial",
+        "o banner contratado precisa de aprovação antes de ir ao ar",
+        "como cobrar por publicidade no meu portal"
+      ],
+      "cobre": [
+        "abrir os espaços de publicidade em Meus Planos",
+        "escolher a página do portal para ver seus espaços",
+        "interpretar as bolinhas verde, laranja e cinza",
+        "localizar cada espaço no desenho da página",
+        "criar preço com nome, periodicidade e valor",
+        "editar preço de um espaço",
+        "excluir preço de um espaço",
+        "adicionar mais de um preço por espaço",
+        "ver como a empresa contrata banner na área do cliente",
+        "ver o banner publicado no portal"
+      ],
+      "telas": [
+        "Comercial › Meus Planos › Espaço de publicidade › Gerenciar espaços",
+        "Área do cliente › Banners publicitários › Novo banner"
+      ],
+      "nao_cobre": [
+        "cadastro manual de banner em Banners publicitários para espaços combinados com o anunciante",
+        "configuração da aprovação de banners e da fila de análise",
+        "configuração de pagamentos do portal",
+        "criação da arte do banner"
+      ]
+    },
+    {
+      "id": "d09mtcmKor4",
+      "titulo": "Vagas de Emprego > Geral",
+      "resumo": "Visão geral do menu Vagas de emprego: listar e filtrar vagas, encerrar ou reativar pelo status, cadastrar uma nova vaga completa (contratante, dados, salário, contato, descrição, expiração), criar áreas de vagas e cadastrar contratantes. Buscar vagas com IA, Redes sociais (grupo do WhatsApp) e Banco de currículos são apenas citados e têm vídeos próprios.",
+      "perguntas": [
+        "como cadastrar uma nova vaga de emprego",
+        "como encerrar ou reativar uma vaga",
+        "como colocar o WhatsApp ou link de candidatura na vaga",
+        "como marcar vaga PCD, primeiro emprego, urgente ou destaque",
+        "como definir a data de expiração da vaga",
+        "como criar uma área de vagas",
+        "como cadastrar uma empresa contratante",
+        "como filtrar vagas por área e status",
+        "como ver quantos cliques no WhatsApp a vaga teve",
+        "como colocar salário a combinar",
+        "como editar ou excluir uma vaga",
+        "como dar login ao responsável da empresa contratante",
+        "como o visitante se candidata a uma vaga no site",
+        "como buscar vagas com IA"
+      ],
+      "cobre": [
+        "abrir o menu Vagas de emprego",
+        "listar vagas e ver o total",
+        "buscar e filtrar vagas por área e status",
+        "encerrar ou reativar vaga pela pílula de status",
+        "acessar Insights, Editar e Excluir da vaga",
+        "escolher empresa contratante da vaga",
+        "preencher título, área, tipo de contrato, carga horária, cidade, bairro e modelo de trabalho",
+        "marcar vaga PCD, primeiro emprego, urgente ou destaque",
+        "informar salário ou marcar a combinar",
+        "informar link de candidatura, WhatsApp ou e-mail",
+        "escrever descrição, requisitos e benefícios",
+        "definir status e data de expiração",
+        "publicar vaga",
+        "criar área de vagas com nome, ícone e cor",
+        "criar contratante com logo, localização, redes sociais e login do responsável"
+      ],
+      "telas": [
+        "Vagas de emprego › Listar vagas",
+        "Vagas de emprego › Nova vaga",
+        "Vagas de emprego › Buscar vagas com IA",
+        "Vagas de emprego › Áreas de vagas",
+        "Vagas de emprego › Contratantes",
+        "Vagas de emprego › Redes sociais",
+        "Vagas de emprego › Banco de currículos"
+      ],
+      "nao_cobre": [
+        "buscar e revisar vagas com IA em detalhe (vídeo próprio)",
+        "enviar vagas para grupo do WhatsApp em Redes sociais (vídeo próprio)",
+        "gerenciar o Banco de currículos (vídeo próprio)",
+        "detalhes da tela de Insights da vaga"
+      ]
+    },
+    {
+      "id": "vX45ik1IydE",
+      "titulo": "A Voz do Povo > Denúncias",
+      "resumo": "Ensina a gerenciar as denúncias enviadas pelos moradores em A Voz do Povo: filtrar por status, abrir os detalhes (texto, áudio, fotos, local, contato por WhatsApp), editar o título, aprovar e publicar no mural, tirar do mural e moderar os comentários dos visitantes. O WhatsApp de quem denuncia ou comenta nunca aparece no mural; com a revisão automática por IA ligada, relatos simples e comentários são revisados/publicados sozinhos. Telefones úteis e linhas de ônibus saíram deste menu e foram para Informações úteis.",
+      "perguntas": [
+        "como aprovar e publicar uma denúncia no mural",
+        "como tirar uma denúncia do mural",
+        "como mudar o status de uma denúncia para em análise, resolvida ou arquivada",
+        "como desfazer uma mudança de status que cliquei errado",
+        "como ocultar ou excluir um comentário no mural da denúncia",
+        "como editar o título de uma denúncia",
+        "como ver as fotos e ouvir o áudio que o morador enviou",
+        "como falar com o morador pelo WhatsApp",
+        "o que significa o número no menu Denúncias",
+        "como filtrar as denúncias por status",
+        "por que a denúncia foi publicada sozinha",
+        "como o visitante comenta sem criar conta",
+        "onde foram parar os telefones úteis e as linhas de ônibus",
+        "como transformar uma denúncia em notícia"
+      ],
+      "cobre": [
+        "abrir a lista de denúncias",
+        "filtrar denúncias por status",
+        "mudar o status da denúncia",
+        "desfazer mudança de status",
+        "ver detalhes da denúncia",
+        "ler o texto ou ouvir o áudio do relato",
+        "ver fotos e vídeo enviados",
+        "ver cidade, bairro, data e ponto de referência",
+        "chamar o morador no WhatsApp",
+        "editar e salvar o título da denúncia",
+        "aprovar e publicar no mural",
+        "tirar a denúncia do mural",
+        "ver comentários do mural",
+        "ocultar ou mostrar comentário",
+        "excluir comentário"
+      ],
+      "telas": [
+        "A Voz do Povo › Denúncias",
+        "A Voz do Povo › Denúncias › Ver detalhes",
+        "Aprovações e Denúncias (revisão automática por IA)"
+      ],
+      "nao_cobre": [
+        "gerar notícia com IA a partir da denúncia (vídeo próprio)",
+        "configurar a revisão automática por IA em Aprovações e Denúncias",
+        "cadastrar telefones úteis e linhas de ônibus (Informações úteis)",
+        "criar as categorias de denúncia"
+      ]
+    },
+    {
+      "id": "E5JyloSoeHE",
+      "titulo": "Vagas de Emprego > Listar Vagas",
+      "resumo": "Mostra a tela Listar Vagas, onde se acompanham todas as vagas de emprego do portal: colunas de cargo, empresa, área, local, contrato, cliques no WhatsApp e status, busca e filtros por área e status. Ensina a usar a pílula de status para encerrar, reativar ou aprovar vagas pendentes, além de editar e excluir (com confirmação). O desempenho da vaga e as aprovações enviadas pelas empresas têm telas e vídeos próprios.",
+      "perguntas": [
+        "como ver todas as vagas de emprego do portal",
+        "como encerrar uma vaga de emprego",
+        "como aprovar uma vaga pendente",
+        "como colocar uma vaga encerrada de volta no ar",
+        "como filtrar vagas por status ou área",
+        "como saber quantos cliques no WhatsApp uma vaga teve",
+        "como buscar uma vaga pelo cargo ou empresa",
+        "como editar uma vaga de emprego",
+        "como excluir uma vaga",
+        "o que significa o selo de urgente ou destaque na vaga",
+        "como enviar para a empresa o link de cadastro de vagas",
+        "como esconder o aviso do topo da lista de vagas",
+        "por que a vaga não aparece na página de vagas do portal",
+        "onde aprovar vagas enviadas pelas empresas"
+      ],
+      "cobre": [
+        "abrir a lista de vagas",
+        "copiar link de cadastro gratuito para empresas",
+        "enviar link pelo WhatsApp",
+        "ocultar o aviso com Entendi, não mostrar de novo",
+        "ver total de vagas",
+        "identificar vagas urgentes e em destaque",
+        "abrir a vaga no site em nova aba",
+        "buscar vaga por cargo ou empresa",
+        "filtrar por área",
+        "filtrar por status",
+        "encerrar vaga ativa pela pílula de status",
+        "reativar vaga encerrada",
+        "aprovar e publicar vaga pendente",
+        "editar vaga",
+        "excluir vaga com confirmação"
+      ],
+      "telas": [
+        "Vagas de Emprego › Listar Vagas",
+        "Vagas de Emprego › Listar Vagas › Gerenciar Áreas",
+        "Vagas de Emprego › Listar Vagas › Buscar com IA",
+        "Vagas de Emprego › Listar Vagas › Nova Vaga",
+        "Aprovações e Denúncias"
+      ],
+      "nao_cobre": [
+        "cadastro de nova vaga passo a passo (botão Nova Vaga apenas citado)",
+        "desempenho da vaga na tela Sites (vídeo próprio)",
+        "gerenciamento de áreas e busca com IA (apenas citados)",
+        "fluxo completo de Aprovações e Denúncias"
+      ]
+    },
+    {
+      "id": "TUnkZccJj1k",
+      "titulo": "Classificados > Geral",
+      "resumo": "Apresenta a área de Classificados do painel: listar e filtrar anúncios, ver contadores (total, publicados, incompletos sem foto), ações de cada anúncio (ver no site, editar, marcar como vendido, excluir) e criar categorias e subcategorias com ícone e cor. Explica que os próprios clientes criam conta grátis e publicam sozinhos; o Novo anúncio pelo painel é opcional, para casos especiais. Anunciantes, planos e aprovações são só citados, com detalhes em outras telas e vídeos.",
+      "perguntas": [
+        "como ver os anúncios de classificados publicados no portal",
+        "como achar anúncios incompletos sem foto",
+        "como marcar um anúncio de classificado como vendido",
+        "como enviar o link para o cliente criar conta e anunciar sozinho",
+        "como criar uma categoria de classificados com ícone e cor",
+        "como criar subcategoria nos classificados",
+        "como excluir ou editar um anúncio de classificado",
+        "como ver quantos cliques no WhatsApp um anúncio teve",
+        "como filtrar anúncios por categoria e status",
+        "como desativar uma categoria de classificados",
+        "eu preciso cadastrar os anúncios pelos clientes",
+        "onde aprovar anúncios e ver denúncias dos classificados",
+        "onde mudar preço e limites dos planos de classificados",
+        "como funciona a página de classificados no site para o visitante"
+      ],
+      "cobre": [
+        "abrir Classificados no menu lateral",
+        "acompanhar total, publicados e incompletos",
+        "copiar link de cadastro ou enviar no WhatsApp",
+        "filtrar anúncios por abas, busca, categoria e status",
+        "ver anúncio no site",
+        "editar anúncio",
+        "marcar anúncio como vendido",
+        "excluir anúncio",
+        "criar anúncio pelo painel em casos especiais",
+        "criar categoria com nome, ícone e cor",
+        "criar subcategoria",
+        "ativar ou inativar categoria"
+      ],
+      "telas": [
+        "Classificados › Listar anúncios",
+        "Classificados › Novo anúncio",
+        "Classificados › Categorias",
+        "Classificados › Anunciantes",
+        "Meus Planos",
+        "Aprovações e denúncias"
+      ],
+      "nao_cobre": [
+        "gestão detalhada de anunciantes e selo de verificado (vídeo próprio)",
+        "configuração detalhada dos planos de classificados em Meus Planos",
+        "processo de aprovação de anúncios e tratamento de denúncias",
+        "como o cliente cria a conta e publica pela própria área"
+      ]
+    },
+    {
+      "id": "5STZpXrUXi0",
+      "titulo": "Guia Comercial > Listar Empresas (1 de 2): Lista e Plano",
+      "resumo": "Ensina a usar Guia Comercial › Listar Empresas: convidar empresas pelo link ou WhatsApp, filtrar por status e categoria, buscar por nome ou e-mail, mudar o status direto na lista e definir o plano da empresa na ficha. Só empresas ativas aparecem no site; escolher plano pago registra a contratação com fatura em aberto, trocar de plano cancela a anterior, e no plano grátis a ficha mostra só o básico.",
+      "perguntas": [
+        "como mudar o plano de uma empresa no guia",
+        "como dar cortesia do portal para uma empresa",
+        "por que a empresa não aparece no site",
+        "como achar uma empresa pelo e-mail do cliente",
+        "como mudar o status de uma empresa para ativa",
+        "por que a ficha da empresa no plano grátis está mais curta",
+        "como convidar uma empresa para se cadastrar no guia",
+        "o que acontece com a fatura quando coloco um plano pago na empresa",
+        "o que acontece se eu trocar o plano de uma empresa",
+        "como excluir uma empresa do guia",
+        "como filtrar empresas por categoria",
+        "como ver a página da empresa no portal",
+        "como cadastrar uma empresa no lugar do cliente",
+        "como importar empresas do Google Maps"
+      ],
+      "cobre": [
+        "copiar link de convite para empresas",
+        "enviar convite pelo WhatsApp",
+        "esconder o aviso amarelo",
+        "filtrar empresas por status",
+        "filtrar empresas por categoria",
+        "buscar empresa pelo nome ou e-mail",
+        "navegar entre páginas da lista",
+        "mudar o status da empresa na lista",
+        "editar empresa pelo lápis",
+        "abrir a página da empresa no portal",
+        "excluir empresa",
+        "escolher o plano da empresa na ficha",
+        "dar cortesia do portal com todos os itens",
+        "acessar a contratação pelo link ver em meus clientes",
+        "salvar alterações da empresa"
+      ],
+      "telas": [
+        "Guia Comercial › Listar Empresas",
+        "Guia Comercial › Listar Empresas › Editar (lápis) › Classificação › Plano"
+      ],
+      "nao_cobre": [
+        "ficha completa da empresa campo por campo (próximo vídeo, parte 2)",
+        "importação de empresas do Google Maps (vídeo próprio)",
+        "criação e configuração dos planos (vídeo Meus Planos)",
+        "confirmação de pagamento das faturas no financeiro"
+      ]
+    },
+    {
+      "id": "KvsQI6GqaG4",
+      "titulo": "Área do Cliente > Visão Geral",
+      "resumo": "Vídeo rápido de visão geral da área do cliente do portal: explica a tela Início (cartões de cada área com plano e itens no ar, avisos urgentes, pendências, faixa do plano grátis, cartão de votação) e o menu da esquerda (O que eu publico, Orçamentos, Delivery e Minha conta). Não ensina a usar cada área em detalhe; remete aos vídeos específicos. Algumas áreas só aparecem se o portal oferece ou se o plano inclui.",
+      "perguntas": [
+        "o que aparece na tela início da área do cliente",
+        "onde fica cada coisa na área do cliente",
+        "o que significam os avisos em vermelho no topo",
+        "o que é a etiqueta e a bolinha colorida ao lado do menu",
+        "por que o menu cupons não aparece para mim",
+        "onde vejo os pedidos de orçamento recebidos",
+        "como sair do plano grátis",
+        "onde troco minha senha",
+        "onde mudo a logo e os contatos da empresa",
+        "onde vejo e troco meu plano",
+        "como pedir votos na votação do portal",
+        "onde fica o botão de suporte",
+        "onde vejo os pedidos de delivery",
+        "para que serve cada área do menu O que eu publico"
+      ],
+      "cobre": [
+        "entender os cartões da tela Início",
+        "usar o botão Gerenciar para ir à área",
+        "usar o botão Mudar plano para comparar e trocar planos",
+        "identificar avisos urgentes de delivery e orçamento",
+        "ver pendências como esperando pagamento, em análise e complete seu cadastro",
+        "conhecer as áreas em Você também pode",
+        "localizar o botão Sair do grátis",
+        "ver o cartão de votação e o botão para pedir votos",
+        "conhecer as áreas do menu O que eu publico",
+        "localizar pedidos recebidos de orçamento",
+        "localizar a tela Minha empresa",
+        "localizar Planos e assinaturas",
+        "localizar Segurança para trocar a senha",
+        "assistir ao vídeo curto no topo das telas",
+        "abrir o botão de suporte"
+      ],
+      "telas": [
+        "Início",
+        "O que eu publico › Guia comercial",
+        "O que eu publico › Cupons",
+        "O que eu publico › Agenda de eventos",
+        "O que eu publico › Vagas de emprego",
+        "O que eu publico › Banco de currículos",
+        "O que eu publico › Banners publicitários",
+        "O que eu publico › Ofertas relâmpago",
+        "O que eu publico › Notícias",
+        "O que eu publico › Classificados",
+        "Orçamentos › Pedidos recebidos",
+        "Delivery",
+        "Minha conta › Minha empresa",
+        "Minha conta › Planos e assinaturas",
+        "Minha conta › Segurança"
+      ],
+      "nao_cobre": [
+        "como preencher a ficha da empresa no guia comercial (vídeo próprio)",
+        "como responder pedidos de orçamento ou gerenciar o delivery",
+        "como pagar e contratar planos passo a passo",
+        "como criar cupons, eventos, vagas ou anúncios"
+      ]
+    },
+    {
+      "id": "M1NI024z54U",
+      "titulo": "Sorteios > Configurações",
+      "resumo": "Ensina a criar e gerenciar sorteios no portal: montar o sorteio com capa, prêmio, regras, datas, quantidade de ganhadores e empresa patrocinadora, publicar e divulgar o link, acompanhar participantes e realizar o sorteio ao vivo com roleta, além de registrar a entrega do prêmio. Exige a versão avançado do portal com o módulo ligado em Módulos do portal; depois da primeira inscrição, início das inscrições, quantidade de ganhadores e tipo de roleta não podem mais ser alterados.",
+      "perguntas": [
+        "como criar um sorteio no portal",
+        "como realizar o sorteio ao vivo com a roleta",
+        "como sortear outro ganhador se o primeiro não respondeu",
+        "como marcar que o prêmio foi entregue",
+        "como exportar os participantes do sorteio em CSV ou Excel",
+        "por que não consigo mudar a quantidade de ganhadores do sorteio",
+        "como adiantar o sorteio antes da data marcada",
+        "como escolher a empresa que oferece o prêmio",
+        "como mostrar nomes ou números na roleta",
+        "como divulgar o link do sorteio no WhatsApp",
+        "qual o tamanho da capa do sorteio",
+        "como o visitante participa do sorteio",
+        "como salvar o sorteio como rascunho sem publicar",
+        "por que o menu sorteios não aparece no painel"
+      ],
+      "cobre": [
+        "filtrar sorteios por situação nas abas",
+        "buscar sorteio pelo título",
+        "criar novo sorteio",
+        "enviar capa do sorteio",
+        "preencher título, descrição do prêmio e regras",
+        "adicionar vídeo do YouTube e link da live",
+        "definir datas de inscrição e do sorteio",
+        "definir quantidade de ganhadores",
+        "escolher empresa patrocinadora em oferecido por",
+        "escolher se a roleta mostra nomes ou números",
+        "mostrar contagem de participantes no site",
+        "salvar rascunho ou publicar sorteio",
+        "copiar link do sorteio",
+        "editar e excluir sorteio",
+        "buscar, filtrar e exportar participantes",
+        "realizar sorteio ao vivo em tela cheia",
+        "adiantar sorteio",
+        "chamar ganhador no WhatsApp",
+        "marcar situação da entrega do prêmio",
+        "sortear outro ganhador no lugar de quem não respondeu"
+      ],
+      "telas": [
+        "Sorteios › Sorteios",
+        "Sorteios › Participantes de sorteio",
+        "Sorteios › Novo sorteio",
+        "Sorteios › Realizar sorteio › Sortear ao vivo",
+        "Módulos do portal"
+      ],
+      "nao_cobre": [
+        "como ligar o módulo em Módulos do portal (apenas citado)",
+        "como contratar a versão avançado do portal",
+        "cadastro das empresas parceiras no guia",
+        "como fazer a transmissão da live no YouTube"
+      ]
+    },
+    {
+      "id": "KTG_cdg_2uo",
+      "titulo": "Área do Cliente > Banner Publicitário",
+      "resumo": "Ensina o cliente a contratar um banner publicitário no portal pela Área do Cliente: escolher a página e a posição, o período, enviar a arte (PNG, JPG, GIF até 5 MB ou vídeo MP4 até 8 MB e 30 segundos), definir o link e pagar por Pix ou cartão. Mostra também como acompanhar os status, corrigir um banner reprovado e parar a renovação automática. Depois de pago, todo banner passa pela análise do dono do portal (24 a 48 horas úteis), e alterar a arte, o link ou o nome de um banner publicado tira o banner do ar até nova aprovação.",
+      "perguntas": [
+        "como anunciar um banner no portal",
+        "qual o tamanho da arte do banner",
+        "posso usar vídeo ou GIF no banner",
+        "por que meu banner foi reprovado e como corrigir",
+        "como parar a renovação automática do banner",
+        "por que meu banner ainda não apareceu no site",
+        "quanto tempo demora a aprovação do banner",
+        "como escolher onde meu banner vai aparecer",
+        "como colocar o link do WhatsApp no banner",
+        "como trocar a arte de um banner publicado",
+        "como continuar o pagamento de um banner",
+        "quanto custa anunciar um banner",
+        "como pagar o banner com Pix ou cartão",
+        "como ver meus banners vencidos"
+      ],
+      "cobre": [
+        "abrir Banners publicitários no menu da esquerda",
+        "ver preços dos banners",
+        "criar novo banner",
+        "escolher página e posição do banner",
+        "escolher período do banner",
+        "enviar arte em PNG, JPG, GIF ou MP4",
+        "apagar a arte e enviar de novo",
+        "informar link de destino",
+        "informar nome interno do banner",
+        "pré-visualizar o banner no computador e no celular",
+        "pagar e publicar por Pix ou cartão",
+        "continuar pagamento pendente",
+        "acompanhar o status do banner",
+        "corrigir e reenviar banner reprovado",
+        "filtrar banners por situação",
+        "parar renovação automática"
+      ],
+      "telas": [
+        "Área do Cliente › Banners publicitários",
+        "Área do Cliente › Banners publicitários › Novo banner",
+        "Área do Cliente › Banners publicitários › Meus banners"
+      ],
+      "nao_cobre": [
+        "como o dono do portal aprova ou reprova banners e define as posições à venda",
+        "como criar ou editar a arte do banner em programas de design",
+        "estatísticas de cliques ou visualizações do banner",
+        "cancelamento com reembolso de período já pago"
+      ]
+    },
+    {
+      "id": "XPyjP9eMIuM",
+      "titulo": "Guia Comercial > Listar Empresas (2 de 2): Ficha Completa",
+      "resumo": "Percorre a ficha completa de uma empresa do Guia Comercial, de cima para baixo: importar dados do Google Meu Negócio ou cadastrar manualmente, classificação, localização por CEP, contatos, logo e capa, cardápio simples, reservas e delivery, cupom, botões de ação, comodidades, horários, galeria, acesso do dono e SEO. Ressalvas: categoria e subcategoria são obrigatórias (os orçamentos chegam pela subcategoria), o e-mail da empresa não aparece no site, a senha do dono não fica guardada e o cardápio digital do portal tem prioridade sobre o link ou PDF.",
+      "perguntas": [
+        "como puxar os dados da empresa do Google Meu Negócio",
+        "por que a empresa não recebe pedidos de orçamento",
+        "como criar o login do dono da empresa",
+        "como colocar o botão reservar mesa na página da empresa",
+        "como copiar o horário de funcionamento para todos os dias",
+        "como trazer fotos do Google para a galeria da empresa",
+        "como colocar um cupom de desconto na empresa",
+        "como colocar link do iFood ou cardápio em PDF",
+        "como deixar a empresa em destaque com estrela",
+        "por que o e-mail da empresa não aparece no site",
+        "como mudar o título que aparece no Google",
+        "como redefinir a senha do dono da empresa",
+        "como cadastrar uma empresa nova no guia",
+        "como colocar o link do WhatsApp para orçamento"
+      ],
+      "cobre": [
+        "abrir a ficha de uma empresa ou cadastrar empresa nova",
+        "pegar dados do Google Meu Negócio",
+        "cadastrar empresa manualmente",
+        "preencher nome e descrição",
+        "escolher categoria e subcategoria",
+        "definir status e empresa em destaque",
+        "preencher endereço pelo CEP",
+        "informar telefone, WhatsApp, Instagram, Facebook, e-mail e site",
+        "enviar logo e foto de capa",
+        "colar link de cardápio externo ou enviar PDF",
+        "ativar reservas de mesa com link",
+        "informar delivery em outro lugar",
+        "criar cupom de desconto com código, descrição e validade",
+        "informar links de agendamento e de solicitar orçamento",
+        "informar link de reserva para hotel e pousada",
+        "adicionar comodidades e formas de pagamento",
+        "definir horários de funcionamento e copiar para os outros dias",
+        "adicionar fotos, vídeo do YouTube ou fotos do Google",
+        "criar acesso à área do cliente para o dono",
+        "redefinir senha ou remover acesso do dono",
+        "preencher título e descrição de SEO",
+        "salvar alterações"
+      ],
+      "telas": [
+        "Guia Comercial › Listar Empresas",
+        "Guia Comercial › Cadastrar Empresa"
+      ],
+      "nao_cobre": [
+        "detalhes do campo plano (explicado no vídeo anterior)",
+        "cadastro de pratos do cardápio digital, serviços, equipe, catálogo, quartos e delivery (cada um tem vídeo próprio)",
+        "criação e configuração de categorias e subcategorias",
+        "o que o dono vê no painel do proprietário"
+      ]
+    },
+    {
+      "id": "f7L9Du8LFQ0",
+      "titulo": "Área do Cliente > Classificados",
+      "resumo": "Ensina a anunciar nos classificados do portal pela área do cliente da empresa: completar o cadastro na primeira vez, preencher título, categoria, descrição, condição, preço, fotos e contato, publicar e acompanhar a aprovação (24 a 48 horas úteis, com aviso por e-mail). Mostra também como gerenciar os anúncios (ver, editar, pausar, marcar como vendido, excluir, corrigir e reenviar) e compara o plano grátis (até 3 anúncios no ar, 30 dias, até 3 fotos, sem destaque) com os planos pagos.",
+      "perguntas": [
+        "como criar um anúncio nos classificados",
+        "por que o botão novo anúncio está travado",
+        "quantos anúncios posso ter no plano grátis",
+        "por que meu anúncio está em análise",
+        "como corrigir um anúncio reprovado",
+        "como marcar um anúncio como vendido",
+        "como pausar um anúncio",
+        "quantas fotos posso colocar no anúncio",
+        "como colocar preço a combinar",
+        "como mostrar meu WhatsApp no anúncio",
+        "quanto tempo demora a aprovação do anúncio",
+        "como ganhar o selo anunciante verificado",
+        "como destacar meu anúncio no topo da categoria",
+        "como assinar um plano pago dos classificados"
+      ],
+      "cobre": [
+        "abrir os classificados na área do cliente",
+        "ver o plano atual e os quadros de anúncios no ar, em análise e vendidos",
+        "completar o cadastro com logo e descrição da empresa",
+        "preencher depois o cadastro",
+        "criar novo anúncio",
+        "escolher categoria e subcategoria",
+        "informar cidade e bairro",
+        "escolher a condição do item",
+        "definir preço ou marcar preço a combinar",
+        "marcar aceito negociar ou aceito troca",
+        "adicionar fotos",
+        "informar nome, WhatsApp e e-mail para contato",
+        "mostrar telefone no anúncio",
+        "publicar anúncio",
+        "ver, editar, pausar, marcar como vendido ou excluir anúncio",
+        "ver motivo da reprovação e corrigir e reenviar",
+        "comparar os planos",
+        "assinar um plano pago"
+      ],
+      "telas": [
+        "Classificados › Novo anúncio",
+        "Classificados › Criar meu primeiro anúncio",
+        "Classificados › Sair do grátis",
+        "Classificados › Sair do grátis › Comparar todos os planos"
+      ],
+      "nao_cobre": [
+        "detalhes do pagamento da assinatura (apenas citado 'siga o pagamento')",
+        "valores e limites exatos de cada plano pago",
+        "como responder os interessados no WhatsApp",
+        "como o comprador busca e navega nos classificados do portal"
+      ]
+    },
+    {
+      "id": "ErJlF43Pu4Y",
+      "titulo": "Guia Comercial > Categorias e Subcategorias",
+      "resumo": "Ensina a configurar categorias e subcategorias do guia comercial: criar e editar categoria com nome, ícone, cor e status ativa, escolher se aparece no formulário de orçamento e marcar os recursos das empresas (cardápio, delivery, acomodações). Também mostra gerenciar subcategorias, ligar e desligar o orçamento por linha ou em massa e criar, editar e excluir subcategorias. Desmarcar um recurso só tira o conteúdo do site, sem apagá-lo, e desativar uma categoria tira suas empresas do guia.",
+      "perguntas": [
+        "como ligar cardápio e delivery para uma categoria de restaurante",
+        "como ativar acomodações (quartos) para hotel e pousada",
+        "o que acontece se eu desmarcar um recurso de uma categoria com empresas",
+        "como fazer uma categoria não aparecer no formulário de orçamento",
+        "como marcar ou desmarcar todas as subcategorias no orçamento",
+        "o que significa a bolinha amarela nas subcategorias",
+        "como criar uma categoria no guia comercial",
+        "como escolher o ícone e a cor da categoria",
+        "como desativar uma categoria",
+        "como criar uma subcategoria",
+        "como editar ou excluir uma subcategoria",
+        "por que serviços, equipe e catálogo vêm travados",
+        "por que o cardápio não aparece na página da empresa",
+        "como buscar uma subcategoria"
+      ],
+      "cobre": [
+        "criar categoria",
+        "dar nome à categoria",
+        "buscar e escolher ícone da categoria",
+        "escolher cor da categoria",
+        "ativar ou desativar categoria no site",
+        "marcar ou desmarcar categoria no formulário de orçamento",
+        "ligar cardápio, delivery e acomodações na categoria",
+        "editar categoria",
+        "excluir categoria",
+        "confirmar alteração de recursos com o botão alterar",
+        "confirmar desativação com o botão desativar",
+        "buscar subcategoria",
+        "ligar ou desligar subcategoria no orçamento pela chave",
+        "usar marcar todas, desmarcar todas e marcar as exibidas",
+        "incluir categoria no orçamento pelo aviso amarelo",
+        "criar subcategoria",
+        "editar subcategoria pelo lápis",
+        "excluir subcategoria pela lixeira"
+      ],
+      "telas": [
+        "Guia Comercial › Gerenciar Categorias",
+        "Guia Comercial › Gerenciar Categorias › Nova Categoria",
+        "Guia Comercial › Gerenciar Subcategorias",
+        "Guia Comercial › Gerenciar Subcategorias › Nova Subcategoria"
+      ],
+      "nao_cobre": [
+        "cadastro e edição das empresas (menu Listar empresas não é mostrado)",
+        "cupons de desconto (menu próprio)",
+        "configuração detalhada de cardápio, delivery e quartos (cada recurso tem vídeo próprio)",
+        "limites dos planos, como o plano grátis"
+      ]
+    },
+    {
+      "id": "ycgkdA-k22g",
+      "titulo": "Radar de Preço > Fotos Enviadas",
+      "resumo": "Ensina a moderar as fotos de preços enviadas pelos moradores no Radar de Preços: ampliar e girar fotos, aprovar e ler com inteligência artificial, aprovar estabelecimento novo junto com a foto, corrigir estabelecimento duplicado, recusar fotos e aprovar preços de posto sem foto. Exige a conta do ChatGPT conectada em Configurações Gerais (pode ser gratuita); sem ela a foto aprovada fica com erro. Ao recusar, o morador não é avisado.",
+      "perguntas": [
+        "como aprovar uma foto de preço enviada pelo morador",
+        "como recusar uma foto de preço repetida ou ilegível",
+        "o que fazer quando o morador cadastrou um estabelecimento que já existe",
+        "como girar uma foto que chegou deitada",
+        "por que a leitura da foto deu erro em vermelho",
+        "como aprovar o preço de posto enviado sem foto",
+        "como aprovar foto e estabelecimento novo juntos",
+        "onde vejo as fotos que já foram lidas",
+        "onde ficam as fotos recusadas",
+        "o que significam os preços retidos",
+        "como o morador envia preço pelo site",
+        "o morador é avisado quando recuso a foto",
+        "como conectar o ChatGPT para ler as fotos"
+      ],
+      "cobre": [
+        "ver quadros de fotos aguardando, preços retidos, preços no site e envios na semana",
+        "navegar pelas abas Aguardando, Lidos e Recusados",
+        "ampliar foto para conferir preços",
+        "ver outras fotos do mesmo envio",
+        "girar foto",
+        "ver WhatsApp de quem enviou",
+        "aprovar e ler foto com inteligência artificial",
+        "ver resultado da leitura (lidos, novos, atualizados, retidos)",
+        "aprovar foto e estabelecimento novo",
+        "corrigir estabelecimento duplicado e ajustar preço informado",
+        "recusar foto",
+        "tentar de novo leitura que falhou",
+        "aprovar preços de posto sem foto",
+        "consultar histórico de fotos lidas e recusadas"
+      ],
+      "telas": [
+        "Radar de Preços › Fotos Enviadas",
+        "Configurações Gerais › Entrar com o ChatGPT"
+      ],
+      "nao_cobre": [
+        "conferência dos preços retidos (apenas citados)",
+        "cadastro e edição de estabelecimentos e categorias do radar",
+        "passo a passo detalhado da conexão com o ChatGPT"
+      ]
+    },
+    {
+      "id": "rDvggObdKt8",
+      "titulo": "Banners Publicitários > Lista e Cadastro",
+      "resumo": "Ensina a usar a lista de banners publicitários (filtros por título, página, formato e situação; desativar, editar e excluir) e a cadastrar um banner novo: título, arte em foto, GIF ou vídeo MP4, URL de destino, posição com tamanho ideal em pixels, prévia no computador e celular, dados da venda, cliente atrelado, datas e ordem. Só o outdoor da página inicial recusa arte fora da medida; nas outras posições a medida é recomendação, e banner vencido sai do site sozinho.",
+      "perguntas": [
+        "como cadastrar um banner publicitário no portal",
+        "qual o tamanho ideal da arte do banner",
+        "posso usar vídeo ou GIF animado no banner",
+        "por que meu banner não aparece no site",
+        "como colocar um banner só em uma categoria do guia",
+        "como ver a prévia do banner no celular",
+        "como tirar um banner do ar sem apagar",
+        "como editar um banner já cadastrado",
+        "como filtrar banners por situação ou página",
+        "como mandar o link para o anunciante enviar a própria arte",
+        "quanto tempo cada banner fica na tela",
+        "o que acontece quando o banner vence",
+        "como ligar o banner a um cliente cadastrado",
+        "onde aprovar o banner comprado por uma empresa"
+      ],
+      "cobre": [
+        "abrir a lista de banners publicitários",
+        "copiar o link de cadastro do anunciante ou enviar pelo WhatsApp",
+        "buscar banner por título",
+        "filtrar banners por página, formato e situação",
+        "limpar filtros",
+        "desativar banner",
+        "editar banner",
+        "excluir banner",
+        "criar novo banner",
+        "escolher arte em foto, GIF ou vídeo MP4",
+        "trocar a capa do vídeo",
+        "definir URL de destino",
+        "escolher a posição do banner",
+        "escolher categoria do guia para o banner",
+        "ver prévia no computador e no celular",
+        "preencher dados da venda",
+        "atrelar banner a um cliente",
+        "definir data início, data fim e ordem",
+        "salvar banner"
+      ],
+      "telas": [
+        "Banners Publicitários",
+        "Banners Publicitários › Novo banner",
+        "Banners Publicitários › Editar"
+      ],
+      "nao_cobre": [
+        "colocar o mesmo banner em várias páginas (próximo vídeo da série)",
+        "configurar o outdoor da página inicial (vídeo próprio)",
+        "aprovar banners comprados por empresas em Aprovações e Denúncias",
+        "anunciantes do turismo"
+      ]
+    },
+    {
+      "id": "5GgfnP3k_tk",
+      "titulo": "Notícias (1 de 3): Listar Notícias",
+      "resumo": "Mostra a tela Listar Notícias: buscar por título, filtrar por status, categoria, subcategoria e período, ordenar por data ou visualizações, publicar ou tirar do ar pela chave, editar e excluir notícias, inclusive várias de uma vez. A exclusão não pode ser desfeita, e a seleção em massa vale só para a página atual (20 notícias por página).",
+      "perguntas": [
+        "como excluir várias notícias de uma vez",
+        "como apagar notícias importadas que não quero no portal",
+        "como tirar uma notícia do ar sem abrir a matéria",
+        "como filtrar notícias por categoria, status ou período",
+        "como ordenar as notícias por visualizações ou data",
+        "o que significa notícia agendada",
+        "como limpar os filtros da lista de notícias",
+        "como buscar uma notícia pelo título",
+        "como editar uma notícia já publicada",
+        "o que significa a estrela na lista de notícias",
+        "por que a seleção não pegou as notícias das outras páginas",
+        "dá para recuperar uma notícia excluída",
+        "como pedir para a IA escrever uma notícia",
+        "como cadastrar uma notícia nova"
+      ],
+      "cobre": [
+        "abrir a lista de notícias",
+        "buscar notícia por título",
+        "ver quantos registros a lista tem",
+        "filtrar por status",
+        "filtrar por categoria e subcategoria digitando o nome",
+        "filtrar por período de publicação",
+        "limpar filtros",
+        "ordenar por data ou views e inverter a ordem",
+        "identificar notícia em destaque pela estrela",
+        "publicar ou tirar notícia do ar pela chave",
+        "abrir notícia para editar pelo lápis ou clicando na linha",
+        "excluir uma notícia com confirmação",
+        "selecionar várias notícias ou a página inteira",
+        "excluir selecionadas",
+        "navegar pela paginação"
+      ],
+      "telas": [
+        "Notícias › Listar Notícias"
+      ],
+      "nao_cobre": [
+        "cadastrar e preencher uma notícia completa (próximo vídeo da série)",
+        "usar o Criar com IA para gerar matérias (botão apenas citado)",
+        "gerenciar categorias, subcategorias, autores e jornalistas",
+        "configurar redes sociais das notícias"
+      ]
+    },
+    {
+      "id": "byLIFX_KEJY",
+      "titulo": "Notícias (2 de 3): Cadastrar Notícia",
+      "resumo": "Ensina a cadastrar uma notícia escrita à mão: título, subtítulo, título curto, chamada, texto com formatação, imagem no meio do texto, vídeo de YouTube, TikTok, Instagram ou Facebook, tags, fonte, categoria, status, agendamento, destaque, foto de capa com ponto de recorte e SEO. Vídeo do Facebook só aparece se for público; mudar o endereço da página ao editar quebra links já compartilhados; o portal guarda o texto sozinho e oferece restaurar se a aba fechar.",
+      "perguntas": [
+        "como colocar vídeo do YouTube ou TikTok dentro da notícia",
+        "como agendar uma notícia para publicar depois",
+        "como colocar a notícia em destaque na página inicial",
+        "por que o vídeo do Facebook não aparece na notícia",
+        "como marcar o ponto da foto de capa que aparece nos recortes",
+        "como recuperar o texto da notícia se a aba fechou sem salvar",
+        "como cadastrar uma notícia",
+        "o que é título curto e chamada da matéria",
+        "como colocar uma foto no meio do texto da notícia",
+        "como preencher título SEO e descrição SEO para o Google",
+        "como criar uma categoria nova sem sair da tela da notícia",
+        "como deixar a notícia como rascunho",
+        "posso mudar o endereço da página da notícia",
+        "como escrever notícia com IA"
+      ],
+      "cobre": [
+        "abrir a tela de cadastrar notícia",
+        "preencher título, subtítulo, título curto e chamada da matéria",
+        "formatar o texto com itálico, citação, listas, cores, marca texto e link",
+        "inserir imagem no meio do texto",
+        "inserir vídeo de YouTube, TikTok, Instagram ou Facebook pelo botão de vídeo",
+        "colar link sozinho numa linha para virar vídeo",
+        "adicionar tags",
+        "informar a fonte da matéria",
+        "escolher categoria e subcategoria",
+        "criar nova categoria na própria tela",
+        "escolher status rascunho, publicado ou arquivado",
+        "agendar notícia com dia e hora",
+        "ligar destaque na janela principal",
+        "enviar foto de capa e marcar ponto de recorte",
+        "preencher legenda e créditos da foto",
+        "preencher título SEO e descrição SEO",
+        "salvar a notícia clicando em adicionar",
+        "editar endereço da página",
+        "restaurar texto guardado automaticamente",
+        "ver a notícia no site"
+      ],
+      "telas": [
+        "Notícias › Cadastrar notícia",
+        "Notícias › Notícias com IA"
+      ],
+      "nao_cobre": [
+        "escrever notícia usando IA (vídeo próprio)",
+        "gerenciar categorias e assinatura do autor (próximo vídeo)",
+        "excluir notícias",
+        "configurar a página inicial do portal"
+      ]
+    },
+    {
+      "id": "lfAey02e_3k",
+      "titulo": "Notícias (3 de 3): Categorias e Autor",
+      "resumo": "Ensina a organizar as editorias do portal de notícias em categorias e subcategorias (criar, escolher cor, ativar/desativar, editar, excluir e mudar subcategoria de categoria) e a configurar a assinatura do portal na tela Autor, com foto, nome, cargo, bio e redes sociais. Atenção: excluir uma categoria apaga junto as subcategorias e deixa as notícias sem categoria; a assinatura do portal vale para notícias próprias e importadas, enquanto jornalistas preenchem a própria assinatura na área deles.",
+      "perguntas": [
+        "como criar uma categoria de notícias",
+        "como criar uma subcategoria dentro de uma categoria",
+        "como mudar a cor de uma categoria de notícia",
+        "como tirar uma categoria do menu do site",
+        "o que acontece com as notícias se eu excluir uma categoria",
+        "como mudar uma subcategoria para outra categoria",
+        "como colocar a assinatura do autor nas notícias",
+        "como colocar foto e bio do autor no portal",
+        "como colocar Instagram e WhatsApp na assinatura do autor",
+        "por que as subcategorias não aparecem quando abro a tela",
+        "onde a assinatura do autor aparece no site",
+        "como o jornalista coloca a própria assinatura",
+        "como editar ou excluir uma subcategoria",
+        "onde escolher a subcategoria ao cadastrar a notícia"
+      ],
+      "cobre": [
+        "ver quantas categorias e subcategorias o portal tem",
+        "criar categoria",
+        "escolher cor da categoria pelas bolinhas ou pelo seletor",
+        "ativar e desativar categoria pela etiqueta ativo",
+        "editar nome e cor da categoria",
+        "excluir categoria",
+        "abrir o cartão da categoria pela setinha",
+        "criar subcategoria",
+        "ativar e desativar subcategoria",
+        "editar subcategoria",
+        "mudar a categoria de uma subcategoria",
+        "excluir subcategoria",
+        "enviar foto do autor",
+        "preencher nome, cargo e bio do autor",
+        "preencher site, Instagram, Facebook, LinkedIn, WhatsApp e e-mail público do autor",
+        "salvar a assinatura do portal"
+      ],
+      "telas": [
+        "Notícia › Categorias e Subcategorias",
+        "Autor"
+      ],
+      "nao_cobre": [
+        "cadastro e publicação de notícias (outros vídeos da série Notícias)",
+        "importação automática de notícias",
+        "como o jornalista preenche a assinatura na área dele (apenas citado)",
+        "cadastro e gestão de jornalistas"
+      ]
+    },
+    {
+      "id": "ScWVALatALE",
+      "titulo": "Painel Admin > Visão Geral",
+      "resumo": "Apresenta o painel do administrador do portal: a tela inicial com o tráfego do portal (filtro de período, relatório PDF, gráficos, termos mais buscados), os atalhos de administração, as pendências em \"Precisa da sua atenção\" e a organização do menu lateral por grupos. Também mostra como usar o suporte com IA (nova conversa, \"Me mostra na tela\", anexar print, abrir chamado). É uma visão geral: cada seção é detalhada em vídeos próprios, e itens desligados em Módulos do portal somem do menu.",
+      "perguntas": [
+        "o que significa a etiqueta nenhum resultado nos termos mais buscados",
+        "como baixar o relatório PDF de acessos do portal",
+        "onde vejo as pendências como faturas vencidas e denúncias",
+        "como ver quantas pessoas visitaram o portal",
+        "como mudar o período do tráfego do portal para 30 dias ou personalizado",
+        "por que um item sumiu do menu lateral",
+        "como usar o suporte com inteligência artificial do painel",
+        "como pedir para a IA me mostrar na tela onde clicar",
+        "como mandar um print da tela para o suporte",
+        "como abrir um chamado com a equipe de suporte",
+        "como ver o site como o visitante vê",
+        "onde ficam as configurações do portal",
+        "como sugerir uma função nova para o portal",
+        "como sair do painel"
+      ],
+      "cobre": [
+        "abrir o site pelo botão Ver portal",
+        "escolher o período do tráfego do portal (7 dias, 30 dias, este mês ou personalizado)",
+        "baixar relatório PDF do tráfego",
+        "interpretar os quadros de acessos, visitantes, tempo médio e páginas por visitante",
+        "consultar o gráfico de acessos por dia e os acessos por seção",
+        "consultar os termos mais buscados e identificar os sem resultado",
+        "usar os atalhos para cadastrar notícia, empresa, vaga, anúncio, evento ou ponto turístico",
+        "abrir listas clicando nos quadros do que está no ar",
+        "resolver pendências pelos botões de Precisa da sua atenção",
+        "localizar as seções nos grupos do menu lateral",
+        "enviar sugestões de funções",
+        "sair do painel",
+        "iniciar nova conversa com o suporte de IA",
+        "usar o botão Me mostra na tela",
+        "anexar print da tela pelo botão de imagem",
+        "abrir chamado e acompanhar pela área do cliente"
+      ],
+      "telas": [
+        "Painel",
+        "Menu lateral › Meus links",
+        "Menu lateral › Aprovações e denúncias",
+        "Conteúdo › Ofertas relâmpago",
+        "Comercial › Meus clientes",
+        "Comercial › Financeiro",
+        "Comercial › Contratos",
+        "Comercial › Meus planos",
+        "Comercial › Parceiros",
+        "Sistema › Notificações push",
+        "Sistema › Assistente de IA",
+        "Sistema › Aplicativos conectados",
+        "Sistema › Configurações › Configurações gerais",
+        "Sistema › Configurações › Layout",
+        "Sistema › Configurações › Cobrança",
+        "Sistema › Configurações › Módulos do portal"
+      ],
+      "nao_cobre": [
+        "cadastrar e editar notícias, empresas, vagas ou eventos em detalhe (vídeos de cada seção)",
+        "ligar e desligar módulos do portal passo a passo",
+        "configurar planos, cobrança e financeiro dos clientes",
+        "aprovar empresas e tratar denúncias em detalhe"
+      ]
+    },
+    {
+      "id": "S51tUtuKiBs",
+      "titulo": "Vagas de Emprego > Banco de Currículos",
+      "resumo": "Mostra como os currículos chegam ao banco (a pessoa monta o currículo grátis no portal e se cadastra no banco de talentos) e como o administrador cuida deles no painel em Vagas de Emprego › Banco de Currículos: filtrar, abrir, chamar no WhatsApp, baixar PDF, exportar Excel, remover currículo, tratar denúncias, bloquear empresas, ver quem viu e buscas sem resultado. O menu só aparece com o módulo Monte seu Currículo ligado; remover currículo pede confirmação e avisa a pessoa por e-mail.",
+      "perguntas": [
+        "como ver os currículos do banco de talentos no painel",
+        "como remover um currículo do banco de currículos",
+        "como bloquear uma empresa que foi denunciada",
+        "como saber qual empresa viu ou baixou um currículo",
+        "como ver o que as empresas buscaram e não encontraram no banco",
+        "como exportar o banco de currículos para Excel",
+        "como filtrar currículos por cargo, cidade ou habilidade",
+        "como chamar um candidato no WhatsApp pelo painel",
+        "como baixar o PDF de um currículo",
+        "como desbloquear uma empresa bloqueada",
+        "por que o banco de currículos não aparece no meu painel",
+        "como a pessoa cadastra o currículo no banco de talentos pelo portal",
+        "quanto tempo o currículo fica no banco",
+        "como a empresa consulta os currículos pela área dela"
+      ],
+      "cobre": [
+        "entender como a pessoa monta o currículo e se cadastra no banco de talentos pelo portal",
+        "ver o total de currículos e os quadros de indicadores",
+        "exportar a lista de currículos em Excel",
+        "filtrar currículos por nome, cargo, cidade, escolaridade, competências, idiomas, experiência, contratação, modelo, disponibilidade e salário",
+        "limpar filtros",
+        "ordenar por mais recentes, mais relevantes ou nome",
+        "abrir o currículo completo",
+        "chamar o candidato no WhatsApp ou mandar e-mail",
+        "baixar o PDF do currículo",
+        "remover currículo do banco",
+        "arquivar denúncia",
+        "bloquear empresa",
+        "desbloquear empresa",
+        "ver quem viu cada currículo com dia e hora",
+        "ver buscas sem resultado dos últimos 30 dias"
+      ],
+      "telas": [
+        "Vagas de Emprego › Banco de Currículos",
+        "Vagas de Emprego › Banco de Currículos › Currículos",
+        "Vagas de Emprego › Banco de Currículos › Denúncias",
+        "Vagas de Emprego › Banco de Currículos › Quem viu",
+        "Vagas de Emprego › Banco de Currículos › Buscas sem resultado"
+      ],
+      "nao_cobre": [
+        "como a empresa consulta o banco pela área dela (há vídeo próprio)",
+        "ligar o módulo Monte seu Currículo",
+        "criar e configurar planos de vagas que incluem o banco",
+        "cadastrar e publicar vagas de emprego"
+      ]
+    },
+    {
+      "id": "fL4Hwe1ayeg",
+      "titulo": "Guia Comercial > Gerenciar Cardápio",
+      "resumo": "Ensina a montar o cardápio digital de uma empresa do guia comercial pelo painel: ligar ou desligar os botões Fazer meu pedido e Chamar no WhatsApp, escolher aparência clara ou escura, gerar o QR code em vários tamanhos de placa e criar seções e pratos com foto, preço, preço promocional e tags. Só aparece para empresas cuja categoria tem a opção cardápio marcada e não aparece no plano grátis; com pratos cadastrados, o cardápio digital substitui o cardápio simples (link ou PDF).",
+      "perguntas": [
+        "como montar o cardápio digital de um restaurante",
+        "como gerar o QR code do cardápio para colocar na mesa",
+        "como adicionar um prato com foto e preço no cardápio",
+        "como colocar preço promocional em um prato",
+        "como tirar o botão de pedido do cardápio",
+        "por que o cardápio não aparece para a empresa",
+        "como criar uma seção no cardápio",
+        "como mudar a ordem das seções do cardápio",
+        "como deixar o cardápio escuro",
+        "como tirar um prato do ar sem apagar",
+        "como colocar selo de mais pedido ou novidade no prato",
+        "como recortar a foto do prato",
+        "como mandar o link do cardápio no WhatsApp",
+        "como criar o cardápio com IA"
+      ],
+      "cobre": [
+        "abrir o cardápio da empresa pela ficha",
+        "ligar ou desligar o botão Fazer meu pedido",
+        "ligar ou desligar o botão Chamar no WhatsApp",
+        "escolher aparência clara ou escura",
+        "escolher o tamanho da placa do QR code",
+        "gerar QR code para imprimir",
+        "baixar imagem do QR code",
+        "copiar link do cardápio",
+        "criar seção",
+        "publicar ou despublicar seção",
+        "mudar a ordem das seções",
+        "renomear seção",
+        "excluir seção com seus pratos",
+        "adicionar prato",
+        "enviar e recortar foto do prato",
+        "preencher nome, descrição e preço do prato",
+        "definir preço promocional",
+        "marcar tags do prato",
+        "salvar prato",
+        "editar, despublicar ou excluir prato",
+        "ver o cardápio no site"
+      ],
+      "telas": [
+        "Guia Comercial › Listar empresas › empresa › Conteúdo da ficha › Cardápio › Gerenciar",
+        "Guia Comercial › Gerenciar Categorias"
+      ],
+      "nao_cobre": [
+        "criar o cardápio com IA e conectar o ChatGPT (vídeo próprio)",
+        "configurar o delivery da loja e receber pedidos",
+        "montagem do cardápio pela área da própria empresa (vídeo para empresas)",
+        "marcar a opção cardápio na categoria (vídeo Categorias e Subcategorias)"
+      ]
+    },
+    {
+      "id": "lHng_RFlgVM",
+      "titulo": "Guia Comercial > Cardápio com IA",
+      "resumo": "Ensina a montar o cardápio digital de uma empresa do guia com IA: enviar até cinco fotos, prints ou PDFs do cardápio, resolver os itens em dúvida (preço não encontrado, confira o preço/texto), associar fotos aos pratos, editar itens e publicar, adicionando ao cardápio existente ou substituindo tudo. Exige a conta do ChatGPT conectada (pode ser gratuita) e só funciona para empresas cuja categoria tem a opção cardápio marcada, fora do plano grátis; pratos sem preço entram despublicados.",
+      "perguntas": [
+        "como criar o cardápio com IA a partir de uma foto",
+        "como mandar o PDF ou print do iFood para a IA ler o cardápio",
+        "o que fazer quando aparece preço não encontrado",
+        "o que significa confira o preço ou confira o texto",
+        "como colocar foto nos pratos do cardápio criado pela IA",
+        "publicar cardápio novo apaga o cardápio antigo?",
+        "por que o prato sem preço não aparece no site",
+        "como publicar um prato que ficou despublicado",
+        "quantas fotos do cardápio posso mandar",
+        "como colocar preço promocional em um prato",
+        "onde fica o QR code do cardápio",
+        "por que o cardápio não aparece para a empresa",
+        "como conectar o ChatGPT"
+      ],
+      "cobre": [
+        "abrir o gerenciar cardápio da empresa",
+        "clicar em criar com IA",
+        "enviar fotos, prints ou PDFs do cardápio (até cinco)",
+        "ler cardápio com IA",
+        "digitar preço não encontrado ou deixar escondido por enquanto",
+        "confirmar preço e texto com está certo",
+        "arrastar fotos encontradas até a linha do prato",
+        "recortar imagem para prato sem foto",
+        "editar nome, descrição, preço, preço promocional e tags do prato",
+        "publicar cardápio adicionando ao que já tem ou substituindo tudo pelo novo",
+        "preencher preço de prato despublicado e salvar prato",
+        "mudar selo de despublicado para publicado",
+        "imprimir o QR code do cardápio"
+      ],
+      "telas": [
+        "Configurações gerais › Entrar com o ChatGPT",
+        "Guia Comercial › Listar empresas › Conteúdo da ficha › Cardápio › Gerenciar",
+        "Gerenciar cardápio › Criar com IA",
+        "Gerenciar cardápio › Ver cardápio"
+      ],
+      "nao_cobre": [
+        "passo a passo de conexão da conta do ChatGPT (apenas citado)",
+        "como marcar a opção cardápio na categoria (vídeo Categorias e Subcategorias)",
+        "montar o cardápio manualmente sem IA",
+        "configurar delivery ou pedidos"
+      ]
+    },
+    {
+      "id": "-U6-I9MVkIU",
+      "titulo": "Guia Comercial > Delivery com IA",
+      "resumo": "Ensina a montar o cardápio de delivery de uma empresa com IA: enviar foto, print ou PDF do cardápio (até cinco partes), resolver os avisos da leitura, encaixar fotos dos pratos, revisar produtos e publicar. Exige a conta do ChatGPT conectada e a categoria da empresa com delivery marcado; a IA não cria grupos de opções (cada tamanho vira um produto separado), só a tag mais pedido vira destaque, e produto sem preço entra como indisponível até ser corrigido.",
+      "perguntas": [
+        "como criar o cardápio do delivery com IA a partir de uma foto",
+        "como enviar o cardápio em várias fotos ou PDF para a IA ler",
+        "o que fazer quando a IA não encontra o preço de um produto",
+        "como colocar as fotos dos pratos que a IA recortou do cardápio",
+        "por que o produto ficou com o selo indisponível depois de publicar",
+        "por que a pizza P e a pizza G viraram produtos separados",
+        "como publicar o cardápio sem apagar os produtos que já existiam",
+        "como corrigir nome, descrição ou preço de um produto antes de publicar",
+        "como marcar um produto como mais pedido para virar destaque",
+        "por que o preço promocional e as tags não aparecem no delivery",
+        "por que o cardápio do delivery não aparece na empresa",
+        "como conectar o ChatGPT para usar a IA",
+        "como montar tamanhos, coberturas e adicionais no delivery"
+      ],
+      "cobre": [
+        "conectar a conta do ChatGPT em configurações gerais",
+        "abrir o cardápio de delivery pela ficha da empresa",
+        "enviar foto, print ou PDF do cardápio em até cinco partes",
+        "ler o cardápio com IA",
+        "digitar preço não encontrado ou deixar escondido por enquanto",
+        "confirmar avisos da leitura clicando em está certo",
+        "arrastar fotos recortadas pela IA até cada produto",
+        "recortar foto para produto sem imagem",
+        "corrigir nome, descrição e preço de um produto",
+        "marcar produto como mais pedido",
+        "publicar cardápio adicionando ao que já tem",
+        "ver o cardápio publicado",
+        "corrigir produto indisponível preenchendo o preço base e marcando disponível"
+      ],
+      "telas": [
+        "Configurações Gerais › Entrar com o ChatGPT",
+        "Guia Comercial › Listar Empresas › Conteúdo da ficha › Cardápio do delivery › Gerenciar",
+        "Cardápio de delivery › Criar com IA",
+        "Cardápio de delivery › Ver cardápio › Editar"
+      ],
+      "nao_cobre": [
+        "criação de grupos de opções (tamanhos, coberturas e adicionais) — há vídeo próprio sobre o cardápio do delivery",
+        "como ativar o delivery na categoria da empresa (vídeo de Categorias e Subcategorias)",
+        "gestão da fila de pedidos da empresa",
+        "como o cliente final faz o pedido (apenas citado)"
+      ]
+    },
+    {
+      "id": "Jorigf6zeMg",
+      "titulo": "Eventos (1 de 3): Cadastrar Evento",
+      "resumo": "Ensina a cadastrar um evento pelo painel em Guia Turístico e Eventos › Eventos: título, datas, horário, local com CEP, categoria, organizador, foto de capa, galeria com fotos e vídeos do YouTube, ingresso, WhatsApp, descrição, programação, destaque e SEO. Exige o módulo Agenda de Eventos liberado no portal; o organizador também pode cadastrar sozinho, e desmarcar Ativo tira o evento do ar na hora.",
+      "perguntas": [
+        "como cadastrar um evento no painel",
+        "como montar a programação do evento com horários e atrações",
+        "como colocar um evento no carrossel de eventos em destaque",
+        "como cadastrar um evento que dura vários dias",
+        "como esconder o WhatsApp do evento no site",
+        "como colocar link de compra de ingresso no evento",
+        "por que o item eventos não aparece no menu",
+        "como adicionar fotos e vídeo do YouTube na galeria do evento",
+        "como colocar foto de capa no evento",
+        "como tirar um evento do ar",
+        "como mudar a ordem dos itens da programação",
+        "como preencher o SEO do evento para aparecer no Google",
+        "como mostrar que a entrada é gratuita",
+        "como escolher o organizador do evento"
+      ],
+      "cobre": [
+        "abrir a lista de eventos",
+        "criar novo evento",
+        "preencher título, data, data de término e horário",
+        "preencher local e CEP para completar o endereço",
+        "escolher cidade e categoria",
+        "escolher organizador",
+        "enviar foto de capa",
+        "adicionar várias fotos na galeria",
+        "adicionar vídeo do YouTube na galeria",
+        "conferir endereço completo para o mapa",
+        "informar preço do ingresso",
+        "colar link de compra de ingresso ou rede social",
+        "informar WhatsApp de contato",
+        "ocultar telefone desmarcando mostrar telefone publicamente",
+        "colar link do vídeo do evento",
+        "escrever a descrição",
+        "adicionar, ordenar, editar e excluir itens da programação",
+        "marcar item da programação como destaque",
+        "marcar evento como destaque",
+        "ativar ou desativar o evento",
+        "preencher título SEO e descrição SEO",
+        "salvar o evento",
+        "ver a página do evento no site"
+      ],
+      "telas": [
+        "Guia Turístico e Eventos › Eventos",
+        "Guia Turístico e Eventos › Eventos › Novo Evento"
+      ],
+      "nao_cobre": [
+        "cadastro e gestão de organizadores (só citado o link Gerenciar)",
+        "como o organizador cadastra o evento sozinho pelo site",
+        "liberação do módulo Agenda de Eventos no portal",
+        "criação de categorias de eventos"
+      ]
+    },
+    {
+      "id": "PexZ9Jt3AzQ",
+      "titulo": "Eventos (2 de 3): Agenda do Painel",
+      "resumo": "Mostra a agenda de eventos do painel (Guia Turístico e Eventos › Eventos): selos de situação (no ar, encerrado, inativo), chave para ligar e desligar, busca e filtros, edição do evento com galeria de fotos e vídeos, troca de capa e exclusão. O organizador cadastra os próprios eventos de graça pelo portal, então o administrador não precisa cadastrá-los. Evento encerrado sai do site sozinho no dia seguinte ao último dia, e a galeria salva na hora, sem precisar clicar em salvar.",
+      "perguntas": [
+        "o que significa evento encerrado ou inativo",
+        "por que o evento sumiu do site depois que passou a data",
+        "como tirar um evento do ar sem excluir",
+        "como mandar o link de cadastro de eventos para o organizador",
+        "como adicionar fotos na galeria de um evento",
+        "como trocar a capa de um evento",
+        "como mudar a ordem das fotos do evento",
+        "para que serve a legenda da foto do evento",
+        "como encontrar um evento pela cidade ou categoria",
+        "como editar um evento",
+        "como excluir um evento",
+        "como saber se o evento está sem foto",
+        "como esconder o aviso amarelo da página de eventos",
+        "preciso cadastrar os eventos eu mesmo"
+      ],
+      "cobre": [
+        "abrir a agenda de eventos no painel",
+        "copiar o link de cadastro para o organizador",
+        "enviar o link de cadastro pelo WhatsApp",
+        "ocultar o aviso amarelo com entendi, não mostrar de novo",
+        "interpretar os selos no ar, encerrado e inativo",
+        "ligar e desligar evento pela chave",
+        "ver a quantidade de itens da galeria",
+        "buscar evento por título",
+        "filtrar eventos por cidade, categoria e status",
+        "limpar filtros",
+        "editar evento",
+        "enviar fotos e vídeos para a galeria",
+        "escrever legenda das fotos",
+        "reordenar fotos com as setas",
+        "remover item da galeria",
+        "trocar ou remover a foto de capa",
+        "salvar o evento",
+        "excluir evento"
+      ],
+      "telas": [
+        "Guia Turístico e Eventos › Eventos",
+        "Guia Turístico e Eventos › Eventos › Editar"
+      ],
+      "nao_cobre": [
+        "gerenciar as abas categorias e organizadores (apenas citadas)",
+        "como o organizador se cadastra e publica eventos pelo portal",
+        "configurar o carrossel eventos em destaque do site (apenas citado)"
+      ]
+    },
+    {
+      "id": "RM8dbA78CVM",
+      "titulo": "Eventos (3 de 3): Categorias e Organizadores",
+      "resumo": "Ensina a organizar a agenda de eventos criando e editando categorias (nome, ícone, cor, status) e cadastrando organizadores (nome, descrição, logo, cor), com a opção de criar um login para o organizador cuidar dos próprios eventos pela área do cliente. Excluir uma categoria deixa os eventos dela sem categoria, e a senha gerada para o organizador só aparece uma vez (também é enviada por e-mail).",
+      "perguntas": [
+        "como criar uma categoria de eventos",
+        "como cadastrar um organizador de eventos",
+        "como criar login para o organizador do evento",
+        "como redefinir a senha do organizador",
+        "como remover o acesso do organizador",
+        "o que acontece com os eventos se eu excluir a categoria",
+        "como mudar o ícone ou a cor de uma categoria de evento",
+        "como colocar o logo do organizador",
+        "onde vejo a senha do organizador depois de criar",
+        "como desativar uma categoria de eventos",
+        "como buscar categorias ou organizadores sem eventos",
+        "onde aparece o organizador no site",
+        "como editar um organizador"
+      ],
+      "cobre": [
+        "criar categoria de eventos",
+        "escolher ícone e cor da categoria",
+        "ativar ou desativar categoria",
+        "editar categoria",
+        "excluir categoria",
+        "buscar e filtrar categorias por nome, status e com ou sem eventos",
+        "cadastrar organizador com nome, descrição, logo e cor",
+        "buscar, filtrar e ordenar organizadores",
+        "criar acesso do proprietário para o organizador",
+        "gerar senha do organizador",
+        "editar organizador",
+        "redefinir senha do organizador",
+        "remover acesso do organizador"
+      ],
+      "telas": [
+        "Guia Turístico e Eventos › Eventos › Categorias",
+        "Guia Turístico e Eventos › Eventos › Organizadores",
+        "Guia Turístico e Eventos › Eventos › Organizadores › Novo Organizador › Acesso do Proprietário"
+      ],
+      "nao_cobre": [
+        "cadastro e edição dos próprios eventos (outras partes da série)",
+        "o que o organizador consegue fazer dentro da área do cliente",
+        "configuração de pontos turísticos do guia"
+      ]
+    },
+    {
+      "id": "JGeFmFYkf6A",
+      "titulo": "Área do Cliente > Banco de Currículos",
+      "resumo": "Ensina a empresa a usar o Banco de Currículos na Área do Cliente: aceitar o termo de uso no primeiro acesso, buscar candidatos com a busca com IA ou com filtros, ver a ficha completa, chamar no WhatsApp, enviar e-mail, baixar PDF, favoritar e denunciar currículos. Só funciona com plano pago de vagas; a busca com IA aparece apenas quando o portal usa inteligência artificial e tem limite de 20 buscas por dia. Os contatos devem ser usados só para contratação, e o portal registra quais currículos cada empresa abre.",
+      "perguntas": [
+        "como usar a busca com IA para achar currículos",
+        "por que não consigo ver os currículos do banco",
+        "como desfazer os filtros que a IA escolheu",
+        "quantas buscas com IA posso fazer por dia",
+        "como chamar um candidato no WhatsApp pelo banco de currículos",
+        "como denunciar um currículo falso ou ofensivo",
+        "como filtrar currículos por cidade, cargo ou salário",
+        "como favoritar um candidato e ver meus favoritos",
+        "como baixar o currículo em PDF",
+        "como ver o telefone e o e-mail do candidato",
+        "o que é o quadro de aceite que aparece na primeira vez",
+        "como saber até quando tenho acesso ao banco de currículos",
+        "como limpar os filtros da busca",
+        "como contratar um plano de vagas"
+      ],
+      "cobre": [
+        "acessar o banco de currículos pelo menu",
+        "aceitar o termo de uso dos dados no primeiro acesso",
+        "ver por qual plano e até quando tem acesso",
+        "buscar candidatos com a busca com IA",
+        "desfazer os filtros escolhidos pela IA",
+        "acompanhar o contador de buscas com IA restantes",
+        "filtrar por nome, cargo, cidade, escolaridade, competências e idiomas",
+        "filtrar por experiência, contratação, modelo, disponibilidade e salário",
+        "remover filtros ou limpar filtros",
+        "mudar a ordem em ordenar por",
+        "favoritar candidato pela estrela",
+        "baixar currículo em PDF",
+        "abrir a ficha completa em ver perfil",
+        "chamar candidato no WhatsApp",
+        "enviar e-mail ao candidato",
+        "denunciar currículo",
+        "voltar para o banco",
+        "ver a lista de favoritos"
+      ],
+      "telas": [
+        "Área do Cliente › Banco de Currículos",
+        "Banco de Currículos › Pesquisar",
+        "Banco de Currículos › Favoritos",
+        "Banco de Currículos › Ver perfil"
+      ],
+      "nao_cobre": [
+        "contratação e escolha dos planos de vagas (só aparece o botão ver planos de vagas)",
+        "publicação e gestão de vagas de emprego",
+        "como o candidato cadastra o próprio currículo",
+        "candidaturas recebidas nas vagas da empresa"
+      ]
+    },
+    {
+      "id": "zeSCcdUeypM",
+      "titulo": "Área do Cliente > Cardápio com IA",
+      "resumo": "Ensina a montar o cardápio do restaurante no portal usando IA: enviar até cinco fotos, prints ou PDFs do cardápio, conferir o que a IA leu (preços faltando, itens a confirmar), associar fotos aos pratos, editar itens e publicar. A opção só aparece se a categoria da empresa tem cardápio e o plano do Guia inclui as páginas da empresa; a IA só copia o que está escrito, sem inventar.",
+      "perguntas": [
+        "como criar o cardápio com IA",
+        "como mandar foto do cardápio para a IA ler",
+        "quantas fotos ou PDFs posso enviar para o cardápio com IA",
+        "o que fazer quando a IA não achou o preço de um prato",
+        "como colocar as fotos dos pratos que a IA recortou",
+        "como publicar o cardápio feito com IA sem apagar o que já tenho",
+        "posso usar print do iFood para montar o cardápio",
+        "como esconder um prato sem preço",
+        "como colocar preço promocional em um prato",
+        "como marcar um prato como mais pedido",
+        "como imprimir o QR code do cardápio",
+        "por que não aparece a opção de cardápio na minha conta",
+        "como editar um prato do cardápio depois de publicado"
+      ],
+      "cobre": [
+        "acessar o gerenciamento do cardápio",
+        "enviar foto, print ou PDF do cardápio",
+        "adicionar até cinco partes do cardápio",
+        "ler o cardápio com IA",
+        "digitar preço que faltou",
+        "marcar prato sem preço para ficar escondido",
+        "confirmar itens com o botão está certo",
+        "arrastar fotos encontradas até o prato",
+        "enviar e recortar foto de um prato",
+        "editar nome, descrição e preço do prato",
+        "colocar preço promocional",
+        "marcar tags como mais pedido",
+        "publicar cardápio somando ao que já existe",
+        "ver o cardápio publicado",
+        "imprimir QR code do cardápio"
+      ],
+      "telas": [
+        "Guia Comercial › Páginas da sua empresa › Cardápio › Gerenciar",
+        "Cardápio › Criar com IA"
+      ],
+      "nao_cobre": [
+        "como liberar cardápio na categoria da empresa (configuração de categorias)",
+        "contratar ou mudar o plano do Guia",
+        "configurar delivery e pedidos online",
+        "criar o cardápio manualmente prato por prato"
+      ]
+    },
+    {
+      "id": "UILeKz7VCpw",
+      "titulo": "Área do Cliente > Delivery com IA",
+      "resumo": "Ensina a montar o cardápio da loja de delivery com IA: enviar foto, print ou PDF do cardápio (até cinco partes), conferir preços, associar fotos aos pratos, publicar e depois completar cada produto, além de configurar WhatsApp dos pedidos, taxa, pedido mínimo, pagamento e áreas de entrega. O delivery só aparece se a categoria da empresa tiver delivery e o plano do Guia incluir as páginas da empresa; no delivery só a tag mais pedido entra, o preço promocional fica de fora e produto sem preço entra indisponível.",
+      "perguntas": [
+        "como criar o cardápio do delivery com IA a partir de uma foto",
+        "como enviar o PDF do cardápio para a IA ler",
+        "o que fazer quando a IA não encontra o preço de um produto",
+        "por que meu produto do delivery aparece indisponível",
+        "por que o preço promocional não aparece no delivery",
+        "por que os pedidos do delivery não chegam no meu WhatsApp",
+        "como colocar foto nos pratos do delivery",
+        "como adicionar produtos sem apagar o cardápio que já tenho",
+        "como tirar um produto do delivery sem apagar",
+        "como configurar taxa de entrega e pedido mínimo",
+        "como escolher os bairros e cidades que eu entrego",
+        "como ligar ou desligar o recebimento de pedidos pelo delivery",
+        "por que o delivery não aparece na página da minha empresa",
+        "como marcar um produto como mais pedido"
+      ],
+      "cobre": [
+        "acessar a configuração do cardápio do delivery",
+        "ligar a chave receber pedidos pelo delivery do portal",
+        "enviar foto, print ou PDF do cardápio para a IA ler",
+        "conferir e preencher preços faltantes",
+        "arrastar fotos recortadas pela IA até os produtos",
+        "enviar foto de produto por upload",
+        "corrigir nome, descrição e preço do produto",
+        "marcar produto como mais pedido",
+        "publicar cardápio adicionando ao que já tem",
+        "editar produto, escolher seção e marcar destacar no cardápio",
+        "desligar publicado no site para tirar produto do ar",
+        "configurar WhatsApp dos pedidos, taxa de entrega, pedido mínimo, tempo de entrega e formas de pagamento",
+        "escolher cidades e bairros atendidos"
+      ],
+      "telas": [
+        "Guia Comercial › Páginas da sua empresa › Cardápio do delivery › Configurar",
+        "Cardápio do delivery › Cardápio › Criar com IA",
+        "Cardápio do delivery › Entrega e pagamento",
+        "Cardápio do delivery › Onde entrego"
+      ],
+      "nao_cobre": [
+        "como mudar de plano para incluir as páginas da empresa",
+        "como ativar o delivery na categoria da empresa",
+        "como gerenciar e atender a fila de pedidos",
+        "como criar e organizar seções do cardápio"
+      ]
+    },
+    {
+      "id": "9fhOPKbbtHg",
+      "titulo": "Área do Jornalista > Publicar Notícia",
+      "resumo": "Ensina o jornalista convidado a entrar na Área do Jornalista, preencher o perfil de autor (assinatura das notícias) e publicar uma notícia completa: título, chamada, conteúdo com imagens e vídeos, tags, fonte, categoria, status, agendamento, destaque, foto de capa e SEO. Mostra também como filtrar, editar, despublicar ou excluir as próprias notícias e trocar a senha. O acesso (e-mail e senha) é criado pelo portal; o jornalista não se cadastra sozinho.",
+      "perguntas": [
+        "como publicar uma notícia como jornalista",
+        "como preencher meu perfil de autor",
+        "como colocar minha foto e bio na assinatura da notícia",
+        "como inserir vídeo do TikTok ou Instagram na matéria",
+        "como agendar uma notícia para outro dia e hora",
+        "como colocar a notícia em destaque na página inicial",
+        "como salvar a notícia como rascunho",
+        "como escolher o ponto da foto de capa que fica visível",
+        "como preencher o SEO da notícia",
+        "como editar ou despublicar uma notícia que já publiquei",
+        "como encontrar minhas notícias agendadas ou arquivadas",
+        "como trocar minha senha na área do jornalista",
+        "como entrar na área do jornalista",
+        "esqueci minha senha, como recuperar"
+      ],
+      "cobre": [
+        "entrar na conta com e-mail e senha",
+        "recuperar senha pelo código enviado ao e-mail",
+        "preencher perfil de autor com foto, nome, cargo e bio",
+        "adicionar site, Instagram, WhatsApp e e-mail público ao perfil",
+        "salvar perfil",
+        "criar nova notícia",
+        "preencher título, subtítulo, título curto e chamada da matéria",
+        "formatar o conteúdo da matéria",
+        "inserir imagem no meio do texto",
+        "inserir vídeo do YouTube, TikTok, Instagram ou Facebook",
+        "adicionar tags",
+        "informar fonte da matéria",
+        "escolher categoria e subcategoria",
+        "definir status publicado ou rascunho",
+        "agendar notícia",
+        "marcar destaque na janela principal",
+        "enviar foto de capa e escolher o ponto visível",
+        "preencher legenda e créditos da foto",
+        "preencher título e descrição de SEO",
+        "filtrar e buscar notícias",
+        "abrir, editar, despublicar ou excluir notícia",
+        "trocar a senha"
+      ],
+      "telas": [
+        "Notícias › Nova notícia",
+        "Notícias › Minhas notícias",
+        "Autores",
+        "Segurança"
+      ],
+      "nao_cobre": [
+        "como o dono do portal cria o acesso e convida o jornalista",
+        "criação de categorias e subcategorias",
+        "publicação de notícias pelo painel do dono do portal",
+        "aprovação ou moderação de notícias"
+      ]
+    },
+    {
+      "id": "gwjcjbTlhj0",
+      "titulo": "Como usar os seus links",
+      "resumo": "Mostra a tela Meus links do painel, que reúne todos os endereços do portal para copiar, abrir ou gerar QR Code e divulgar no WhatsApp, Instagram ou material impresso. Explica os grupos Site público, Páginas de venda, Acesso dos clientes e Institucional, além da busca por nome.",
+      "perguntas": [
+        "como copiar o endereço do meu portal",
+        "como gerar QR Code de uma página do portal",
+        "onde encontro o link da página de venda de vagas para mandar a uma empresa",
+        "onde fica o link de login da área do cliente",
+        "como achar o link da política de privacidade e termos de uso",
+        "como buscar um link específico do portal",
+        "onde fica o menu Meus links",
+        "qual link mando para quem quer anunciar no portal",
+        "como abrir uma página do portal para conferir",
+        "onde pego o link da página Seja parceiro",
+        "como divulgar o portal no WhatsApp ou na bio do Instagram",
+        "onde fica o link de criar conta para clientes",
+        "como imprimir um QR Code para cartaz ou balcão de loja"
+      ],
+      "cobre": [
+        "acessar Meus links no painel",
+        "copiar o endereço principal do portal",
+        "buscar link pelo nome",
+        "filtrar links por grupo",
+        "copiar link de uma página",
+        "abrir página em nova aba",
+        "gerar QR Code de uma página",
+        "localizar links das páginas de venda",
+        "localizar links de login, criar conta e login do parceiro",
+        "localizar links de política de privacidade, termos de uso e política de cookies"
+      ],
+      "telas": [
+        "Painel › Meus links",
+        "Meus links › Site público",
+        "Meus links › Páginas de venda",
+        "Meus links › Acesso dos clientes",
+        "Meus links › Institucional"
+      ],
+      "nao_cobre": [
+        "editar o conteúdo das páginas do portal",
+        "configurar preços e planos das páginas de venda",
+        "personalizar o visual do QR Code ou criar links novos",
+        "acompanhar acessos e estatísticas dos links"
+      ]
+    },
+    {
+      "id": "DJjiHg7gOug",
+      "titulo": "Criando roteiros",
+      "resumo": "Ensina a criar um roteiro turístico manualmente: abrir a lista de roteiros, clicar em Novo roteiro, enviar foto de capa, preencher título, selo, duração, descrição, ponto de partida e vídeo do YouTube, e montar as paradas com nome, descrição, tempo sugerido, destaque e ordem. O roteiro ativo aparece na página de roteiros do portal; o botão Criar com IA é apenas citado e tem vídeo próprio.",
+      "perguntas": [
+        "como criar um roteiro turístico",
+        "como adicionar paradas em um roteiro",
+        "como mudar a ordem das paradas do roteiro",
+        "como marcar uma parada em destaque",
+        "como colocar o tempo sugerido em cada parada",
+        "como colocar vídeo do YouTube no roteiro",
+        "como colocar foto de capa no roteiro",
+        "o que é o selo do roteiro",
+        "como deixar o roteiro em destaque",
+        "por que meu roteiro não aparece no portal",
+        "onde ficam os roteiros no painel",
+        "como criar roteiro com IA"
+      ],
+      "cobre": [
+        "abrir a lista de roteiros",
+        "ver selo, duração, número de paradas e status dos roteiros",
+        "criar novo roteiro",
+        "enviar foto de capa",
+        "preencher título, selo, duração, descrição e ponto de partida",
+        "colar vídeo do YouTube",
+        "adicionar parada com nome, descrição e tempo sugerido",
+        "marcar parada em destaque",
+        "mudar a ordem das paradas com as setas",
+        "marcar roteiro em destaque",
+        "deixar roteiro ativo e salvar"
+      ],
+      "telas": [
+        "Guia Turístico e Eventos › Roteiros",
+        "Guia Turístico e Eventos › Roteiros › Novo roteiro"
+      ],
+      "nao_cobre": [
+        "criar roteiro automaticamente com o botão Criar com IA (vídeo próprio)",
+        "editar ou excluir roteiros existentes",
+        "cadastro de atrativos turísticos e eventos"
+      ]
+    },
+    {
+      "id": "p0kXaJQ--zs",
+      "titulo": "Automação das redes sociais",
+      "resumo": "Ensina a conectar WhatsApp, Instagram e Facebook ao portal para postar notícias, artigos e vagas automaticamente: conectar o WhatsApp por QR code e escolher grupos com filtros de origem e assunto, conectar Instagram (conta profissional) e página do Facebook pela janela da Meta e ligar a postagem automática. Ressalvas: exige ChatGPT conectado (a IA escreve as legendas), o filtro por assunto vale só para grupos de WhatsApp, há limites de 15 envios por dia por grupo e tipo e 30 posts por dia por rede, e só sai o que for publicado depois de ligar.",
+      "perguntas": [
+        "como conectar o WhatsApp para postar notícias nos grupos",
+        "por que o grupo do WhatsApp aparece apagado com cadeado",
+        "como escolher quais notícias vão para cada grupo do WhatsApp",
+        "como conectar o Instagram ao portal",
+        "como conectar a página do Facebook ao portal",
+        "como ligar a postagem automática nas redes sociais",
+        "por que o grupo está recebendo notícias demais",
+        "quantas notícias por dia o grupo do WhatsApp recebe",
+        "como transformar meu Instagram em conta profissional",
+        "por que as notícias antigas não foram postadas",
+        "por que aparece não está postando no cartão",
+        "como trocar o número do WhatsApp ou a conta do Instagram",
+        "como postar no Instagram só as matérias que eu escolher",
+        "como conectar o ChatGPT"
+      ],
+      "cobre": [
+        "conectar WhatsApp pelo QR code",
+        "gerar novo QR code",
+        "criar grupo de notícias no WhatsApp",
+        "filtrar grupo por origem (manuais, IA, RSS)",
+        "filtrar grupo por categorias e subcategorias",
+        "adicionar grupos nas colunas notícias, artigos e vagas",
+        "filtrar artigos por especialistas",
+        "escolher todas as vagas ou só vagas pagas",
+        "editar filtro do grupo pelo lápis",
+        "remover grupo pela lixeira",
+        "desconectar e trocar número do WhatsApp",
+        "transformar Instagram em conta profissional",
+        "conectar Instagram pela janela da Meta",
+        "escolher portfólio empresarial e conta do Instagram",
+        "conectar página do Facebook",
+        "ligar a chave de postagem automática",
+        "marcar Instagram feed, Instagram story, Facebook post e WhatsApp grupo",
+        "postar matéria manualmente com o botão postar",
+        "trocar conta do Instagram ou trocar página do Facebook",
+        "desconectar redes e reconectar após falha"
+      ],
+      "telas": [
+        "Notícias › Redes sociais",
+        "Vagas de emprego › Redes sociais",
+        "Especialistas › Redes sociais",
+        "Configurações gerais › Entrar com o ChatGPT"
+      ],
+      "nao_cobre": [
+        "conectar a conta do ChatGPT em detalhe (apenas mencionado)",
+        "criar portfólio empresarial na Meta passo a passo",
+        "criar e publicar notícias ou importar RSS",
+        "personalizar o texto ou as hashtags das legendas"
+      ]
+    },
+    {
+      "id": "iOWrkDHrW-w",
+      "titulo": "Seus álbuns e o seu perfil público",
+      "resumo": "Ensina o fotógrafo a gerenciar seus álbuns em Meus Álbuns (entender as situações do cartão, editar, trocar capa, adicionar e excluir fotos, ocultar e mostrar, pegar link e QR code), completar o perfil público com fotos, minibio e redes, e acompanhar visualizações e downloads em Desempenho. Ressalvas: excluir foto não pode ser desfeito; incluir ou alterar patrocinador em álbum publicado tira o álbum do ar e o manda de volta para revisão (exceto para quem publica direto); álbum ocultado pelo portal só o dono do portal pode mostrar de novo.",
+      "perguntas": [
+        "o que significa rascunho, processando, aguardando revisão, recusado e oculto no meu álbum",
+        "como adicionar mais fotos em um álbum já publicado",
+        "por que meu álbum saiu do ar depois que mudei o patrocinador",
+        "como tirar meu álbum do ar sem apagar as fotos",
+        "por que aparece ocultado pelo portal no meu álbum",
+        "como ver quantas pessoas baixaram as fotos do meu álbum",
+        "como trocar a capa de um álbum",
+        "como excluir uma foto do álbum",
+        "como editar um álbum que já criei",
+        "como pegar o link e o QR code do álbum",
+        "como colocar minha foto e minhas redes sociais no perfil público",
+        "como divulgar meu perfil como portfólio",
+        "por que meu álbum foi recusado",
+        "como achar um álbum quando tenho muitos"
+      ],
+      "cobre": [
+        "entender as situações dos álbuns nos cartões",
+        "continuar um álbum em rascunho",
+        "buscar álbum pelo nome ou filtrar por situação",
+        "editar um álbum indo direto na etapa desejada",
+        "trocar a capa com o botão usar como capa ou enviar outra imagem",
+        "adicionar mais fotos ao álbum",
+        "excluir foto do álbum",
+        "salvar alterações do álbum",
+        "ver o álbum no site",
+        "obter link, QR code e cartaz para imprimir",
+        "ocultar e mostrar álbum",
+        "adicionar e recortar foto de perfil",
+        "escolher foto de capa do perfil",
+        "preencher cargo e minibio",
+        "preencher redes e contato",
+        "salvar perfil e ver no site",
+        "copiar o endereço do perfil",
+        "consultar visualizações, ações de download e fotos baixadas",
+        "ver desempenho por dia, por álbum e fotos mais baixadas"
+      ],
+      "telas": [
+        "Meus Álbuns",
+        "Meus Álbuns › Editar › Fotos e capa",
+        "Meus Álbuns › Link QR",
+        "Meu Perfil Público",
+        "Meu Perfil Público › Link e QR code",
+        "Desempenho"
+      ],
+      "nao_cobre": [
+        "criar um álbum novo do zero (vídeo 1 de 2 da Área do Fotógrafo)",
+        "como o dono do portal revisa, recusa ou oculta álbuns",
+        "como tratar pedidos de remoção de foto (quem decide é o dono do portal)",
+        "como cadastrar patrocinadores"
+      ]
+    },
+    {
+      "id": "wIkjDLx2T4w",
+      "titulo": "Informações Úteis",
+      "resumo": "Ensina a montar a página Informações úteis do portal: ligar ou desligar o impostômetro e os blocos automáticos (tempo, cotações, horóscopo, Brasileirão), mudar a ordem dos blocos e cadastrar telefones úteis e linhas de ônibus, com busca por IA ou à mão. A busca com IA exige a conta do ChatGPT conectada; confira a fonte de cada telefone antes de adicionar, e se a IA não achar horários dá para colar o link da página de horários ou cadastrar a linha à mão.",
+      "perguntas": [
+        "como buscar telefones úteis da cidade com IA",
+        "como buscar linhas de ônibus e horários com IA",
+        "por que a linha de ônibus veio sem horário",
+        "como adicionar uma empresa de ônibus que a IA não achou",
+        "como mudar a ordem dos blocos da página informações úteis",
+        "como desligar o impostômetro",
+        "como cadastrar um telefone útil à mão",
+        "como cadastrar uma linha de ônibus à mão",
+        "como tirar a previsão do tempo ou o horóscopo do site",
+        "como editar ou excluir um telefone útil",
+        "como esconder um telefone do site sem apagar",
+        "por que um telefone aparece apagado na busca da IA",
+        "o que é o impostômetro",
+        "como conectar o ChatGPT para usar a busca com IA"
+      ],
+      "cobre": [
+        "ligar ou desligar o impostômetro",
+        "ligar ou desligar blocos da página no site",
+        "reordenar blocos arrastando ou com as setas",
+        "abrir a lista pelo botão Gerenciar",
+        "buscar telefones com IA escolhendo a cidade",
+        "conferir endereço e fonte dos telefones encontrados",
+        "desmarcar telefones indesejados e adicionar os selecionados",
+        "cadastrar telefone à mão com órgão, número, endereço e horário",
+        "ativar ou desativar telefone pela chave de status",
+        "editar e excluir telefone",
+        "buscar linhas e horários de ônibus com IA",
+        "colar link da página de horários e usar Ler este link",
+        "adicionar empresa de ônibus faltante pelo link",
+        "selecionar e adicionar linhas de ônibus",
+        "cadastrar linha de ônibus à mão com número, nome, itinerário e horários",
+        "ver como a página aparece no site"
+      ],
+      "telas": [
+        "Informações úteis › Blocos da página",
+        "Informações úteis › Telefones",
+        "Informações úteis › Telefones › Buscar com IA",
+        "Informações úteis › Telefones › Cadastrar telefone",
+        "Informações úteis › Linhas de ônibus",
+        "Informações úteis › Linhas de ônibus › Buscar com IA",
+        "Informações úteis › Linhas de ônibus › Cadastrar linha"
+      ],
+      "nao_cobre": [
+        "como conectar a conta do ChatGPT (apenas citado como requisito)",
+        "configurar a fonte de dados dos blocos automáticos (tempo, cotações, horóscopo, futebol)",
+        "colocar a página Informações úteis no menu do site",
+        "editar ou excluir linhas de ônibus já cadastradas"
+      ]
+    },
+    {
+      "id": "xsojCOTj2mY",
+      "titulo": "Postar e acompanhar nas redes sociais",
+      "resumo": "Ensina a postar matérias do portal nas redes sociais: escolher o estilo do card, ligar a postagem automática e marcar onde postar, acompanhar o status de cada rede na lista de publicados, postar uma matéria na hora, postar várias de uma vez (até 20 por vez, até 30 posts por rede por dia) e reagendar envios que falharam. A postagem automática exige a IA conectada e só vale para o que for publicado depois de ligar a chave. Vagas saem sozinhas só nos grupos de WhatsApp, e cada grupo recebe no máximo 15 itens por dia.",
+      "perguntas": [
+        "como ligar a postagem automática nas redes sociais",
+        "como postar uma notícia antiga no Instagram e no Facebook",
+        "como postar várias notícias de uma vez",
+        "como trocar o modelo do card do post",
+        "o que significa não enviado na etiqueta da rede e como reenviar",
+        "por que a postagem automática está desligada ou sem descrição",
+        "como mandar cada notícia para uma rede diferente",
+        "por que o WhatsApp não aparece em postar marcadas",
+        "como postar uma vaga de emprego no Instagram e no Facebook",
+        "o que significa fora do filtro ou limite do dia no WhatsApp",
+        "quantos posts posso fazer por dia em cada rede",
+        "como ajustar a foto que vai para o WhatsApp",
+        "como ver se a matéria já foi postada",
+        "como conectar o Instagram, o Facebook e o WhatsApp"
+      ],
+      "cobre": [
+        "trocar o modelo do card (rota, caixa alta, especialista, destaque ou moldura)",
+        "ver a prévia do feed e do story",
+        "verificar a IA conectada",
+        "ligar a postagem automática",
+        "marcar onde postar (Instagram feed, Instagram story, Facebook post, WhatsApp grupo)",
+        "acompanhar o status das postagens nas abas notícias, artigos e vagas",
+        "postar uma matéria na hora",
+        "ajustar o recorte da foto para o WhatsApp",
+        "filtrar matérias ainda não postadas",
+        "marcar várias matérias e postar marcadas",
+        "escolher a rede de cada notícia",
+        "postar vaga no Instagram, Facebook e WhatsApp",
+        "ver o motivo de um envio não enviado",
+        "agendar reenvio para amanhã",
+        "reconectar uma rede após falha"
+      ],
+      "telas": [
+        "Notícias › Redes Sociais",
+        "Notícias › Redes Sociais › Estilo do card › Trocar modelo",
+        "Notícias › Redes Sociais › Publicados › Postar",
+        "Notícias › Redes Sociais › Publicados › Postar marcadas"
+      ],
+      "nao_cobre": [
+        "conectar WhatsApp, Instagram e Facebook pela primeira vez (vídeo anterior, parte 1 de 2)",
+        "como conectar ou configurar a IA",
+        "como publicar notícias, artigos ou vagas no portal",
+        "escolher quais grupos de WhatsApp recebem cada item (filtros dos grupos)"
+      ]
+    },
+    {
+      "id": "HgOdyU2FszI",
+      "titulo": "Como cadastrar os fotógrafos",
+      "resumo": "Primeiro vídeo da série Fotos de Eventos: ensina a cadastrar fotógrafos (nome profissional, e-mail de login, senha inicial e opção Pública direto) e a gerenciá-los na lista (editar, redefinir senha, desativar e revogar acesso). O e-mail de login não pode ser alterado depois e a senha só aparece uma vez na tela após salvar (também vai por e-mail). Se você mesmo fotografa, cadastre-se com um e-mail que ainda não usa no portal.",
+      "perguntas": [
+        "como cadastrar um fotógrafo nas fotos de eventos",
+        "o que é a opção pública direto do fotógrafo",
+        "como fazer os álbuns do fotógrafo precisarem da minha aprovação",
+        "como redefinir a senha de um fotógrafo que esqueceu",
+        "qual a diferença entre desativar e revogar o acesso do fotógrafo",
+        "como me cadastrar como fotógrafo se eu mesmo tiro as fotos",
+        "posso mudar o e-mail de login do fotógrafo",
+        "onde vejo a senha do fotógrafo depois de cadastrar",
+        "como editar o nome profissional do fotógrafo",
+        "como devolver o acesso a um fotógrafo revogado",
+        "como buscar um fotógrafo pelo nome ou e-mail",
+        "onde o fotógrafo entra para ver os álbuns dele",
+        "o que é a função fotos de eventos",
+        "como criar um álbum de fotos de evento"
+      ],
+      "cobre": [
+        "abrir a lista de fotógrafos",
+        "cadastrar novo fotógrafo",
+        "definir nome profissional para crédito nas fotos",
+        "definir e-mail de login",
+        "digitar ou gerar senha inicial",
+        "marcar ou desmarcar Pública direto",
+        "copiar usuário e senha após salvar",
+        "alterar a regra de aprovação pela chave Pública direto",
+        "buscar fotógrafo por nome ou e-mail",
+        "filtrar por situação e publicação",
+        "editar nome profissional",
+        "criar senha nova para o fotógrafo",
+        "desativar acesso do fotógrafo",
+        "reativar acesso do fotógrafo",
+        "revogar acesso do fotógrafo"
+      ],
+      "telas": [
+        "Fotos de Eventos › Fotógrafos",
+        "Fotos de Eventos › Fotógrafos › Novo fotógrafo"
+      ],
+      "nao_cobre": [
+        "criação de álbuns e envio de fotos (próximo vídeo)",
+        "aprovação dos álbuns pendentes",
+        "patrocinador nos álbuns",
+        "o que o fotógrafo faz dentro da área do cliente (apenas citado)"
+      ]
+    },
+    {
+      "id": "BXaXgy6-FOw",
+      "titulo": "Como criar um álbum de fotos",
+      "resumo": "Ensina a criar um álbum de fotos de evento do começo ao fim: escolher o evento (do portal ou outro), conferir dados e fotógrafo, definir a capa, adicionar patrocinadores, revisar, enviar até 200 fotos JPG/PNG, organizar, publicar e divulgar com link, QR code e cartaz A4. É preciso ter ao menos um fotógrafo cadastrado antes; o portal guarda só a versão reduzida das fotos (guarde os originais) e a publicação exige marcar a confirmação de autorização das imagens.",
+      "perguntas": [
+        "como criar um álbum de fotos de evento",
+        "como enviar as fotos para o álbum",
+        "como escolher a foto de capa do álbum",
+        "como adicionar patrocinador no álbum de fotos",
+        "como publicar o álbum de fotos",
+        "por que o botão publicar não libera",
+        "quantas fotos cabem em um álbum",
+        "como gerar o QR code do álbum",
+        "como imprimir o cartaz do álbum para o evento",
+        "o que acontece se a página fechar durante o envio das fotos",
+        "como mudar a ordem das fotos do álbum",
+        "como tirar uma foto do álbum",
+        "por que o botão baixar álbum completo não aparece",
+        "como o morador baixa as fotos do álbum"
+      ],
+      "cobre": [
+        "abrir novo álbum",
+        "vincular álbum a um evento do portal",
+        "preencher evento manualmente",
+        "conferir título, data, categoria e local",
+        "escrever descrição do álbum",
+        "escolher fotógrafo e ajustar crédito",
+        "definir capa com foto do álbum ou outra imagem",
+        "adicionar patrocinador do guia comercial",
+        "adicionar outro patrocinador com nome, link, WhatsApp e logo",
+        "ordenar patrocinadores",
+        "pular etapa de patrocínio",
+        "revisar e alterar itens do resumo",
+        "ver prévia da marca d'água",
+        "enviar fotos arrastando, selecionando fotos ou pasta",
+        "tentar de novo envios que falharam",
+        "usar foto como capa",
+        "reordenar fotos",
+        "remover foto",
+        "confirmar autorização das imagens",
+        "publicar álbum",
+        "copiar endereço do álbum",
+        "baixar QR code, compartilhar no WhatsApp e imprimir cartaz A4"
+      ],
+      "telas": [
+        "Fotos de Eventos › Álbuns › Novo álbum",
+        "Fotos de Eventos › Álbuns › Enviar fotos",
+        "Fotos de Eventos › Álbuns › Revisar e publicar",
+        "Fotos de Eventos › Álbuns › Link e QR code"
+      ],
+      "nao_cobre": [
+        "cadastro de fotógrafos (vídeo anterior da série)",
+        "cadastro de empresas no guia comercial",
+        "cadastro de eventos na agenda do portal",
+        "edição ou exclusão de álbum já publicado"
+      ]
+    },
+    {
+      "id": "aPa1TsnHjpk",
+      "titulo": "Como gerenciar os álbuns e as remoções",
+      "resumo": "Ensina a gerenciar os álbuns de fotos de eventos: buscar e filtrar, aprovar ou reprovar álbuns enviados por fotógrafos (motivo obrigatório, enviado por e-mail), editar um álbum publicado pelas cinco etapas, ocultar, publicar, copiar link/QR code e excluir. Também mostra como o morador pede a remoção de uma foto e como o administrador exclui de vez ou recoloca no ar. Excluir álbum é irreversível e quebra links e QR codes (na dúvida, prefira ocultar); quem pediu a remoção não é avisado pelo portal.",
+      "perguntas": [
+        "como aprovar um álbum de fotos enviado pelo fotógrafo",
+        "como reprovar um álbum e avisar o fotógrafo do motivo",
+        "como atender um pedido de remoção de foto",
+        "como excluir uma foto que alguém pediu para tirar",
+        "como recolocar no ar uma foto com pedido de remoção falso",
+        "como recusar todos os pedidos de remoção falsos de uma vez",
+        "como corrigir um álbum que já está publicado",
+        "como ocultar um álbum do site sem apagar",
+        "qual a diferença entre ocultar e excluir um álbum",
+        "como trocar a capa ou a ordem das fotos do álbum",
+        "como pegar o link e o QR code do álbum",
+        "por que a foto sumiu do site antes de eu analisar o pedido",
+        "como avisar a pessoa que pediu a remoção da minha decisão",
+        "como encontrar um álbum pelo fotógrafo ou categoria"
+      ],
+      "cobre": [
+        "ver quantos álbuns estão publicados, aguardando revisão e ocultos",
+        "buscar álbum por título, local ou fotógrafo",
+        "filtrar álbuns por situação, fotógrafo e categoria",
+        "aprovar álbum aguardando revisão",
+        "reprovar álbum com motivo",
+        "editar álbum publicado indo direto à etapa desejada",
+        "trocar capa, mudar ordem, excluir e adicionar fotos",
+        "mudar a situação do álbum entre rascunho, publicado e oculto",
+        "copiar link e imprimir cartaz com QR code",
+        "ocultar e mostrar álbum no site",
+        "publicar álbum em rascunho",
+        "excluir álbum",
+        "ver o pedido de remoção feito pelo morador no site",
+        "buscar e filtrar pedidos de remoção",
+        "excluir de vez a foto pedida",
+        "recolocar a foto no ar e recusar o pedido",
+        "recolocar todas as fotos de pedidos pendentes"
+      ],
+      "telas": [
+        "Fotos de eventos › Álbuns",
+        "Fotos de eventos › Álbuns › Mais ações",
+        "Fotos de eventos › Pedidos de remoção",
+        "Aprovações"
+      ],
+      "nao_cobre": [
+        "criação de um álbum novo do zero (cadastro completo nas cinco etapas)",
+        "cadastro e permissões dos fotógrafos, como publicar direto",
+        "cadastro de patrocinadores e categorias de álbuns"
+      ]
+    },
+    {
+      "id": "Iu5P9L_Dcco",
+      "titulo": "Indicadores e marca d'água",
+      "resumo": "Ensina a acompanhar os indicadores das fotos de eventos (visualizações, ações de download, fotos baixadas, downloads em lote, gráfico por dia, tabelas por álbum e por fotógrafo e fotos mais baixadas) com filtros de período, álbum e fotógrafo, e a configurar a marca d'água das fotos baixadas (conteúdo, posição, tamanho, opacidade e autorização para fotógrafos). A marca já vem ligada por padrão; fotos antigas são refeitas aos poucos após salvar, e o logo usado é o do portal, trocado só nas configurações do portal.",
+      "perguntas": [
+        "como ver quantas pessoas viram as fotos do evento",
+        "como saber quantas fotos foram baixadas",
+        "qual a diferença entre ações de download e fotos baixadas",
+        "como mudar a posição da marca d'água nas fotos",
+        "como deixar a marca d'água mais transparente",
+        "como impedir que o fotógrafo desligue a marca d'água",
+        "como filtrar os indicadores por álbum ou fotógrafo",
+        "como ver as fotos mais baixadas",
+        "como colocar o nome do fotógrafo na foto",
+        "por que as fotos antigas ainda estão com a marca d'água velha",
+        "como trocar o logo que aparece na marca d'água",
+        "como mostrar resultados das fotos para o patrocinador",
+        "como ver o desempenho de cada fotógrafo"
+      ],
+      "cobre": [
+        "abrir os indicadores de fotos de eventos",
+        "escolher o período de 7, 30, 90 dias ou 12 meses",
+        "filtrar indicadores por álbum",
+        "filtrar indicadores por fotógrafo",
+        "limpar filtros",
+        "interpretar visualizações, ações de download e fotos baixadas",
+        "ver downloads em lote e downloads de álbum inteiro",
+        "consultar o gráfico de visualizações por dia",
+        "consultar as tabelas por álbum e por fotógrafo",
+        "ver as fotos mais baixadas",
+        "escolher o conteúdo da marca d'água (logo, nome do fotógrafo ou ambos)",
+        "escolher a posição da marca d'água",
+        "ajustar tamanho e opacidade da marca d'água",
+        "conferir a prévia ao vivo",
+        "definir se fotógrafos podem desligar a marca d'água",
+        "salvar configuração da marca d'água"
+      ],
+      "telas": [
+        "Fotos de Eventos › Indicadores",
+        "Fotos de Eventos › Marca d'Água"
+      ],
+      "nao_cobre": [
+        "troca do logo do portal (feita nas configurações do portal, não mostrada)",
+        "criação e publicação de álbuns de fotos",
+        "cadastro de fotógrafos",
+        "como o visitante baixa as fotos na galeria"
+      ]
+    },
+    {
+      "id": "SOikUzsVGUw",
+      "titulo": "Como criar e publicar um álbum",
+      "resumo": "Ensina o fotógrafo a entrar na sua área do portal, criar um álbum em cinco etapas (evento, dados, capa, patrocínio e revisar), enviar até 200 fotos JPG ou PNG, escolher capa, ordenar e remover fotos e enviar para revisão ou publicar. Ressalvas: o portal não guarda o arquivo original, fotos HEIC só funcionam enviadas pelo próprio iPhone, o modelo da marca d'água é definido pelo dono do portal e o álbum normalmente passa pela aprovação dele antes de ir ao ar.",
+      "perguntas": [
+        "como criar um novo álbum de fotos no portal",
+        "como enviar as fotos para o álbum",
+        "como escolher a capa do álbum",
+        "como adicionar patrocinador no álbum",
+        "por que meu álbum não aparece no site depois de enviar",
+        "o que fazer quando o álbum volta como recusado",
+        "como mudar a ordem das fotos do álbum",
+        "como remover uma foto do álbum",
+        "como continuar um álbum que deixei pela metade",
+        "por que minhas fotos do iPhone não sobem",
+        "quantas fotos posso colocar em um álbum",
+        "o que fazer se o envio de fotos falhou",
+        "como compartilhar o álbum no Instagram e WhatsApp",
+        "como imprimir cartaz com QR code do álbum",
+        "como entrar na área do fotógrafo",
+        "como trocar minha senha"
+      ],
+      "cobre": [
+        "entrar na área do fotógrafo com e-mail e senha",
+        "recuperar senha em esqueci minha senha",
+        "trocar a senha em segurança",
+        "criar novo álbum",
+        "vincular álbum a evento da agenda do portal",
+        "preencher título, data, categoria, local, descrição e crédito",
+        "escolher capa entre as fotos ou enviar arte horizontal de até 10 MB",
+        "adicionar patrocinador do guia comercial ou outro patrocinador",
+        "pular a etapa de patrocínio",
+        "revisar resumo e prévia da marca d'água",
+        "salvar o álbum como rascunho",
+        "continuar álbum em rascunho",
+        "enviar fotos arrastando, selecionando fotos ou pasta",
+        "acompanhar o progresso do envio",
+        "tentar de novo as fotos que falharam",
+        "adicionar mais fotos",
+        "definir foto como capa",
+        "reordenar fotos",
+        "remover foto",
+        "editar dados do álbum",
+        "confirmar autorização de publicação",
+        "enviar para revisão ou publicar direto",
+        "corrigir e reenviar álbum recusado",
+        "copiar link, compartilhar e imprimir cartaz A4 com QR"
+      ],
+      "telas": [
+        "Meus álbuns › Novo álbum",
+        "Meus álbuns › Continuar",
+        "Meus álbuns › Link QR",
+        "Meus álbuns › Revisar",
+        "Segurança"
+      ],
+      "nao_cobre": [
+        "relatórios de desempenho dos álbuns (menu Desempenho)",
+        "configuração do meu perfil público",
+        "como o dono do portal aprova álbuns ou define a marca d'água",
+        "criação do acesso do fotógrafo pelo dono do portal"
+      ]
     }
   ]
 }

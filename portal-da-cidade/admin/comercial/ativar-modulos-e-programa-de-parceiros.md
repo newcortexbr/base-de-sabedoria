@@ -21,6 +21,9 @@ status: rascunho-documental
 revisado_em: 2026-10-24
 validacao: docs-e-codigo
 videos: []
+videos:
+  - VPF6SHBGVyc
+  - OkNdYOMOJ0o
 ---
 
 ## objetivo

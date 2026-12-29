@@ -24,6 +24,9 @@ revisado_em: 2026-11-09
 validacao: video
 videos:
   - QtSKTSX258E
+  - 9pEGjxkcvGM
+  - pfFCeRmo1PU
+  - s4wD7x1yDUs
 ---
 
 ## objetivo

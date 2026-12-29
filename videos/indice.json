@@ -8,7 +8,7 @@
    "com_link": 192,
    "publicadas": 115,
    "com_legenda": 192,
-   "com_artigo": 115,
+   "com_artigo": 182,
    "ids_distintos": 179
   },
   "por_aba": {
@@ -74,7 +74,7 @@
     "com_link": 32,
     "publicadas": 0,
     "com_legenda": 32,
-    "com_artigo": 0
+    "com_artigo": 26
    },
    "regravar-tutoriais-19-12": {
     "linhas": 56,
@@ -90,7 +90,7 @@
     "com_link": 45,
     "publicadas": 0,
     "com_legenda": 45,
-    "com_artigo": 1
+    "com_artigo": 42
    },
    "aulas-de-treinamento": {
     "linhas": 21,
@@ -156,7 +156,7 @@
     "com_link": 77,
     "publicadas": 0,
     "com_legenda": 77,
-    "com_artigo": 1
+    "com_artigo": 68
    }
   }
  },
@@ -4118,13 +4118,17 @@
    "youtube_id": "E3XaLlcC6Yc",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/E3XaLlcC6Yc.md",
-   "artigos": []
+   "artigos": [
+    "cliente-gerenciar-anuncios-proprios",
+    "cliente-publicar-anuncio-novo",
+    "cliente-quem-pode-anunciar-classificados"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4164,13 +4168,16 @@
    "youtube_id": "s-IMda3k-m8",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/s-IMda3k-m8.md",
-   "artigos": []
+   "artigos": [
+    "editar-banner",
+    "gerenciar-banners-publicitarios"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4187,13 +4194,16 @@
    "youtube_id": "qNsFubkXC88",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/qNsFubkXC88.md",
-   "artigos": []
+   "artigos": [
+    "gerenciar-banners-publicitarios",
+    "montar-tela-inicio-do-portal"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4210,13 +4220,15 @@
    "youtube_id": "oy0mMpFIcFo",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/oy0mMpFIcFo.md",
-   "artigos": []
+   "artigos": [
+    "gerenciar-banners-publicitarios"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4233,13 +4245,15 @@
    "youtube_id": "QwlfEgWXjpI",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/QwlfEgWXjpI.md",
-   "artigos": []
+   "artigos": [
+    "montar-tela-inicio-do-portal"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4256,13 +4270,15 @@
    "youtube_id": "2bHVKE7adOE",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/2bHVKE7adOE.md",
-   "artigos": []
+   "artigos": [
+    "admin-anunciantes-de-classificados"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4279,13 +4295,15 @@
    "youtube_id": "1tBYdXTnjoQ",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/1tBYdXTnjoQ.md",
-   "artigos": []
+   "artigos": [
+    "contratos-dos-planos"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4325,13 +4343,15 @@
    "youtube_id": "9pEGjxkcvGM",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/9pEGjxkcvGM.md",
-   "artigos": []
+   "artigos": [
+    "conectar-chatgpt"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4348,13 +4368,15 @@
    "youtube_id": "6eeYhks_ID0",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/6eeYhks_ID0.md",
-   "artigos": []
+   "artigos": [
+    "cliente-contratar-materia-patrocinada"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4371,13 +4393,16 @@
    "youtube_id": "kIpf7SbCWJ0",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/kIpf7SbCWJ0.md",
-   "artigos": []
+   "artigos": [
+    "acesso-recuperar-senha-cliente",
+    "acesso-trocar-senha-cliente"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4394,13 +4419,15 @@
    "youtube_id": "VPF6SHBGVyc",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/VPF6SHBGVyc.md",
-   "artigos": []
+   "artigos": [
+    "ativar-modulos-e-programa-de-parceiros"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4440,13 +4467,15 @@
    "youtube_id": "pfFCeRmo1PU",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/pfFCeRmo1PU.md",
-   "artigos": []
+   "artigos": [
+    "conectar-chatgpt"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4463,13 +4492,17 @@
    "youtube_id": "TtDuhA7F148",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/TtDuhA7F148.md",
-   "artigos": []
+   "artigos": [
+    "acompanhar-faturas-e-pagamentos",
+    "cobrar-fatura-pelo-whatsapp",
+    "marcar-fatura-como-recebida"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4486,13 +4519,15 @@
    "youtube_id": "nrNjvgw6jpc",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/nrNjvgw6jpc.md",
-   "artigos": []
+   "artigos": [
+    "mostrar-convite-do-grupo-whatsapp-no-portal"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4509,13 +4544,15 @@
    "youtube_id": "9PXI874Nsuk",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/9PXI874Nsuk.md",
-   "artigos": []
+   "artigos": [
+    "aprovacoes-e-denuncias"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4532,13 +4569,16 @@
    "youtube_id": "aHPoQ8s_TYs",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/aHPoQ8s_TYs.md",
-   "artigos": []
+   "artigos": [
+    "desfazer-importacao-de-empresas",
+    "importar-empresas-no-guia"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4555,13 +4595,15 @@
    "youtube_id": "s4wD7x1yDUs",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/s4wD7x1yDUs.md",
-   "artigos": []
+   "artigos": [
+    "conectar-chatgpt"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4578,13 +4620,15 @@
    "youtube_id": "slH9odEiPjU",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/slH9odEiPjU.md",
-   "artigos": []
+   "artigos": [
+    "montar-tela-inicio-do-portal"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4601,13 +4645,17 @@
    "youtube_id": "bfLJEoNsC08",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/bfLJEoNsC08.md",
-   "artigos": []
+   "artigos": [
+    "bloquear-jornalista",
+    "jornalistas",
+    "resetar-senha-de-jornalista"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4624,13 +4672,15 @@
    "youtube_id": "OkNdYOMOJ0o",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/OkNdYOMOJ0o.md",
-   "artigos": []
+   "artigos": [
+    "ativar-modulos-e-programa-de-parceiros"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4647,13 +4697,16 @@
    "youtube_id": "_L1IAaRrI_k",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/_L1IAaRrI_k.md",
-   "artigos": []
+   "artigos": [
+    "colocar-pixels-de-rastreamento-no-portal",
+    "entender-o-trafego-do-portal"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4739,13 +4792,16 @@
    "youtube_id": "tlHcaaR8amM",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/tlHcaaR8amM.md",
-   "artigos": []
+   "artigos": [
+    "cobrar-plano-de-parceiro-pelo-asaas",
+    "pagar-comissao-de-parceiro-por-fora"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4762,13 +4818,15 @@
    "youtube_id": "sq4GeEZ08so",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/sq4GeEZ08so.md",
-   "artigos": []
+   "artigos": [
+    "radio-e-tv-ao-vivo"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4785,13 +4843,15 @@
    "youtube_id": "8KkJ4AJ4yIg",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/8KkJ4AJ4yIg.md",
-   "artigos": []
+   "artigos": [
+    "admin-sugestoes-de-funcoes"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4808,13 +4868,15 @@
    "youtube_id": "PGFIpgWA9uQ",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/PGFIpgWA9uQ.md",
-   "artigos": []
+   "artigos": [
+    "cadastrar-contratante-de-vagas"
+   ]
   },
   {
    "aba": "tutoriais-novos-19-12",
@@ -4831,13 +4893,15 @@
    "youtube_id": "2YYwo-f6MJ0",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/2YYwo-f6MJ0.md",
-   "artigos": []
+   "artigos": [
+    "admin-insights-de-vaga"
+   ]
   },
   {
    "aba": "regravar-tutoriais-19-12",
@@ -5862,13 +5926,16 @@
    "youtube_id": "s-IMda3k-m8",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/s-IMda3k-m8.md",
-   "artigos": []
+   "artigos": [
+    "editar-banner",
+    "gerenciar-banners-publicitarios"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -5885,13 +5952,15 @@
    "youtube_id": "oy0mMpFIcFo",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/oy0mMpFIcFo.md",
-   "artigos": []
+   "artigos": [
+    "gerenciar-banners-publicitarios"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -5908,13 +5977,15 @@
    "youtube_id": "QwlfEgWXjpI",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/QwlfEgWXjpI.md",
-   "artigos": []
+   "artigos": [
+    "montar-tela-inicio-do-portal"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -5954,13 +6025,17 @@
    "youtube_id": "TtDuhA7F148",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/TtDuhA7F148.md",
-   "artigos": []
+   "artigos": [
+    "acompanhar-faturas-e-pagamentos",
+    "cobrar-fatura-pelo-whatsapp",
+    "marcar-fatura-como-recebida"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -5977,13 +6052,15 @@
    "youtube_id": "slH9odEiPjU",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/slH9odEiPjU.md",
-   "artigos": []
+   "artigos": [
+    "montar-tela-inicio-do-portal"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6000,13 +6077,16 @@
    "youtube_id": "tlHcaaR8amM",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/tlHcaaR8amM.md",
-   "artigos": []
+   "artigos": [
+    "cobrar-plano-de-parceiro-pelo-asaas",
+    "pagar-comissao-de-parceiro-por-fora"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6023,13 +6103,15 @@
    "youtube_id": "sq4GeEZ08so",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/sq4GeEZ08so.md",
-   "artigos": []
+   "artigos": [
+    "radio-e-tv-ao-vivo"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6046,13 +6128,15 @@
    "youtube_id": "qwih3dwknig",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/qwih3dwknig.md",
-   "artigos": []
+   "artigos": [
+    "montar-tela-inicio-do-portal"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6069,13 +6153,15 @@
    "youtube_id": "Pm6F4zYgzAQ",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/Pm6F4zYgzAQ.md",
-   "artigos": []
+   "artigos": [
+    "colocar-espaco-de-banner-a-venda"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6092,13 +6178,17 @@
    "youtube_id": "d09mtcmKor4",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/d09mtcmKor4.md",
-   "artigos": []
+   "artigos": [
+    "admin-pausar-encerrar-ou-reativar-vaga",
+    "cadastrar-vagas-areas-e-contratantes",
+    "gerenciar-vagas-e-classificados"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6115,13 +6205,17 @@
    "youtube_id": "vX45ik1IydE",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/vX45ik1IydE.md",
-   "artigos": []
+   "artigos": [
+    "voz-do-povo",
+    "voz-do-povo-ler-relato",
+    "voz-do-povo-tratar-denuncias"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6138,13 +6232,17 @@
    "youtube_id": "E5JyloSoeHE",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/E5JyloSoeHE.md",
-   "artigos": []
+   "artigos": [
+    "admin-pausar-encerrar-ou-reativar-vaga",
+    "excluir-vaga",
+    "gerenciar-vagas-e-classificados"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6161,13 +6259,15 @@
    "youtube_id": "2bHVKE7adOE",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/2bHVKE7adOE.md",
-   "artigos": []
+   "artigos": [
+    "admin-anunciantes-de-classificados"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6184,13 +6284,17 @@
    "youtube_id": "bfLJEoNsC08",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/bfLJEoNsC08.md",
-   "artigos": []
+   "artigos": [
+    "bloquear-jornalista",
+    "jornalistas",
+    "resetar-senha-de-jornalista"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6207,13 +6311,15 @@
    "youtube_id": "OkNdYOMOJ0o",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/OkNdYOMOJ0o.md",
-   "artigos": []
+   "artigos": [
+    "ativar-modulos-e-programa-de-parceiros"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6230,13 +6336,15 @@
    "youtube_id": "PGFIpgWA9uQ",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/PGFIpgWA9uQ.md",
-   "artigos": []
+   "artigos": [
+    "cadastrar-contratante-de-vagas"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6253,13 +6361,17 @@
    "youtube_id": "TUnkZccJj1k",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/TUnkZccJj1k.md",
-   "artigos": []
+   "artigos": [
+    "admin-categorias-de-classificados",
+    "gerenciar-classificados",
+    "marcar-classificado-como-vendido"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6276,13 +6388,17 @@
    "youtube_id": "5STZpXrUXi0",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/5STZpXrUXi0.md",
-   "artigos": []
+   "artigos": [
+    "gerenciar-empresas-do-guia",
+    "mudar-situacao-de-empresa-do-guia",
+    "trocar-plano-de-empresa-do-guia"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6299,13 +6415,15 @@
    "youtube_id": "KvsQI6GqaG4",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/KvsQI6GqaG4.md",
-   "artigos": []
+   "artigos": [
+    "cliente-geral-visao-geral-area-cliente"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6322,13 +6440,17 @@
    "youtube_id": "M1NI024z54U",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/M1NI024z54U.md",
-   "artigos": []
+   "artigos": [
+    "realizar-sorteio-ao-vivo",
+    "sorteios",
+    "ver-participantes-sorteios"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6345,13 +6467,16 @@
    "youtube_id": "KTG_cdg_2uo",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/KTG_cdg_2uo.md",
-   "artigos": []
+   "artigos": [
+    "cliente-contratar-banner-publicitario",
+    "cliente-parar-renovacao-de-banner"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6368,13 +6493,17 @@
    "youtube_id": "XPyjP9eMIuM",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/XPyjP9eMIuM.md",
-   "artigos": []
+   "artigos": [
+    "cadastrar-empresa-no-guia",
+    "gerenciar-empresas-do-guia",
+    "pegar-dados-do-google-ao-cadastrar-empresa"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6391,13 +6520,17 @@
    "youtube_id": "f7L9Du8LFQ0",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/f7L9Du8LFQ0.md",
-   "artigos": []
+   "artigos": [
+    "cliente-gerenciar-anuncios-proprios",
+    "cliente-pausar-vender-ou-excluir-anuncio",
+    "cliente-publicar-anuncio-novo"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6440,13 +6573,17 @@
    "youtube_id": "ErJlF43Pu4Y",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/ErJlF43Pu4Y.md",
-   "artigos": []
+   "artigos": [
+    "editar-categoria-do-guia",
+    "gerenciar-categorias-do-guia",
+    "liberar-recursos-de-categoria-do-guia"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6463,13 +6600,16 @@
    "youtube_id": "ycgkdA-k22g",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/ycgkdA-k22g.md",
-   "artigos": []
+   "artigos": [
+    "lancar-preco-pela-foto-radar",
+    "radar-fotos-enviadas"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6486,13 +6626,17 @@
    "youtube_id": "rDvggObdKt8",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/rDvggObdKt8.md",
-   "artigos": []
+   "artigos": [
+    "ativar-desativar-banner",
+    "editar-banner",
+    "gerenciar-banners-publicitarios"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6509,13 +6653,17 @@
    "youtube_id": "5GgfnP3k_tk",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/5GgfnP3k_tk.md",
-   "artigos": []
+   "artigos": [
+    "editorial-noticias-encontrar-e-filtrar",
+    "noticias-excluir",
+    "tirar-noticia-do-ar"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6532,13 +6680,16 @@
    "youtube_id": "byLIFX_KEJY",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/byLIFX_KEJY.md",
-   "artigos": []
+   "artigos": [
+    "editorial-noticias",
+    "noticias-cadastrar-rapido"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6555,13 +6706,17 @@
    "youtube_id": "lfAey02e_3k",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/lfAey02e_3k.md",
-   "artigos": []
+   "artigos": [
+    "admin-subcategorias-de-noticias",
+    "autor-das-noticias",
+    "editorial-categorias"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6578,13 +6733,16 @@
    "youtube_id": "ScWVALatALE",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/ScWVALatALE.md",
-   "artigos": []
+   "artigos": [
+    "entender-o-trafego-do-portal",
+    "painel-inicio-administracao-e-pendencias"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6624,13 +6782,15 @@
    "youtube_id": "S51tUtuKiBs",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/S51tUtuKiBs.md",
-   "artigos": []
+   "artigos": [
+    "banco-de-curriculos"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6670,13 +6830,17 @@
    "youtube_id": "fL4Hwe1ayeg",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/fL4Hwe1ayeg.md",
-   "artigos": []
+   "artigos": [
+    "configurar-cardapio-digital-botoes-tema-qrcode",
+    "esconder-prato-do-cardapio",
+    "gerenciar-cardapio-digital"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6693,13 +6857,16 @@
    "youtube_id": "lHng_RFlgVM",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/lHng_RFlgVM.md",
-   "artigos": []
+   "artigos": [
+    "esconder-prato-do-cardapio",
+    "gerenciar-cardapio-digital"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6716,13 +6883,16 @@
    "youtube_id": "-U6-I9MVkIU",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/-U6-I9MVkIU.md",
-   "artigos": []
+   "artigos": [
+    "editar-produto-do-delivery",
+    "gerenciar-cardapio-do-delivery"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6739,13 +6909,16 @@
    "youtube_id": "Jorigf6zeMg",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/Jorigf6zeMg.md",
-   "artigos": []
+   "artigos": [
+    "editorial-eventos",
+    "eventos-programacao"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6762,13 +6935,17 @@
    "youtube_id": "PexZ9Jt3AzQ",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/PexZ9Jt3AzQ.md",
-   "artigos": []
+   "artigos": [
+    "eventos-editar",
+    "eventos-situacao",
+    "galeria-evento-legenda-ordem-remover"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6785,13 +6962,16 @@
    "youtube_id": "RM8dbA78CVM",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/RM8dbA78CVM.md",
-   "artigos": []
+   "artigos": [
+    "admin-eventos-categorias",
+    "admin-eventos-organizadores"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6808,13 +6988,15 @@
    "youtube_id": "JGeFmFYkf6A",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/JGeFmFYkf6A.md",
-   "artigos": []
+   "artigos": [
+    "cliente-banco-de-curriculos"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6831,13 +7013,15 @@
    "youtube_id": "zeSCcdUeypM",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/zeSCcdUeypM.md",
-   "artigos": []
+   "artigos": [
+    "cliente-guia-cardapio-da-empresa"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6854,13 +7038,15 @@
    "youtube_id": "UILeKz7VCpw",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/UILeKz7VCpw.md",
-   "artigos": []
+   "artigos": [
+    "cliente-configurar-delivery-da-empresa"
+   ]
   },
   {
    "aba": "correcoes-e-novos-19-12",
@@ -6877,13 +7063,15 @@
    "youtube_id": "9fhOPKbbtHg",
    "link_drive_ou_pagina": null,
    "produto": "sem-produto",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/9fhOPKbbtHg.md",
-   "artigos": []
+   "artigos": [
+    "cliente-jornalista-publicar-noticia"
+   ]
   },
   {
    "aba": "aulas-de-treinamento",
@@ -9801,7 +9989,11 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/E3XaLlcC6Yc.md",
-   "artigos": [],
+   "artigos": [
+    "cliente-gerenciar-anuncios-proprios",
+    "cliente-publicar-anuncio-novo",
+    "cliente-quem-pode-anunciar-classificados"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -9837,7 +10029,10 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/s-IMda3k-m8.md",
-   "artigos": [],
+   "artigos": [
+    "editar-banner",
+    "gerenciar-banners-publicitarios"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -9862,7 +10057,10 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/qNsFubkXC88.md",
-   "artigos": [],
+   "artigos": [
+    "gerenciar-banners-publicitarios",
+    "montar-tela-inicio-do-portal"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -9880,7 +10078,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/oy0mMpFIcFo.md",
-   "artigos": [],
+   "artigos": [
+    "gerenciar-banners-publicitarios"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -9905,7 +10105,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/QwlfEgWXjpI.md",
-   "artigos": [],
+   "artigos": [
+    "montar-tela-inicio-do-portal"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -9930,7 +10132,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/2bHVKE7adOE.md",
-   "artigos": [],
+   "artigos": [
+    "admin-anunciantes-de-classificados"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -9955,7 +10159,9 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/1tBYdXTnjoQ.md",
-   "artigos": [],
+   "artigos": [
+    "contratos-dos-planos"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -9998,7 +10204,9 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/9pEGjxkcvGM.md",
-   "artigos": [],
+   "artigos": [
+    "conectar-chatgpt"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10016,7 +10224,9 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/6eeYhks_ID0.md",
-   "artigos": [],
+   "artigos": [
+    "cliente-contratar-materia-patrocinada"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10034,7 +10244,10 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/kIpf7SbCWJ0.md",
-   "artigos": [],
+   "artigos": [
+    "acesso-recuperar-senha-cliente",
+    "acesso-trocar-senha-cliente"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10052,7 +10265,9 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/VPF6SHBGVyc.md",
-   "artigos": [],
+   "artigos": [
+    "ativar-modulos-e-programa-de-parceiros"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10088,7 +10303,9 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/pfFCeRmo1PU.md",
-   "artigos": [],
+   "artigos": [
+    "conectar-chatgpt"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10106,7 +10323,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/TtDuhA7F148.md",
-   "artigos": [],
+   "artigos": [
+    "acompanhar-faturas-e-pagamentos",
+    "cobrar-fatura-pelo-whatsapp",
+    "marcar-fatura-como-recebida"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10131,7 +10352,9 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/nrNjvgw6jpc.md",
-   "artigos": [],
+   "artigos": [
+    "mostrar-convite-do-grupo-whatsapp-no-portal"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10149,7 +10372,9 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/9PXI874Nsuk.md",
-   "artigos": [],
+   "artigos": [
+    "aprovacoes-e-denuncias"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10167,7 +10392,10 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/aHPoQ8s_TYs.md",
-   "artigos": [],
+   "artigos": [
+    "desfazer-importacao-de-empresas",
+    "importar-empresas-no-guia"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10185,7 +10413,9 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/s4wD7x1yDUs.md",
-   "artigos": [],
+   "artigos": [
+    "conectar-chatgpt"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10203,7 +10433,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/slH9odEiPjU.md",
-   "artigos": [],
+   "artigos": [
+    "montar-tela-inicio-do-portal"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10228,7 +10460,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/bfLJEoNsC08.md",
-   "artigos": [],
+   "artigos": [
+    "bloquear-jornalista",
+    "jornalistas",
+    "resetar-senha-de-jornalista"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10253,7 +10489,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/OkNdYOMOJ0o.md",
-   "artigos": [],
+   "artigos": [
+    "ativar-modulos-e-programa-de-parceiros"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10278,7 +10516,10 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/_L1IAaRrI_k.md",
-   "artigos": [],
+   "artigos": [
+    "colocar-pixels-de-rastreamento-no-portal",
+    "entender-o-trafego-do-portal"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10350,7 +10591,10 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/tlHcaaR8amM.md",
-   "artigos": [],
+   "artigos": [
+    "cobrar-plano-de-parceiro-pelo-asaas",
+    "pagar-comissao-de-parceiro-por-fora"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10375,7 +10619,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/sq4GeEZ08so.md",
-   "artigos": [],
+   "artigos": [
+    "radio-e-tv-ao-vivo"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10400,7 +10646,9 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/8KkJ4AJ4yIg.md",
-   "artigos": [],
+   "artigos": [
+    "admin-sugestoes-de-funcoes"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10418,7 +10666,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/PGFIpgWA9uQ.md",
-   "artigos": [],
+   "artigos": [
+    "cadastrar-contratante-de-vagas"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10443,7 +10693,9 @@
    "upload_date": "20261219",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/2YYwo-f6MJ0.md",
-   "artigos": [],
+   "artigos": [
+    "admin-insights-de-vaga"
+   ],
    "linhas": [
     {
      "aba": "tutoriais-novos-19-12",
@@ -10461,7 +10713,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/qwih3dwknig.md",
-   "artigos": [],
+   "artigos": [
+    "montar-tela-inicio-do-portal"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10479,7 +10733,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/Pm6F4zYgzAQ.md",
-   "artigos": [],
+   "artigos": [
+    "colocar-espaco-de-banner-a-venda"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10497,7 +10753,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/d09mtcmKor4.md",
-   "artigos": [],
+   "artigos": [
+    "admin-pausar-encerrar-ou-reativar-vaga",
+    "cadastrar-vagas-areas-e-contratantes",
+    "gerenciar-vagas-e-classificados"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10515,7 +10775,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/vX45ik1IydE.md",
-   "artigos": [],
+   "artigos": [
+    "voz-do-povo",
+    "voz-do-povo-ler-relato",
+    "voz-do-povo-tratar-denuncias"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10533,7 +10797,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/E5JyloSoeHE.md",
-   "artigos": [],
+   "artigos": [
+    "admin-pausar-encerrar-ou-reativar-vaga",
+    "excluir-vaga",
+    "gerenciar-vagas-e-classificados"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10551,7 +10819,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/TUnkZccJj1k.md",
-   "artigos": [],
+   "artigos": [
+    "admin-categorias-de-classificados",
+    "gerenciar-classificados",
+    "marcar-classificado-como-vendido"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10569,7 +10841,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/5STZpXrUXi0.md",
-   "artigos": [],
+   "artigos": [
+    "gerenciar-empresas-do-guia",
+    "mudar-situacao-de-empresa-do-guia",
+    "trocar-plano-de-empresa-do-guia"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10587,7 +10863,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/KvsQI6GqaG4.md",
-   "artigos": [],
+   "artigos": [
+    "cliente-geral-visao-geral-area-cliente"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10605,7 +10883,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/M1NI024z54U.md",
-   "artigos": [],
+   "artigos": [
+    "realizar-sorteio-ao-vivo",
+    "sorteios",
+    "ver-participantes-sorteios"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10623,7 +10905,10 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/KTG_cdg_2uo.md",
-   "artigos": [],
+   "artigos": [
+    "cliente-contratar-banner-publicitario",
+    "cliente-parar-renovacao-de-banner"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10641,7 +10926,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/XPyjP9eMIuM.md",
-   "artigos": [],
+   "artigos": [
+    "cadastrar-empresa-no-guia",
+    "gerenciar-empresas-do-guia",
+    "pegar-dados-do-google-ao-cadastrar-empresa"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10659,7 +10948,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/f7L9Du8LFQ0.md",
-   "artigos": [],
+   "artigos": [
+    "cliente-gerenciar-anuncios-proprios",
+    "cliente-pausar-vender-ou-excluir-anuncio",
+    "cliente-publicar-anuncio-novo"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10677,7 +10970,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/ErJlF43Pu4Y.md",
-   "artigos": [],
+   "artigos": [
+    "editar-categoria-do-guia",
+    "gerenciar-categorias-do-guia",
+    "liberar-recursos-de-categoria-do-guia"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10695,7 +10992,10 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/ycgkdA-k22g.md",
-   "artigos": [],
+   "artigos": [
+    "lancar-preco-pela-foto-radar",
+    "radar-fotos-enviadas"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10713,7 +11013,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/rDvggObdKt8.md",
-   "artigos": [],
+   "artigos": [
+    "ativar-desativar-banner",
+    "editar-banner",
+    "gerenciar-banners-publicitarios"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10731,7 +11035,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/5GgfnP3k_tk.md",
-   "artigos": [],
+   "artigos": [
+    "editorial-noticias-encontrar-e-filtrar",
+    "noticias-excluir",
+    "tirar-noticia-do-ar"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10749,7 +11057,10 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/byLIFX_KEJY.md",
-   "artigos": [],
+   "artigos": [
+    "editorial-noticias",
+    "noticias-cadastrar-rapido"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10767,7 +11078,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/lfAey02e_3k.md",
-   "artigos": [],
+   "artigos": [
+    "admin-subcategorias-de-noticias",
+    "autor-das-noticias",
+    "editorial-categorias"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10785,7 +11100,10 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/ScWVALatALE.md",
-   "artigos": [],
+   "artigos": [
+    "entender-o-trafego-do-portal",
+    "painel-inicio-administracao-e-pendencias"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10821,7 +11139,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/S51tUtuKiBs.md",
-   "artigos": [],
+   "artigos": [
+    "banco-de-curriculos"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10857,7 +11177,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/fL4Hwe1ayeg.md",
-   "artigos": [],
+   "artigos": [
+    "configurar-cardapio-digital-botoes-tema-qrcode",
+    "esconder-prato-do-cardapio",
+    "gerenciar-cardapio-digital"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10875,7 +11199,10 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/lHng_RFlgVM.md",
-   "artigos": [],
+   "artigos": [
+    "esconder-prato-do-cardapio",
+    "gerenciar-cardapio-digital"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10893,7 +11220,10 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/-U6-I9MVkIU.md",
-   "artigos": [],
+   "artigos": [
+    "editar-produto-do-delivery",
+    "gerenciar-cardapio-do-delivery"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10911,7 +11241,10 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/Jorigf6zeMg.md",
-   "artigos": [],
+   "artigos": [
+    "editorial-eventos",
+    "eventos-programacao"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10929,7 +11262,11 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/PexZ9Jt3AzQ.md",
-   "artigos": [],
+   "artigos": [
+    "eventos-editar",
+    "eventos-situacao",
+    "galeria-evento-legenda-ordem-remover"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10947,7 +11284,10 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/RM8dbA78CVM.md",
-   "artigos": [],
+   "artigos": [
+    "admin-eventos-categorias",
+    "admin-eventos-organizadores"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10965,7 +11305,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/JGeFmFYkf6A.md",
-   "artigos": [],
+   "artigos": [
+    "cliente-banco-de-curriculos"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -10983,7 +11325,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/zeSCcdUeypM.md",
-   "artigos": [],
+   "artigos": [
+    "cliente-guia-cardapio-da-empresa"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -11001,7 +11345,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/UILeKz7VCpw.md",
-   "artigos": [],
+   "artigos": [
+    "cliente-configurar-delivery-da-empresa"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",
@@ -11019,7 +11365,9 @@
    "upload_date": "20261220",
    "legenda_fonte": "automatica",
    "conteudo": "videos/conteudo/9fhOPKbbtHg.md",
-   "artigos": [],
+   "artigos": [
+    "cliente-jornalista-publicar-noticia"
+   ],
    "linhas": [
     {
      "aba": "correcoes-e-novos-19-12",

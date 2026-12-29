@@ -22,6 +22,7 @@ revisado_em: 2026-10-24
 validacao: docs-e-codigo
 videos:
   - Mu5xmUB7w9o
+  - KTG_cdg_2uo
 ---
 
 ## objetivo

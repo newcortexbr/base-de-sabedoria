@@ -25,6 +25,7 @@ validacao: codigo-e-video
 videos:
   - gmYWNfgX8LM
   - xPjOf4448-U
+  - zeSCcdUeypM
 ---
 
 ## objetivo

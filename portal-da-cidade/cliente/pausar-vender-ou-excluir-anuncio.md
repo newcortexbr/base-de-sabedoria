@@ -21,6 +21,7 @@ revisado_em: 2026-10-24
 validacao: docs-e-codigo
 videos:
   - S-YcDWiimEo
+  - f7L9Du8LFQ0
 ---
 
 ## objetivo

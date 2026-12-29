@@ -19,6 +19,8 @@ tags:
 status: rascunho-documental
 revisado_em: 2026-10-27
 validacao: docs-e-codigo
+videos:
+  - XPyjP9eMIuM
 ---
 
 ## objetivo

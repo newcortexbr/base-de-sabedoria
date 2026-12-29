@@ -28,6 +28,8 @@ status: rascunho-documental
 revisado_em: 2026-12-18
 validacao: docs-e-codigo
 videos: []
+videos:
+  - 1tBYdXTnjoQ
 ---
 
 ## objetivo

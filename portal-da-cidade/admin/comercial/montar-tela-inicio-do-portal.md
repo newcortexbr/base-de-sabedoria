@@ -21,6 +21,10 @@ validacao: docs-e-codigo
 videos:
   - _YSN9di_ZOU
   - XekThBh1ygU
+  - qNsFubkXC88
+  - QwlfEgWXjpI
+  - slH9odEiPjU
+  - qwih3dwknig
 ---
 
 ## objetivo

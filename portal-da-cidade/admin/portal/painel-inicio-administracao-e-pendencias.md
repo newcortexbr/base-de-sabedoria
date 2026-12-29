@@ -24,6 +24,8 @@ validacao: docs-e-codigo
 videos:
   - jZUtDBYZ8DM
   - yyKEWuoi6rA
+  - ScWVALatALE
+  - gwjcjbTlhj0
 ---
 
 ## objetivo
