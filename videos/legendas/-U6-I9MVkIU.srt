@@ -1,0 +1,304 @@
+1
+00:00:00,119 --> 00:00:04,199
+O delivery com IA monta o cardápio de
+
+2
+00:00:02,480 --> 00:00:06,559
+entrega de uma empresa em poucos
+
+3
+00:00:04,199 --> 00:00:08,520
+minutos. Você manda uma foto e a
+
+4
+00:00:06,559 --> 00:00:11,359
+inteligência artificial cadastra os
+
+5
+00:00:08,520 --> 00:00:13,800
+produtos. Antes de começar, é importante
+
+6
+00:00:11,359 --> 00:00:15,520
+conectar a sua conta do ChatGPT.
+
+7
+00:00:13,800 --> 00:00:17,920
+Em configurações gerais, clique em
+
+8
+00:00:15,520 --> 00:00:20,959
+entrar com o ChatGPT e pode ser a conta
+
+9
+00:00:17,920 --> 00:00:22,760
+gratuita. O cardápio do delivery aparece
+
+10
+00:00:20,959 --> 00:00:25,680
+quando a categoria da empresa tem a
+
+11
+00:00:22,760 --> 00:00:26,680
+opção delivery marcada e a ficha dela é
+
+12
+00:00:25,680 --> 00:00:29,040
+completa.
+
+13
+00:00:26,680 --> 00:00:31,920
+No menu lateral, abra guia comercial e
+
+14
+00:00:29,040 --> 00:00:34,319
+listar empresas e entre na empresa. Em
+
+15
+00:00:31,920 --> 00:00:36,639
+conteúdo da ficha, no quadro cardápio do
+
+16
+00:00:34,319 --> 00:00:38,919
+delivery, clique em gerenciar.
+
+17
+00:00:36,639 --> 00:00:40,759
+Abre a tela cardápio de delivery. No
+
+18
+00:00:38,919 --> 00:00:44,000
+quadro monte seu cardápio em poucos
+
+19
+00:00:40,759 --> 00:00:46,599
+minutos, clique em criar com IA. Envie a
+
+20
+00:00:44,000 --> 00:00:48,840
+foto, print ou PDF do cardápio. Podem
+
+21
+00:00:46,599 --> 00:00:51,319
+ser até cinco partes e a IA lê todas
+
+22
+00:00:48,840 --> 00:00:53,880
+juntas na ordem que você enviar. Clique
+
+23
+00:00:51,319 --> 00:00:56,240
+em ler cardápio com IA. A leitura leva
+
+24
+00:00:53,880 --> 00:00:58,700
+cerca de um minuto e a IA só copia o que
+
+25
+00:00:56,240 --> 00:01:01,040
+tiver escrito, sem inventar nada.
+
+26
+00:00:58,700 --> 00:01:03,479
+Se alguma coisa ficou em dúvida, a tela
+
+27
+00:01:01,040 --> 00:01:06,160
+pede. Antes de continuar, verifique se
+
+28
+00:01:03,479 --> 00:01:07,959
+está correto. Em preço não encontrado,
+
+29
+00:01:06,160 --> 00:01:09,839
+digite o preço ou marque deixar
+
+30
+00:01:07,959 --> 00:01:13,040
+escondido por enquanto. Nos outros
+
+31
+00:01:09,839 --> 00:01:15,279
+avisos, confira e clique em está certo.
+
+32
+00:01:13,040 --> 00:01:17,800
+Quando todos estiverem resolvidos,
+
+33
+00:01:15,279 --> 00:01:20,319
+clique em continuar. Em fotos dos
+
+34
+00:01:17,800 --> 00:01:22,440
+pratos, que é opcional, arraste as fotos
+
+35
+00:01:20,319 --> 00:01:24,080
+que a IA recortou do cardápio até a
+
+36
+00:01:22,440 --> 00:01:26,199
+linha de cada produto.
+
+37
+00:01:24,080 --> 00:01:28,680
+Produto sem foto, clique no quadrinho
+
+38
+00:01:26,199 --> 00:01:31,440
+foto na linha dele e recorte a imagem.
+
+39
+00:01:28,680 --> 00:01:33,440
+Dá para colocar depois também. Clique em
+
+40
+00:01:31,440 --> 00:01:35,599
+um produto para corrigir o nome, a
+
+41
+00:01:33,440 --> 00:01:38,480
+descrição ou o preço ou para marcar mais
+
+42
+00:01:35,599 --> 00:01:40,959
+pedido. Depois clique em salvar.
+
+43
+00:01:38,480 --> 00:01:43,360
+Atenção, no delivery a tag mais pedido
+
+44
+00:01:40,959 --> 00:01:46,199
+vira destaque. O preço promocional e as
+
+45
+00:01:43,360 --> 00:01:48,839
+outras tags ficam de fora. Tudo certo?
+
+46
+00:01:46,199 --> 00:01:51,000
+Clique em publicar cardápio. Se a loja
+
+47
+00:01:48,839 --> 00:01:53,360
+já tinha produtos, o painel pergunta o
+
+48
+00:01:51,000 --> 00:01:56,639
+que fazer. Deixe marcado adicionar ao
+
+49
+00:01:53,360 --> 00:01:58,919
+que já tem e clique em publicar. Pronto!
+
+50
+00:01:56,639 --> 00:02:00,772
+Aparece cardápio publicado com quantos
+
+51
+00:01:58,919 --> 00:02:03,612
+produtos entraram. Clique em ver
+
+52
+00:02:00,772 --> 00:02:06,212
+cardápio. À esquerda, as seções novas
+
+53
+00:02:03,612 --> 00:02:08,412
+aparecem com a quantidade de produtos. O
+
+54
+00:02:06,212 --> 00:02:09,532
+produto que era mais pedido traz o selo
+
+55
+00:02:08,412 --> 00:02:11,892
+destaque.
+
+56
+00:02:09,532 --> 00:02:14,372
+Produto que veio sem preço entra com o
+
+57
+00:02:11,892 --> 00:02:17,012
+selo indisponível. Ele não aparece para
+
+58
+00:02:14,372 --> 00:02:19,532
+o cliente até você corrigir. Clique em
+
+59
+00:02:17,012 --> 00:02:21,292
+editar, preencha o preço base, marque
+
+60
+00:02:19,532 --> 00:02:22,492
+disponível e clique em salvar
+
+61
+00:02:21,292 --> 00:02:24,812
+alterações.
+
+62
+00:02:22,492 --> 00:02:26,532
+A IA não cria grupos de opções. Cada
+
+63
+00:02:24,812 --> 00:02:29,372
+tamanho do cardápio vira um produto
+
+64
+00:02:26,532 --> 00:02:30,932
+separado, como pizza P e pizza G. Para
+
+65
+00:02:29,372 --> 00:02:33,612
+montar tamanhos, coberturas e
+
+66
+00:02:30,932 --> 00:02:35,652
+adicionais, use grupos de opções em
+
+67
+00:02:33,612 --> 00:02:38,732
+editar. Temos um vídeo só sobre o
+
+68
+00:02:35,652 --> 00:02:40,412
+cardápio do delivery. No site, a loja de
+
+69
+00:02:38,732 --> 00:02:42,652
+delivery da empresa já mostra os
+
+70
+00:02:40,412 --> 00:02:45,412
+destaques e os produtos separados por
+
+71
+00:02:42,652 --> 00:02:47,412
+seção. O cliente toca no produto,
+
+72
+00:02:45,412 --> 00:02:49,612
+escolhe a quantidade e adiciona ao
+
+73
+00:02:47,412 --> 00:02:50,732
+pedido, que chega na fila de pedidos da
+
+74
+00:02:49,612 --> 00:02:52,892
+empresa.
+
+75
+00:02:50,732 --> 00:02:57,092
+Pronto! O delivery da empresa está no
+
+76
+00:02:52,892 --> 00:02:57,092
+ar, sem cadastrar produto por produto.
+

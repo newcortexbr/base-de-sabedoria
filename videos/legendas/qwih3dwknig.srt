@@ -1,0 +1,328 @@
+1
+00:00:00,079 --> 00:00:04,360
+A tela início é a primeira página que o
+
+2
+00:00:02,079 --> 00:00:06,760
+visitante vê. Aqui você monta essa
+
+3
+00:00:04,360 --> 00:00:09,399
+página com blocos na ordem que quiser e
+
+4
+00:00:06,760 --> 00:00:11,880
+tudo muda na hora no site. No menu
+
+5
+00:00:09,399 --> 00:00:14,239
+lateral, abra configurações, clique em
+
+6
+00:00:11,880 --> 00:00:16,799
+layout e depois em tela início.
+
+7
+00:00:14,239 --> 00:00:18,959
+Cada linha é um bloco da página inicial,
+
+8
+00:00:16,799 --> 00:00:20,959
+na mesma ordem que aparece no site. A
+
+9
+00:00:18,959 --> 00:00:23,879
+linha mostra o tipo e o modelo, como
+
+10
+00:00:20,959 --> 00:00:25,959
+notícias, grade três colunas. Para mudar
+
+11
+00:00:23,879 --> 00:00:28,520
+a ordem, segure os pontinhos do lado
+
+12
+00:00:25,959 --> 00:00:31,440
+esquerdo e arraste o bloco. A nova ordem
+
+13
+00:00:28,520 --> 00:00:34,080
+é salva sozinha. Atualize o site, o
+
+14
+00:00:31,440 --> 00:00:36,439
+bloco já aparece no novo lugar. Em cada
+
+15
+00:00:34,080 --> 00:00:38,639
+bloco, o olho oculta sem apagar, o lápis
+
+16
+00:00:36,439 --> 00:00:40,479
+edita e a lixeira remove.
+
+17
+00:00:38,639 --> 00:00:43,319
+Para incluir algo novo, clique em
+
+18
+00:00:40,479 --> 00:00:45,720
+adicionar bloco. Passo um, escolha o
+
+19
+00:00:43,319 --> 00:00:47,599
+tipo. Notícias, guia comercial, vagas de
+
+20
+00:00:45,720 --> 00:00:50,799
+emprego, eventos, guia turístico,
+
+21
+00:00:47,599 --> 00:00:52,520
+classificados, publicidade e categorias.
+
+22
+00:00:50,799 --> 00:00:54,240
+E também os blocos de serviço.
+
+23
+00:00:52,520 --> 00:00:56,599
+Informações úteis, carrossel de
+
+24
+00:00:54,240 --> 00:00:58,520
+sorteios, ofertas que acabam hoje,
+
+25
+00:00:56,599 --> 00:01:00,479
+farmácias de plantão, benefícios
+
+26
+00:00:58,520 --> 00:01:02,520
+sociais, guia de saúde, cursos
+
+27
+00:01:00,479 --> 00:01:03,759
+gratuitos, melhores da cidade e
+
+28
+00:01:02,520 --> 00:01:05,959
+campeões.
+
+29
+00:01:03,759 --> 00:01:08,919
+Só aparecem os tipos dos módulos que
+
+30
+00:01:05,959 --> 00:01:11,279
+estão ligados no seu portal. Passo dois,
+
+31
+00:01:08,919 --> 00:01:13,680
+escolha o modelo. Cada cartão mostra o
+
+32
+00:01:11,279 --> 00:01:15,959
+desenho do bloco e a prévia ao lado já
+
+33
+00:01:13,680 --> 00:01:17,300
+mostra como ele fica com o conteúdo real
+
+34
+00:01:15,959 --> 00:01:19,879
+do seu portal.
+
+35
+00:01:17,300 --> 00:01:22,040
+Passo três, configure. Na maioria dos
+
+36
+00:01:19,879 --> 00:01:24,519
+blocos, você escreve o título do bloco e
+
+37
+00:01:22,040 --> 00:01:27,279
+o subtítulo e escolhe se quer exibir
+
+38
+00:01:24,519 --> 00:01:29,800
+título. Alguns também pedem a categoria.
+
+39
+00:01:27,279 --> 00:01:32,120
+Clique em adicionar bloco. Pronto, o
+
+40
+00:01:29,800 --> 00:01:34,080
+bloco já está na sua página inicial.
+
+41
+00:01:32,120 --> 00:01:36,559
+Quer mudar o visual de um bloco que já
+
+42
+00:01:34,080 --> 00:01:38,199
+existe? Clique no lápis em alterar
+
+43
+00:01:36,559 --> 00:01:40,279
+estilo de layout.
+
+44
+00:01:38,199 --> 00:01:42,279
+Agora a publicidade. O bloco de
+
+45
+00:01:40,279 --> 00:01:46,239
+publicidade usa o modelo outdoor com
+
+46
+00:01:42,279 --> 00:01:48,160
+banners de 1200 por 310 pixels. E ele
+
+47
+00:01:46,239 --> 00:01:50,599
+pode se repetir em vários pontos da
+
+48
+00:01:48,160 --> 00:01:53,680
+página. Um mais em cima, outro no meio,
+
+49
+00:01:50,599 --> 00:01:56,480
+outro perto do fim. Em nome do bloco, dê
+
+50
+00:01:53,680 --> 00:01:58,760
+um nome como publicidade do meio. É esse
+
+51
+00:01:56,480 --> 00:02:01,172
+nome que aparece no cadastro do banner
+
+52
+00:01:58,760 --> 00:02:03,332
+para escolher em qual bloco ele entra.
+
+53
+00:02:01,172 --> 00:02:06,012
+Logo abaixo, em quais banners passam
+
+54
+00:02:03,332 --> 00:02:07,972
+neste bloco, escolha todos os banners
+
+55
+00:02:06,012 --> 00:02:10,772
+para girar todos os outdoors que estão
+
+56
+00:02:07,972 --> 00:02:13,012
+no ar ou escolha escolher banners.
+
+57
+00:02:10,772 --> 00:02:15,372
+Abre a janela com os banners outdoor com
+
+58
+00:02:13,012 --> 00:02:18,052
+a busca e os filtros todos marcados e no
+
+59
+00:02:15,372 --> 00:02:21,172
+ar. Toque nos cards para marcar os que
+
+60
+00:02:18,052 --> 00:02:22,812
+giram neste bloco e clique em confirmar.
+
+61
+00:02:21,172 --> 00:02:24,732
+Assim, cada bloco tem os seus
+
+62
+00:02:22,812 --> 00:02:27,052
+anunciantes. E se nenhum banner
+
+63
+00:02:24,732 --> 00:02:30,012
+escolhido estiver no ar, o bloco some do
+
+64
+00:02:27,052 --> 00:02:32,252
+site e a tela avisa. Na lista, o bloco
+
+65
+00:02:30,012 --> 00:02:35,092
+de publicidade mostra o nome e quantos
+
+66
+00:02:32,252 --> 00:02:37,292
+banners ele gira ou todos os banners.
+
+67
+00:02:35,092 --> 00:02:39,732
+Adicionou um bloco de publicidade sem
+
+68
+00:02:37,292 --> 00:02:42,012
+banner no ar, aparece a janela. Este
+
+69
+00:02:39,732 --> 00:02:44,172
+bloco ainda não aparece no site. Clique
+
+70
+00:02:42,012 --> 00:02:45,432
+em cadastrar banner e a posição já vem
+
+71
+00:02:44,172 --> 00:02:47,712
+escolhida.
+
+72
+00:02:45,432 --> 00:02:49,632
+E o player de rádio e TV ao vivo? Ele
+
+73
+00:02:47,712 --> 00:02:52,112
+não é um bloco, fica logo abaixo do
+
+74
+00:02:49,632 --> 00:02:54,832
+banner do topo. Ele é configurado no
+
+75
+00:02:52,112 --> 00:02:56,632
+menu rádio e TV, quando o recurso está
+
+76
+00:02:54,832 --> 00:02:59,072
+liberado para o seu portal.
+
+77
+00:02:56,632 --> 00:03:00,952
+No site, a página inicial mostra os
+
+78
+00:02:59,072 --> 00:03:03,472
+blocos na ordem que você escolheu, com
+
+79
+00:03:00,952 --> 00:03:06,832
+os outdoor trocando de anunciante a cada
+
+80
+00:03:03,472 --> 00:03:08,872
+7 segundos. Pronto, a sua página inicial
+
+81
+00:03:06,832 --> 00:03:13,072
+fica do jeito que você quer, com espaço
+
+82
+00:03:08,872 --> 00:03:13,072
+para notícias, serviços e anunciantes.
+

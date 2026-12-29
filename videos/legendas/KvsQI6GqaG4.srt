@@ -1,0 +1,324 @@
+1
+00:00:00,159 --> 00:00:04,840
+Seja bem-vindo à sua área do cliente.
+
+2
+00:00:02,639 --> 00:00:07,079
+Neste vídeo rápido, você vai conhecer
+
+3
+00:00:04,840 --> 00:00:09,520
+onde fica cada coisa. Os detalhes de
+
+4
+00:00:07,079 --> 00:00:11,760
+cada tela estão nos outros vídeos. Ao
+
+5
+00:00:09,520 --> 00:00:13,880
+entrar, você cai na tela início. No
+
+6
+00:00:11,760 --> 00:00:16,760
+topo, o portal cumprimenta você pelo
+
+7
+00:00:13,880 --> 00:00:19,000
+nome e mostra como você está no portal.
+
+8
+00:00:16,760 --> 00:00:21,760
+Cada área que você usa ganha um cartão.
+
+9
+00:00:19,000 --> 00:00:23,639
+Com o plano, quantos itens estão no ar e
+
+10
+00:00:21,760 --> 00:00:25,840
+quantos aguardam aprovação.
+
+11
+00:00:23,639 --> 00:00:28,000
+Gerenciar leva direto para a área. E
+
+12
+00:00:25,840 --> 00:00:29,959
+mudar plano desce até os seus planos,
+
+13
+00:00:28,000 --> 00:00:32,639
+nesta mesma tela, para comparar e
+
+14
+00:00:29,959 --> 00:00:35,119
+trocar. Avisos urgentes aparecem no
+
+15
+00:00:32,639 --> 00:00:37,680
+topo, em vermelho. Pedidos de delivery
+
+16
+00:00:35,119 --> 00:00:40,360
+aguardando e pedidos de orçamento novos,
+
+17
+00:00:37,680 --> 00:00:42,360
+com o botão para abrir. Mais abaixo,
+
+18
+00:00:40,360 --> 00:00:44,659
+ficam os outros avisos. Esperando
+
+19
+00:00:42,360 --> 00:00:46,580
+pagamento, precisa da sua atenção. Com o
+
+20
+00:00:44,659 --> 00:00:49,540
+que está em análise ou voltou para
+
+21
+00:00:46,580 --> 00:00:51,740
+correção. E complete seu cadastro. Em
+
+22
+00:00:49,540 --> 00:00:53,900
+você também pode, aparecem as áreas do
+
+23
+00:00:51,740 --> 00:00:56,340
+portal que você ainda não usa.
+
+24
+00:00:53,900 --> 00:00:58,700
+Tudo com a mesma conta. Se você está no
+
+25
+00:00:56,340 --> 00:01:00,619
+plano grátis, uma faixa no pé da tela
+
+26
+00:00:58,700 --> 00:01:03,020
+mostra o que falta e o botão sair do
+
+27
+00:01:00,619 --> 00:01:05,099
+grátis. E se a sua empresa está
+
+28
+00:01:03,020 --> 00:01:07,500
+concorrendo numa votação do portal,
+
+29
+00:01:05,099 --> 00:01:10,300
+aparece o cartão da votação, com a sua
+
+30
+00:01:07,500 --> 00:01:12,940
+posição e o botão para pedir votos.
+
+31
+00:01:10,300 --> 00:01:14,620
+Agora, o menu da esquerda. No grupo ou
+
+32
+00:01:12,940 --> 00:01:16,900
+que eu publico, ficam as áreas que o
+
+33
+00:01:14,620 --> 00:01:19,739
+portal vende. Algumas só aparecem quando
+
+34
+00:01:16,900 --> 00:01:21,940
+o portal oferece. Guia comercial é a
+
+35
+00:01:19,739 --> 00:01:24,300
+ficha da sua empresa no guia da cidade,
+
+36
+00:01:21,940 --> 00:01:26,660
+com contatos, fotos e as páginas de
+
+37
+00:01:24,300 --> 00:01:29,019
+serviços, cardápio ou catálogo.
+
+38
+00:01:26,660 --> 00:01:31,220
+Logo abaixo vem cupons, para o cupom da
+
+39
+00:01:29,019 --> 00:01:34,099
+vitrine de cupons. Ele aparece quando o
+
+40
+00:01:31,220 --> 00:01:36,139
+seu plano do guia inclui cupom. Agenda
+
+41
+00:01:34,099 --> 00:01:38,540
+de eventos é para divulgar shows,
+
+42
+00:01:36,139 --> 00:01:40,860
+festas, cursos e qualquer evento. Ali
+
+43
+00:01:38,540 --> 00:01:43,699
+você paga por evento. Em vagas de
+
+44
+00:01:40,860 --> 00:01:45,980
+emprego, você publica suas vagas. E logo
+
+45
+00:01:43,699 --> 00:01:48,260
+abaixo, fica o banco de currículos para
+
+46
+00:01:45,980 --> 00:01:50,260
+buscar candidatos da cidade.
+
+47
+00:01:48,260 --> 00:01:52,580
+Banners publicitários é onde você
+
+48
+00:01:50,260 --> 00:01:55,099
+contrata e acompanha os seus anúncios
+
+49
+00:01:52,580 --> 00:01:57,139
+nos espaços do portal. Em ofertas
+
+50
+00:01:55,099 --> 00:01:59,532
+relâmpago, você anuncia a mercadoria
+
+51
+00:01:57,139 --> 00:02:02,532
+parada da sua loja, com desconto e
+
+52
+00:01:59,532 --> 00:02:04,732
+curto. Em notícias, você contrata uma
+
+53
+00:02:02,532 --> 00:02:07,212
+matéria patrocinada sobre a sua empresa
+
+54
+00:02:04,732 --> 00:02:09,852
+e em classificados, anuncia produtos e
+
+55
+00:02:07,212 --> 00:02:12,332
+serviços. Ao lado de cada item, a
+
+56
+00:02:09,852 --> 00:02:14,612
+etiqueta mostra o seu plano e a bolinha
+
+57
+00:02:12,332 --> 00:02:16,092
+colorida marca a área que você escolheu
+
+58
+00:02:14,612 --> 00:02:17,852
+ao se cadastrar.
+
+59
+00:02:16,092 --> 00:02:20,052
+No grupo orçamentos, em pedidos
+
+60
+00:02:17,852 --> 00:02:22,172
+recebidos, chegam os pedidos de quem
+
+61
+00:02:20,052 --> 00:02:25,092
+procura o seu serviço. A bolinha
+
+62
+00:02:22,172 --> 00:02:27,132
+vermelha conta os novos. Se a sua loja
+
+63
+00:02:25,092 --> 00:02:29,592
+tem delivery, aparece também o grupo
+
+64
+00:02:27,132 --> 00:02:31,572
+delivery com a fila de pedidos.
+
+65
+00:02:29,592 --> 00:02:34,172
+Em minha conta, a tela minha empresa
+
+66
+00:02:31,572 --> 00:02:36,932
+guarda a logo, a descrição e os contatos
+
+67
+00:02:34,172 --> 00:02:39,092
+que valem para tudo o que você publica.
+
+68
+00:02:36,932 --> 00:02:41,592
+Planos e assinaturas mostra os seus
+
+69
+00:02:39,092 --> 00:02:44,472
+planos e o que mais dá para contratar. E
+
+70
+00:02:41,592 --> 00:02:46,832
+em segurança, você troca a sua senha. Em
+
+71
+00:02:44,472 --> 00:02:48,832
+várias telas, um cartão no topo traz um
+
+72
+00:02:46,832 --> 00:02:51,912
+vídeo curto explicando a tela. É só
+
+73
+00:02:48,832 --> 00:02:54,352
+clicar para assistir. Precisa de ajuda?
+
+74
+00:02:51,912 --> 00:02:56,992
+O botão de suporte fica sempre no canto
+
+75
+00:02:54,352 --> 00:02:58,992
+inferior direito. Dependendo do portal,
+
+76
+00:02:56,992 --> 00:03:01,632
+ele abre o assistente com inteligência
+
+77
+00:02:58,992 --> 00:03:02,792
+artificial ou WhatsApp do suporte.
+
+78
+00:03:01,632 --> 00:03:04,832
+Pronto.
+
+79
+00:03:02,792 --> 00:03:06,992
+Agora você já sabe onde encontrar cada
+
+80
+00:03:04,832 --> 00:03:09,792
+coisa. Escolha a área que quer usar e
+
+81
+00:03:06,992 --> 00:03:09,792
+assista ao vídeo dela.
+

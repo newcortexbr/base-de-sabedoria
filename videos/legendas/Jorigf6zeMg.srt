@@ -1,0 +1,360 @@
+1
+00:00:00,140 --> 00:00:05,019
+Com a agenda de eventos, você divulga os
+
+2
+00:00:02,299 --> 00:00:06,820
+shows, as feiras e as festas da cidade,
+
+3
+00:00:05,019 --> 00:00:09,380
+cada um com uma página própria no
+
+4
+00:00:06,820 --> 00:00:11,380
+portal. Antes, confira se o módulo
+
+5
+00:00:09,380 --> 00:00:12,060
+agenda de eventos está liberado no seu
+
+6
+00:00:11,380 --> 00:00:14,380
+portal.
+
+7
+00:00:12,060 --> 00:00:17,219
+Sem ele, o item eventos não aparece no
+
+8
+00:00:14,380 --> 00:00:19,899
+menu. No menu lateral, abra guia
+
+9
+00:00:17,219 --> 00:00:22,500
+turístico e eventos e clique em eventos.
+
+10
+00:00:19,899 --> 00:00:24,860
+O aviso amarelo lembra que o organizador
+
+11
+00:00:22,500 --> 00:00:27,020
+pode cadastrar o evento sozinho. Use o
+
+12
+00:00:24,860 --> 00:00:29,459
+painel quando for cadastrar no lugar
+
+13
+00:00:27,020 --> 00:00:32,099
+dele. Clique em novo evento. O
+
+14
+00:00:29,459 --> 00:00:34,259
+formulário abre no lugar da lista. Em
+
+15
+00:00:32,099 --> 00:00:36,459
+título, escreva o nome do evento, como
+
+16
+00:00:34,259 --> 00:00:38,860
+Festival de Jazz de Vitória.
+
+17
+00:00:36,459 --> 00:00:41,259
+Em data, escolha o dia. Se durar mais de
+
+18
+00:00:38,860 --> 00:00:43,979
+um dia, preencha a data de término e ele
+
+19
+00:00:41,259 --> 00:00:47,340
+fica no ar até o último dia. Em horário,
+
+20
+00:00:43,979 --> 00:00:49,680
+escreva do seu jeito, como das 19 às 23
+
+21
+00:00:47,340 --> 00:00:52,720
+horas. Em local, o nome do lugar, como
+
+22
+00:00:49,680 --> 00:00:54,880
+Praça dos Namorados. Digite o CEP. Se
+
+23
+00:00:52,720 --> 00:00:56,400
+ele for de uma cidade do portal, a
+
+24
+00:00:54,880 --> 00:00:59,240
+cidade e o endereço são preenchidos
+
+25
+00:00:56,400 --> 00:01:01,720
+sozinhos. Confira a cidade e escolha a
+
+26
+00:00:59,240 --> 00:01:04,080
+categoria, como shows e música.
+
+27
+00:01:01,720 --> 00:01:06,760
+Em organizador, escolha quem promove o
+
+28
+00:01:04,080 --> 00:01:09,400
+evento. O link gerenciar, ao lado, abre
+
+29
+00:01:06,760 --> 00:01:11,360
+a lista de organizadores. Agora foto de
+
+30
+00:01:09,400 --> 00:01:13,360
+capa. Clique em escolher foto.
+
+31
+00:01:11,360 --> 00:01:16,199
+Sem capa, o evento usa um fundo padrão
+
+32
+00:01:13,360 --> 00:01:18,519
+no site. Logo abaixo fica a galeria de
+
+33
+00:01:16,199 --> 00:01:20,559
+fotos e vídeos. Clique em adicionar
+
+34
+00:01:18,519 --> 00:01:21,519
+fotos e escolha várias imagens de uma
+
+35
+00:01:20,559 --> 00:01:23,519
+vez.
+
+36
+00:01:21,519 --> 00:01:25,519
+Para pôr um vídeo, clique em vídeo do
+
+37
+00:01:23,519 --> 00:01:28,040
+YouTube, cole o link e clique em
+
+38
+00:01:25,519 --> 00:01:30,440
+adicionar vídeo. Tudo é enviado quando
+
+39
+00:01:28,040 --> 00:01:32,720
+você salvar o evento. Em endereço
+
+40
+00:01:30,440 --> 00:01:34,879
+completo, confira a rua, o bairro e a
+
+41
+00:01:32,720 --> 00:01:37,639
+cidade. O mapa da página do evento sai
+
+42
+00:01:34,879 --> 00:01:39,879
+daqui. Em organização, escreva quem
+
+43
+00:01:37,639 --> 00:01:41,480
+organiza, caso ele não esteja na lista
+
+44
+00:01:39,879 --> 00:01:43,480
+de organizadores.
+
+45
+00:01:41,480 --> 00:01:45,559
+Em preço ingresso, escreva como é a
+
+46
+00:01:43,480 --> 00:01:48,440
+entrada, como entrada gratuita.
+
+47
+00:01:45,559 --> 00:01:50,680
+Em branco, o preço não aparece. Em link
+
+48
+00:01:48,440 --> 00:01:52,800
+de compra de ingresso ou rede social,
+
+49
+00:01:50,680 --> 00:01:55,400
+cole o site do ingresso ou Instagram do
+
+50
+00:01:52,800 --> 00:01:58,000
+evento. Ele vira um botão na página.
+
+51
+00:01:55,400 --> 00:02:00,692
+Em WhatsApp de contato, coloque o número
+
+52
+00:01:58,000 --> 00:02:02,652
+para o público tirar dúvidas. esconder o
+
+53
+00:02:00,692 --> 00:02:04,652
+número do site, desmarque mostrar
+
+54
+00:02:02,652 --> 00:02:06,972
+telefone publicamente.
+
+55
+00:02:04,652 --> 00:02:09,011
+Tem um vídeo de divulgação? Cole o link
+
+56
+00:02:06,972 --> 00:02:11,612
+em vídeo do evento. Ele aparece num
+
+57
+00:02:09,011 --> 00:02:14,092
+bloco próprio, abaixo da galeria.
+
+58
+00:02:11,612 --> 00:02:16,332
+Em descrição, conte as atrações e o que
+
+59
+00:02:14,092 --> 00:02:18,772
+o público vai encontrar. Agora a
+
+60
+00:02:16,332 --> 00:02:21,092
+programação. Clique em adicionar item e
+
+61
+00:02:18,772 --> 00:02:22,252
+preencha o dia, o horário, o título e o
+
+62
+00:02:21,092 --> 00:02:23,812
+subtítulo.
+
+63
+00:02:22,252 --> 00:02:26,012
+Só o horário e o título são
+
+64
+00:02:23,812 --> 00:02:28,412
+obrigatórios. Clique em salvar item e
+
+65
+00:02:26,012 --> 00:02:30,012
+repita para cada atração. Marque
+
+66
+00:02:28,412 --> 00:02:32,772
+destaque no item para ele sair em
+
+67
+00:02:30,012 --> 00:02:35,092
+ As setas mudam a ordem e editar
+
+68
+00:02:32,772 --> 00:02:37,372
+e excluir ajustam cada item.
+
+69
+00:02:35,092 --> 00:02:39,252
+Mais abaixo, marque destaque para o
+
+70
+00:02:37,372 --> 00:02:42,292
+evento entrar no carrossel eventos em
+
+71
+00:02:39,252 --> 00:02:44,532
+destaque, no topo da agenda do site.
+
+72
+00:02:42,292 --> 00:02:46,372
+Deixe ativo marcado. Desmarcado, o
+
+73
+00:02:44,532 --> 00:02:49,172
+evento sai do ar na hora.
+
+74
+00:02:46,372 --> 00:02:51,212
+No bloco SO, preencha o título SO e a
+
+75
+00:02:49,172 --> 00:02:53,892
+descrição SO com as palavras que a
+
+76
+00:02:51,212 --> 00:02:55,852
+pessoa buscaria no Google. Em branco, o
+
+77
+00:02:53,892 --> 00:02:56,892
+portal usa o título e a descrição do
+
+78
+00:02:55,852 --> 00:02:59,212
+evento.
+
+79
+00:02:56,892 --> 00:03:01,652
+Clique em salvar. Aparece o aviso evento
+
+80
+00:02:59,212 --> 00:03:04,172
+cadastrado. Pronto, o evento já está na
+
+81
+00:03:01,652 --> 00:03:06,532
+agenda. No site, a página do evento
+
+82
+00:03:04,172 --> 00:03:08,772
+mostra a data em destaque, o local e os
+
+83
+00:03:06,532 --> 00:03:09,812
+botões de ingresso, WhatsApp e como
+
+84
+00:03:08,772 --> 00:03:11,652
+chegar.
+
+85
+00:03:09,812 --> 00:03:14,012
+Mais abaixo vem sobre o evento, a
+
+86
+00:03:11,652 --> 00:03:16,732
+programação completa, a galeria, o vídeo
+
+87
+00:03:14,012 --> 00:03:19,012
+do evento e o mapa da localização.
+
+88
+00:03:16,732 --> 00:03:20,892
+Pronto. Agora o seu portal tem uma
+
+89
+00:03:19,012 --> 00:03:24,852
+agenda completa, com uma página
+
+90
+00:03:20,892 --> 00:03:24,852
+caprichada para cada evento da cidade.
+

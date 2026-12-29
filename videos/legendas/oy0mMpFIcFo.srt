@@ -1,0 +1,264 @@
+1
+00:00:00,119 --> 00:00:04,800
+No turismo, o anunciante aparece dentro
+
+2
+00:00:02,440 --> 00:00:06,800
+da página de um ponto turístico ou de um
+
+3
+00:00:04,800 --> 00:00:09,840
+roteiro, bem na hora em que o turista
+
+4
+00:00:06,800 --> 00:00:12,239
+decide onde comer, dormir e comprar.
+
+5
+00:00:09,840 --> 00:00:14,560
+Para usar, o módulo de turismo precisa
+
+6
+00:00:12,239 --> 00:00:16,399
+estar ligado, com pontos turísticos e
+
+7
+00:00:14,560 --> 00:00:18,479
+roteiros cadastrados.
+
+8
+00:00:16,399 --> 00:00:20,760
+No menu lateral, clique em banners
+
+9
+00:00:18,479 --> 00:00:23,600
+publicitários e em novo banner. Em
+
+10
+00:00:20,760 --> 00:00:26,120
+posição, digite turístico no filtro. São
+
+11
+00:00:23,600 --> 00:00:28,200
+três posições especiais: dentro da
+
+12
+00:00:26,120 --> 00:00:29,959
+página de um ponto, lateral da página de
+
+13
+00:00:28,200 --> 00:00:32,000
+um ponto e dentro da página de um
+
+14
+00:00:29,959 --> 00:00:34,200
+roteiro em carrossel.
+
+15
+00:00:32,000 --> 00:00:36,680
+Dentro da página do ponto cabem até três
+
+16
+00:00:34,200 --> 00:00:39,240
+anunciantes, lado a lado. Na lateral,
+
+17
+00:00:36,680 --> 00:00:41,400
+cabe um anunciante por ponto. Esses
+
+18
+00:00:39,240 --> 00:00:43,759
+espaços a empresa não compra sozinha
+
+19
+00:00:41,400 --> 00:00:46,439
+pela área do cliente. Você combina com o
+
+20
+00:00:43,759 --> 00:00:48,959
+anunciante e cadastra o banner aqui.
+
+21
+00:00:46,439 --> 00:00:53,560
+Escolha dentro da página de um ponto. A
+
+22
+00:00:48,959 --> 00:00:55,959
+arte é um card de 1200 por 675 pixels.
+
+23
+00:00:53,560 --> 00:00:58,080
+Em ponto turístico, escolha o ponto,
+
+24
+00:00:55,959 --> 00:01:00,479
+como o Convento da Penha. Deixando em
+
+25
+00:00:58,080 --> 00:01:03,000
+branco, o banner aparece nos pontos que
+
+26
+00:01:00,479 --> 00:01:05,279
+ainda não tem anunciante próprio. Em
+
+27
+00:01:03,000 --> 00:01:07,279
+texto acima do banner, escreva o título
+
+28
+00:01:05,279 --> 00:01:09,839
+do card, como onde almoçar, onde
+
+29
+00:01:07,279 --> 00:01:12,440
+hospedar ou onde comprar. São até 40
+
+30
+00:01:09,839 --> 00:01:14,519
+caracteres. Em empresa do guia, que é
+
+31
+00:01:12,440 --> 00:01:16,879
+opcional, ligue o banner a uma empresa
+
+32
+00:01:14,519 --> 00:01:19,279
+do guia comercial. Com a localização
+
+33
+00:01:16,879 --> 00:01:21,120
+cadastrada, o site calcula a distância
+
+34
+00:01:19,279 --> 00:01:23,440
+até o ponto sozinho.
+
+35
+00:01:21,120 --> 00:01:25,839
+Se a empresa não estiver no guia ou não
+
+36
+00:01:23,440 --> 00:01:28,800
+tiver a localização, digite a distância
+
+37
+00:01:25,839 --> 00:01:30,519
+em quilômetros em distância digitada. E
+
+38
+00:01:28,800 --> 00:01:33,080
+o que aparece no card, preencha o
+
+39
+00:01:30,519 --> 00:01:35,720
+WhatsApp, que vira o botão contato, e o
+
+40
+00:01:33,080 --> 00:01:38,319
+endereço, que vira o botão como chegar.
+
+41
+00:01:35,720 --> 00:01:40,800
+Em branco, o botão não aparece. Preencha
+
+42
+00:01:38,319 --> 00:01:43,919
+os dados da venda e as datas e clique em
+
+43
+00:01:40,800 --> 00:01:45,959
+salvar banner. Pronto! No site, o card
+
+44
+00:01:43,919 --> 00:01:48,919
+do anunciante aparece na página do ponto
+
+45
+00:01:45,959 --> 00:01:51,199
+com o título, a distância e os botões.
+
+46
+00:01:48,919 --> 00:01:53,639
+O turista clica em contato e já cai no
+
+47
+00:01:51,199 --> 00:01:56,639
+WhatsApp do restaurante com uma mensagem
+
+48
+00:01:53,639 --> 00:01:58,559
+pronta. Agora, o roteiro. Em posição,
+
+49
+00:01:56,639 --> 00:01:59,972
+escolha dentro da página de um roteiro
+
+50
+00:01:58,559 --> 00:02:02,892
+em carrossel.
+
+51
+00:01:59,972 --> 00:02:05,092
+Em roteiro sugerido, escolha o roteiro.
+
+52
+00:02:02,892 --> 00:02:07,612
+Em branco, o banner vai para os roteiros
+
+53
+00:02:05,092 --> 00:02:09,932
+que ainda não têm anunciante próprio.
+
+54
+00:02:07,612 --> 00:02:12,212
+Aqui os anunciantes se revezam, um de
+
+55
+00:02:09,932 --> 00:02:14,732
+cada vez. Não há limite de anunciantes,
+
+56
+00:02:12,212 --> 00:02:17,372
+mas quanto mais anunciantes, menos tempo
+
+57
+00:02:14,732 --> 00:02:21,412
+cada um aparece. A arte do roteiro é
+
+58
+00:02:17,372 --> 00:02:24,092
+mais baixa, 1260 por 300 pixels, e ela
+
+59
+00:02:21,412 --> 00:02:26,252
+também pode ter o texto acima do banner.
+
+60
+00:02:24,092 --> 00:02:28,852
+Na lista de banners, cada linha mostra o
+
+61
+00:02:26,252 --> 00:02:31,092
+texto e o ponto ou o roteiro escolhido.
+
+62
+00:02:28,852 --> 00:02:34,212
+Quando não há escolha, aparece a palavra
+
+63
+00:02:31,092 --> 00:02:36,572
+reserva. Pronto! Agora você vende o
+
+64
+00:02:34,212 --> 00:02:38,652
+espaço certo para o restaurante, a
+
+65
+00:02:36,572 --> 00:02:42,012
+pousada e a loja de lembrancinhas, bem
+
+66
+00:02:38,652 --> 00:02:42,012
+na página que o turista está lendo.
+

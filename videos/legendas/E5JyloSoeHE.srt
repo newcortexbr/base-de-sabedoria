@@ -1,0 +1,176 @@
+1
+00:00:00,180 --> 00:00:04,659
+Vagas de emprego atraem muita gente para
+
+2
+00:00:02,180 --> 00:00:07,659
+o portal. Vamos ver como acompanhar
+
+3
+00:00:04,659 --> 00:00:10,020
+todas as vagas publicadas num lugar só.
+
+4
+00:00:07,659 --> 00:00:13,060
+No menu lateral, abra vagas de emprego e
+
+5
+00:00:10,020 --> 00:00:15,020
+clique em listar vagas. No topo, o aviso
+
+6
+00:00:13,060 --> 00:00:17,500
+lembra que a empresa pode se cadastrar
+
+7
+00:00:15,020 --> 00:00:19,819
+de graça e publicar as próprias vagas.
+
+8
+00:00:17,500 --> 00:00:22,540
+Clique em copiar link ou em enviar no
+
+9
+00:00:19,819 --> 00:00:25,420
+WhatsApp. Se você já conhece o aviso,
+
+10
+00:00:22,540 --> 00:00:27,739
+clique em entendi, não mostrar de novo.
+
+11
+00:00:25,420 --> 00:00:30,579
+Logo abaixo aparecem todas as vagas do
+
+12
+00:00:27,739 --> 00:00:32,700
+portal com o total embaixo do título.
+
+13
+00:00:30,579 --> 00:00:35,099
+Cada linha mostra o cargo e a empresa, a
+
+14
+00:00:32,700 --> 00:00:37,860
+área, o local, o tipo de contrato, os
+
+15
+00:00:35,099 --> 00:00:40,419
+cliques no WhatsApp e o status. Vagas
+
+16
+00:00:37,860 --> 00:00:42,580
+urgentes e em destaque ganham um selo
+
+17
+00:00:40,419 --> 00:00:44,180
+para você identificar na hora.
+
+18
+00:00:42,580 --> 00:00:46,939
+Clique na linha para abrir a vaga no
+
+19
+00:00:44,180 --> 00:00:49,180
+site, numa aba nova. Para achar uma
+
+20
+00:00:46,939 --> 00:00:51,939
+vaga, digite o cargo ou a empresa na
+
+21
+00:00:49,180 --> 00:00:54,060
+busca e clique em filtrar. Você também
+
+22
+00:00:51,939 --> 00:00:56,580
+pode filtrar por área e por status,
+
+23
+00:00:54,060 --> 00:00:57,740
+ativa, pausada, encerrada, pendente ou
+
+24
+00:00:56,580 --> 00:00:59,819
+reprovada.
+
+25
+00:00:57,740 --> 00:01:02,259
+A pílula de status é um atalho. Um
+
+26
+00:00:59,819 --> 00:01:05,139
+clique encerra a vaga ativa ou coloca de
+
+27
+00:01:02,259 --> 00:01:07,260
+volta no ar. Se a vaga estiver pendente,
+
+28
+00:01:05,139 --> 00:01:09,980
+o clique pergunta se você quer aprovar e
+
+29
+00:01:07,260 --> 00:01:13,099
+publicar. Clique em publicar e ela entra
+
+30
+00:01:09,980 --> 00:01:15,900
+no ar. Em sites, você vê o desempenho da
+
+31
+00:01:13,099 --> 00:01:17,500
+vaga. Temos um vídeo só sobre essa tela.
+
+32
+00:01:15,900 --> 00:01:18,599
+Em editar, você muda qualquer
+
+33
+00:01:17,500 --> 00:01:21,019
+informação.
+
+34
+00:01:18,599 --> 00:01:23,900
+E em excluir, você apaga a vaga de vez.
+
+35
+00:01:21,019 --> 00:01:26,260
+O portal pede confirmação antes. No topo
+
+36
+00:01:23,900 --> 00:01:28,019
+ficam os atalhos gerenciar áreas, buscar
+
+37
+00:01:26,260 --> 00:01:30,139
+com IA e nova vaga.
+
+38
+00:01:28,019 --> 00:01:32,139
+As vagas que as empresas enviam pela
+
+39
+00:01:30,139 --> 00:01:35,300
+área delas também podem esperar a sua
+
+40
+00:01:32,139 --> 00:01:37,139
+aprovação em aprovações e denúncias.
+
+41
+00:01:35,300 --> 00:01:39,379
+Tudo que está ativo aqui aparece na
+
+42
+00:01:37,139 --> 00:01:41,779
+página de vagas do seu portal.
+
+43
+00:01:39,379 --> 00:01:45,500
+Pronto, agora você já sabe acompanhar e
+
+44
+00:01:41,779 --> 00:01:45,500
+organizar as vagas do seu portal.
+

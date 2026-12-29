@@ -1,0 +1,436 @@
+1
+00:00:00,119 --> 00:00:04,199
+As categorias do guia comercial
+
+2
+00:00:01,960 --> 00:00:06,679
+organizam as empresas do seu portal e
+
+3
+00:00:04,199 --> 00:00:09,319
+são elas que decidem o que cada empresa
+
+4
+00:00:06,679 --> 00:00:11,800
+pode mostrar na página dela. No menu
+
+5
+00:00:09,319 --> 00:00:14,279
+lateral, abra guia comercial. Ali estão
+
+6
+00:00:11,800 --> 00:00:16,479
+listar empresas, gerenciar categorias,
+
+7
+00:00:14,279 --> 00:00:18,520
+gerenciar subcategorias e cupons de
+
+8
+00:00:16,479 --> 00:00:20,840
+desconto. Comece por gerenciar
+
+9
+00:00:18,520 --> 00:00:22,600
+categorias. A lista mostra cada
+
+10
+00:00:20,840 --> 00:00:24,879
+categoria com o ícone, o que ela
+
+11
+00:00:22,600 --> 00:00:27,500
+oferece, quantas empresas usam, se
+
+12
+00:00:24,879 --> 00:00:29,280
+aparece no orçamento e o status.
+
+13
+00:00:27,500 --> 00:00:31,600
+Embaixo do nome fica o endereço da
+
+14
+00:00:29,280 --> 00:00:33,880
+categoria no site. Ele não muda quando
+
+15
+00:00:31,600 --> 00:00:36,759
+você troca o nome e em cada linha você
+
+16
+00:00:33,880 --> 00:00:39,340
+pode editar ou excluir. Para criar uma
+
+17
+00:00:36,759 --> 00:00:41,419
+categoria, clique em nova categoria. Dê
+
+18
+00:00:39,340 --> 00:00:44,180
+um nome e escolha um ícone. Dá para
+
+19
+00:00:41,419 --> 00:00:46,740
+buscar o ícone pelo nome. Marque ativa
+
+20
+00:00:44,180 --> 00:00:48,659
+para a categoria aparecer no site.
+
+21
+00:00:46,740 --> 00:00:50,979
+Aparece no formulário de orçamento já
+
+22
+00:00:48,659 --> 00:00:53,700
+vem marcada. Deixe assim quando as
+
+23
+00:00:50,979 --> 00:00:56,619
+empresas prestam serviço como pintor ou
+
+24
+00:00:53,700 --> 00:00:59,540
+eletricista. Para restaurantes e lojas,
+
+25
+00:00:56,619 --> 00:01:02,020
+desmarque. Assim, nenhuma subcategoria
+
+26
+00:00:59,540 --> 00:01:04,300
+dela aparece para quem pede orçamento.
+
+27
+00:01:02,020 --> 00:01:06,940
+Escolha também uma cor. Ela aparece no
+
+28
+00:01:04,300 --> 00:01:09,459
+ícone da categoria em todo o portal.
+
+29
+00:01:06,940 --> 00:01:11,900
+Agora, a parte mais importante. O que as
+
+30
+00:01:09,459 --> 00:01:13,819
+empresas desta categoria oferecem? É
+
+31
+00:01:11,900 --> 00:01:16,459
+aqui que você escolhe os recursos da
+
+32
+00:01:13,819 --> 00:01:19,220
+página das empresas. Cardápio para
+
+33
+00:01:16,459 --> 00:01:21,220
+restaurante, bar e lanchonete. Delivery
+
+34
+00:01:19,220 --> 00:01:23,379
+para quem aceita pedido pelo site e
+
+35
+00:01:21,220 --> 00:01:24,620
+acomodações para hotel, pousada e
+
+36
+00:01:23,379 --> 00:01:26,940
+hospedagem.
+
+37
+00:01:24,620 --> 00:01:28,980
+Esses três você liga conforme o tipo de
+
+38
+00:01:26,940 --> 00:01:31,940
+negócio. Na lista de categorias,
+
+39
+00:01:28,980 --> 00:01:34,260
+acomodações aparece com o selo quartos.
+
+40
+00:01:31,940 --> 00:01:36,379
+Já serviços, equipe e catálogo de
+
+41
+00:01:34,260 --> 00:01:38,739
+produtos valem para qualquer categoria,
+
+42
+00:01:36,379 --> 00:01:41,260
+por isso vem marcados e travados. No
+
+43
+00:01:38,739 --> 00:01:43,739
+plano grátis, eles não aparecem. Por
+
+44
+00:01:41,260 --> 00:01:46,099
+exemplo, criando a categoria pizzarias,
+
+45
+00:01:43,739 --> 00:01:48,019
+marque cardápio e delivery e clique em
+
+46
+00:01:46,099 --> 00:01:50,220
+salvar. Pronto.
+
+47
+00:01:48,019 --> 00:01:52,540
+Toda pizzaria dessa categoria já pode
+
+48
+00:01:50,220 --> 00:01:55,139
+montar o cardápio e receber pedidos pelo
+
+49
+00:01:52,540 --> 00:01:58,019
+portal. Para mudar uma categoria que já
+
+50
+00:01:55,139 --> 00:01:59,300
+existe, clique em editar ou na própria
+
+51
+00:01:58,019 --> 00:02:02,212
+linha da lista.
+
+52
+00:01:59,300 --> 00:02:04,692
+Atenção. Se desmarcar um recurso numa
+
+53
+00:02:02,212 --> 00:02:06,612
+categoria com empresas, o portal avisa
+
+54
+00:02:04,692 --> 00:02:08,932
+quantas serão afetadas e o que deixa de
+
+55
+00:02:06,612 --> 00:02:11,372
+aparecer. Clique em alterar para
+
+56
+00:02:08,932 --> 00:02:13,732
+confirmar. O conteúdo não é apagado, só
+
+57
+00:02:11,372 --> 00:02:16,212
+sai do site e volta se você marcar de
+
+58
+00:02:13,732 --> 00:02:18,772
+novo. E se desmarcar ativa numa
+
+59
+00:02:16,212 --> 00:02:20,692
+categoria com empresas, o portal pede
+
+60
+00:02:18,772 --> 00:02:22,932
+para confirmar em desativar.
+
+61
+00:02:20,692 --> 00:02:25,772
+Essas empresas saem do guia enquanto ela
+
+62
+00:02:22,932 --> 00:02:27,372
+estiver inativa. No site, cada recurso
+
+63
+00:02:25,772 --> 00:02:29,692
+marcado vira uma aba na página da
+
+64
+00:02:27,372 --> 00:02:31,892
+empresa, como cardápio, serviços,
+
+65
+00:02:29,692 --> 00:02:33,852
+equipe, quartos e catálogo.
+
+66
+00:02:31,892 --> 00:02:35,772
+Num restaurante, aparece o bloco
+
+67
+00:02:33,852 --> 00:02:38,212
+cardápio digital com o botão ver
+
+68
+00:02:35,772 --> 00:02:41,332
+cardápio completo e o botão pedir pelo
+
+69
+00:02:38,212 --> 00:02:43,372
+delivery online. Numa pousada, aparecem
+
+70
+00:02:41,332 --> 00:02:45,252
+os quartos e suítes com o preço por
+
+71
+00:02:43,372 --> 00:02:47,492
+noite e o botão reservar.
+
+72
+00:02:45,252 --> 00:02:50,132
+Cada recurso tem um vídeo próprio.
+
+73
+00:02:47,492 --> 00:02:52,332
+Agora, as subcategorias. Elas detalham
+
+74
+00:02:50,132 --> 00:02:54,732
+cada categoria. Dentro de restaurantes,
+
+75
+00:02:52,332 --> 00:02:57,172
+por exemplo, você pode ter pizzarias,
+
+76
+00:02:54,732 --> 00:02:59,172
+comida japonesa e churrascarias.
+
+77
+00:02:57,172 --> 00:03:01,212
+No menu, clique em gerenciar
+
+78
+00:02:59,172 --> 00:03:03,452
+subcategorias. À esquerda ficam as
+
+79
+00:03:01,212 --> 00:03:06,172
+categorias com quantas subcategorias
+
+80
+00:03:03,452 --> 00:03:08,532
+cada uma tem. A bolinha amarela mostra a
+
+81
+00:03:06,172 --> 00:03:11,052
+categoria que está fora do orçamento.
+
+82
+00:03:08,532 --> 00:03:13,012
+E para achar uma subcategoria, digite em
+
+83
+00:03:11,052 --> 00:03:15,412
+buscar subcategoria.
+
+84
+00:03:13,012 --> 00:03:18,092
+Cada categoria mostra as subcategorias
+
+85
+00:03:15,412 --> 00:03:20,492
+dela, quantas empresas estão em cada uma
+
+86
+00:03:18,092 --> 00:03:22,532
+e quantas aparecem no orçamento.
+
+87
+00:03:20,492 --> 00:03:24,972
+Na coluna orçamento, a chave de cada
+
+88
+00:03:22,532 --> 00:03:27,452
+linha liga ou desliga. Ao lado, você lê
+
+89
+00:03:24,972 --> 00:03:30,212
+aparece, não aparece ou fora categoria
+
+90
+00:03:27,452 --> 00:03:32,932
+desmarcada. Para mudar todas de uma vez,
+
+91
+00:03:30,212 --> 00:03:35,212
+use marcar todas ou desmarcar todas. Com
+
+92
+00:03:32,932 --> 00:03:37,692
+uma busca feita, o botão vira marcar as
+
+93
+00:03:35,212 --> 00:03:40,532
+exibidas. Quando a categoria está fora
+
+94
+00:03:37,692 --> 00:03:42,452
+do orçamento, aparece o aviso amarelo.
+
+95
+00:03:40,532 --> 00:03:44,732
+Clique em incluir no orçamento para
+
+96
+00:03:42,452 --> 00:03:47,492
+ligar a categoria ali mesmo.
+
+97
+00:03:44,732 --> 00:03:49,972
+Para criar, clique em nova subcategoria.
+
+98
+00:03:47,492 --> 00:03:51,852
+Escolha a categoria, dê um nome, marque
+
+99
+00:03:49,972 --> 00:03:53,812
+subcategoria ativa e aparece no
+
+100
+00:03:51,852 --> 00:03:54,852
+formulário de orçamento e clique em
+
+101
+00:03:53,812 --> 00:03:57,092
+salvar.
+
+102
+00:03:54,852 --> 00:03:59,212
+Na linha, o lápis edita e a lixeira
+
+103
+00:03:57,092 --> 00:04:01,012
+exclui. Se houver empresas nela, o
+
+104
+00:03:59,212 --> 00:04:02,574
+portal avisa que elas vão ficar sem
+
+105
+00:04:01,012 --> 00:04:05,014
+subcategoria.
+
+106
+00:04:02,574 --> 00:04:07,454
+Pronto, categorias bem configuradas
+
+107
+00:04:05,014 --> 00:04:09,734
+deixam cada empresa com a página certa e
+
+108
+00:04:07,454 --> 00:04:12,214
+o seu portal muito mais completo para o
+
+109
+00:04:09,734 --> 00:04:12,214
+visitante.
+

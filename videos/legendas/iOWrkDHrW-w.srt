@@ -1,0 +1,448 @@
+1
+00:00:00,119 --> 00:00:04,480
+Neste vídeo você vai cuidar dos álbuns
+
+2
+00:00:02,279 --> 00:00:07,360
+que já criou, completar o seu perfil
+
+3
+00:00:04,480 --> 00:00:10,000
+público e ver os seus números. Entre na
+
+4
+00:00:07,360 --> 00:00:12,439
+sua área e clique em meus álbuns. Cada
+
+5
+00:00:10,000 --> 00:00:14,479
+álbum é um cartão com a capa, o título,
+
+6
+00:00:12,439 --> 00:00:15,500
+a data, a quantidade de fotos e a
+
+7
+00:00:14,479 --> 00:00:17,639
+situação.
+
+8
+00:00:15,500 --> 00:00:19,879
+Rascunho é o álbum que você ainda não
+
+9
+00:00:17,639 --> 00:00:22,360
+terminou. Clique em continuar para
+
+10
+00:00:19,879 --> 00:00:24,520
+seguir de onde parou. Processando quer
+
+11
+00:00:22,360 --> 00:00:27,440
+dizer que o portal está preparando as
+
+12
+00:00:24,520 --> 00:00:29,600
+fotos. A barra mostra o andamento.
+
+13
+00:00:27,440 --> 00:00:32,279
+Aguardando revisão está com o dono do
+
+14
+00:00:29,600 --> 00:00:35,200
+portal. Publicado já está no site com o
+
+15
+00:00:32,279 --> 00:00:37,360
+número de visualizações. Recusado voltou
+
+16
+00:00:35,200 --> 00:00:38,500
+para você corrigir com o motivo escrito
+
+17
+00:00:37,360 --> 00:00:40,759
+no cartão.
+
+18
+00:00:38,500 --> 00:00:43,919
+E oculto está guardado, mas ninguém vê
+
+19
+00:00:40,759 --> 00:00:46,279
+no site. Tem muitos álbuns? Busque pelo
+
+20
+00:00:43,919 --> 00:00:48,720
+nome ou use o filtro situação. Para
+
+21
+00:00:46,279 --> 00:00:51,119
+corrigir um álbum, clique em editar.
+
+22
+00:00:48,720 --> 00:00:53,200
+Todas as etapas já vêm preenchidas.
+
+23
+00:00:51,119 --> 00:00:56,000
+Clique direto na etapa que você quer
+
+24
+00:00:53,200 --> 00:00:58,119
+mudar. Em fotos e capa, troque a capa
+
+25
+00:00:56,000 --> 00:00:59,400
+com o botão usar como capa ou envie
+
+26
+00:00:58,119 --> 00:01:01,520
+outra imagem.
+
+27
+00:00:59,400 --> 00:01:03,799
+Para colocar fotos novas, clique em
+
+28
+00:01:01,520 --> 00:01:06,279
+adicionar mais fotos. Se o álbum já está
+
+29
+00:01:03,799 --> 00:01:09,080
+publicado, elas entram no site direto,
+
+30
+00:01:06,279 --> 00:01:11,839
+sem nova revisão. Para tirar uma foto,
+
+31
+00:01:09,080 --> 00:01:13,919
+clique no X e confirme em excluir foto.
+
+32
+00:01:11,839 --> 00:01:16,839
+Ela sai do site na hora e isso não pode
+
+33
+00:01:13,919 --> 00:01:18,559
+ser desfeito. Cuidado com o patrocínio.
+
+34
+00:01:16,839 --> 00:01:20,839
+Se você incluir ou alterar um
+
+35
+00:01:18,559 --> 00:01:22,720
+patrocinador em um álbum no ar, ele sai
+
+36
+00:01:20,839 --> 00:01:23,720
+do site e volta para a revisão do
+
+37
+00:01:22,720 --> 00:01:25,959
+portal.
+
+38
+00:01:23,720 --> 00:01:28,639
+Essa regra só não vale para quem publica
+
+39
+00:01:25,959 --> 00:01:31,279
+direto. Terminou? Clique em salvar
+
+40
+00:01:28,639 --> 00:01:33,239
+alterações. Pronto! O álbum está
+
+41
+00:01:31,279 --> 00:01:34,319
+atualizado e o endereço continua o
+
+42
+00:01:33,239 --> 00:01:36,599
+mesmo.
+
+43
+00:01:34,319 --> 00:01:39,680
+De volta aos cartões, ver no site abre o
+
+44
+00:01:36,599 --> 00:01:41,639
+álbum como o morador vê. Link QR traz o
+
+45
+00:01:39,680 --> 00:01:44,319
+endereço, o QR code e o cartaz para
+
+46
+00:01:41,639 --> 00:01:46,800
+imprimir. Precisa tirar o álbum do ar?
+
+47
+00:01:44,319 --> 00:01:48,959
+Clique em ocultar e confirme. Nenhuma
+
+48
+00:01:46,800 --> 00:01:51,559
+foto é apagada e o botão mostrar traz o
+
+49
+00:01:48,959 --> 00:01:53,879
+álbum de volta. Se aparecer ocultado
+
+50
+00:01:51,559 --> 00:01:56,400
+pelo portal, foi o dono que tirou. Nesse
+
+51
+00:01:53,879 --> 00:01:57,900
+caso, fale com ele, porque só ele pode
+
+52
+00:01:56,400 --> 00:02:00,192
+mostrar de novo.
+
+53
+00:01:57,900 --> 00:02:02,592
+E se alguém pedir a remoção de uma foto,
+
+54
+00:02:00,192 --> 00:02:05,912
+sai do ar e o cartão avisa. Quem decide
+
+55
+00:02:02,592 --> 00:02:07,592
+é o dono do portal. Agora, o seu perfil.
+
+56
+00:02:05,912 --> 00:02:09,552
+Cada foto sua leva ao seu perfil
+
+57
+00:02:07,592 --> 00:02:10,792
+público, com as suas redes e todos os
+
+58
+00:02:09,552 --> 00:02:13,592
+seus álbuns.
+
+59
+00:02:10,792 --> 00:02:16,112
+No menu, clique em meu perfil público.
+
+60
+00:02:13,592 --> 00:02:17,912
+No topo, a porcentagem mostra quanto do
+
+61
+00:02:16,112 --> 00:02:20,832
+perfil já está pronto e o que falta
+
+62
+00:02:17,912 --> 00:02:23,392
+preencher. Em foto de perfil, clique em
+
+63
+00:02:20,832 --> 00:02:26,272
+adicionar foto. Use uma imagem quadrada
+
+64
+00:02:23,392 --> 00:02:28,072
+em que o seu rosto apareça bem. Arraste
+
+65
+00:02:26,272 --> 00:02:31,152
+os cantos para escolher a parte que
+
+66
+00:02:28,072 --> 00:02:33,672
+aparece e clique em usar esta foto. Em
+
+67
+00:02:31,152 --> 00:02:35,832
+foto de capa, use uma foto larga, na
+
+68
+00:02:33,672 --> 00:02:38,272
+horizontal, com o assunto no centro,
+
+69
+00:02:35,832 --> 00:02:40,752
+porque no celular ela aparece cortada.
+
+70
+00:02:38,272 --> 00:02:42,752
+Em quem é você, confira o nome e escreva
+
+71
+00:02:40,752 --> 00:02:46,272
+o cargo, como fotógrafo de eventos
+
+72
+00:02:42,752 --> 00:02:47,872
+esportivos. Na minibio, conte em poucas
+
+73
+00:02:46,272 --> 00:02:48,992
+linhas o que você fotografa e onde
+
+74
+00:02:47,872 --> 00:02:50,992
+atende.
+
+75
+00:02:48,992 --> 00:02:53,152
+Em redes e contato, preencha o que você
+
+76
+00:02:50,992 --> 00:02:55,592
+quer divulgar, site, Instagram,
+
+77
+00:02:53,152 --> 00:02:58,472
+Facebook, LinkedIn, WhatsApp e e-mail
+
+78
+00:02:55,592 --> 00:03:00,792
+público. Só aparece no site o que você
+
+79
+00:02:58,472 --> 00:03:03,472
+preencher. O WhatsApp é o caminho mais
+
+80
+00:03:00,792 --> 00:03:05,552
+curto para um cliente chamar você. Ao
+
+81
+00:03:03,472 --> 00:03:07,912
+lado, a prévia mostra como o perfil vai
+
+82
+00:03:05,552 --> 00:03:10,792
+ficar. Clique em salvar perfil. A
+
+83
+00:03:07,912 --> 00:03:13,472
+mudança vale na hora, sem aprovação.
+
+84
+00:03:10,792 --> 00:03:15,952
+Pronto, o seu perfil está no ar. Clique
+
+85
+00:03:13,472 --> 00:03:17,792
+em ver meu perfil no site para conferir.
+
+86
+00:03:15,952 --> 00:03:20,112
+O visitante vê a sua foto, a sua
+
+87
+00:03:17,792 --> 00:03:22,032
+história, as suas redes e todos os seus
+
+88
+00:03:20,112 --> 00:03:24,712
+álbuns em um só lugar.
+
+89
+00:03:22,032 --> 00:03:26,992
+Em link e QR code, copie o endereço do
+
+90
+00:03:24,712 --> 00:03:29,832
+perfil. Ele funciona como um portfólio
+
+91
+00:03:26,992 --> 00:03:32,232
+para mandar aos seus clientes. Agora, os
+
+92
+00:03:29,832 --> 00:03:33,872
+números. No menu, clique em desempenho.
+
+93
+00:03:32,232 --> 00:03:36,352
+Aqui aparecem só os seus álbuns
+
+94
+00:03:33,872 --> 00:03:38,792
+publicados. Os cartões mostram as
+
+95
+00:03:36,352 --> 00:03:41,752
+visualizações, as ações de download e as
+
+96
+00:03:38,792 --> 00:03:44,032
+fotos baixadas. Uma pessoa que baixa 20
+
+97
+00:03:41,752 --> 00:03:46,032
+fotos de uma vez conta como uma ação e
+
+98
+00:03:44,032 --> 00:03:48,392
+20 fotos baixadas.
+
+99
+00:03:46,032 --> 00:03:50,312
+O cartão em lote mostra a parte dos
+
+100
+00:03:48,392 --> 00:03:53,112
+downloads em que a pessoa levou várias
+
+101
+00:03:50,312 --> 00:03:55,352
+fotos juntas. Em por dia, escolha o
+
+102
+00:03:53,112 --> 00:03:56,712
+álbum e a métrica para ver os dias de
+
+103
+00:03:55,352 --> 00:03:58,832
+maior movimento.
+
+104
+00:03:56,712 --> 00:04:01,752
+Em por álbum, compare os seus eventos e
+
+105
+00:03:58,832 --> 00:04:03,174
+veja qual teve mais procura. E em fotos
+
+106
+00:04:01,752 --> 00:04:06,134
+mais baixadas,
+
+107
+00:04:03,174 --> 00:04:07,854
+quais fotos as pessoas mais querem.
+
+108
+00:04:06,134 --> 00:04:09,614
+Dica: mostre esses números ao
+
+109
+00:04:07,854 --> 00:04:12,814
+organizador do evento quando for
+
+110
+00:04:09,614 --> 00:04:15,014
+negociar a próxima cobertura. Pronto!
+
+111
+00:04:12,814 --> 00:04:18,854
+Agora quem gosta da sua foto acha você e
+
+112
+00:04:15,014 --> 00:04:18,854
+você sabe o que a cidade mais procura.
+

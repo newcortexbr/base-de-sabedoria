@@ -14,9 +14,9 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 | claude-videos-basicos-area-do-cliente | area-do-cliente | 15 | 13 | 11 | 11 | 11 | 11 |
 | conteudos-treinamento-do-franqueado | treinamento-do-franqueado | 16 | 1 | 0 | 0 | 0 | 0 |
 | paginas-de-vendas | vendas | 16 | 0 | 0 | 0 | 0 | 0 |
-| tutoriais-novos-19-12 | sem-produto | 32 | 32 | 32 | 0 | 0 | 0 |
+| tutoriais-novos-19-12 | sem-produto | 32 | 32 | 32 | 0 | 32 | 0 |
 | regravar-tutoriais-19-12 | sem-produto | 56 | 0 | 0 | 0 | 0 | 0 |
-| correcoes-e-novos-19-12 | sem-produto | 45 | 45 | 45 | 0 | 1 | 1 |
+| correcoes-e-novos-19-12 | sem-produto | 45 | 45 | 45 | 0 | 45 | 1 |
 | aulas-de-treinamento | sem-produto | 21 | 0 | 0 | 0 | 0 | 0 |
 
 ## por produto
@@ -29,9 +29,9 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 | area-do-cliente | 15 | 13 | 11 | 11 | 11 | 11 |
 | treinamento-do-franqueado | 16 | 1 | 0 | 0 | 0 | 0 |
 | vendas | 16 | 0 | 0 | 0 | 0 | 0 |
-| sem-produto | 154 | 77 | 77 | 0 | 1 | 1 |
+| sem-produto | 154 | 77 | 77 | 0 | 77 | 1 |
 
-total: 315 linhas, 195 com tópico, 192 com link (179 ids distintos), 115 publicadas, 116 com legenda, 115 com artigo.
+total: 315 linhas, 195 com tópico, 192 com link (179 ids distintos), 115 publicadas, 192 com legenda, 115 com artigo.
 
 ## tópicos sem link
 

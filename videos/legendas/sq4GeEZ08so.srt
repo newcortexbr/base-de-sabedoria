@@ -1,0 +1,208 @@
+1
+00:00:00,119 --> 00:00:04,880
+Com rádio e TV. O player da sua rádio e
+
+2
+00:00:02,559 --> 00:00:07,360
+a transmissão da sua TV aparecem ao vivo
+
+3
+00:00:04,880 --> 00:00:09,960
+na página inicial do portal, logo abaixo
+
+4
+00:00:07,360 --> 00:00:12,359
+do banner. Este recurso é liberado pela
+
+5
+00:00:09,960 --> 00:00:14,479
+nossa equipe para cada portal. Se o menu
+
+6
+00:00:12,359 --> 00:00:16,920
+rádio e TV não aparecer, peça a
+
+7
+00:00:14,479 --> 00:00:19,479
+liberação. No menu lateral, clique em
+
+8
+00:00:16,920 --> 00:00:22,040
+rádio e TV. No topo, escolha o que
+
+9
+00:00:19,479 --> 00:00:24,040
+editar, rádio ou TV. Cada cartão mostra
+
+10
+00:00:22,040 --> 00:00:26,239
+se está no ar ou desligada.
+
+11
+00:00:24,040 --> 00:00:28,879
+Comece pela rádio. Ligue a chave mostrar
+
+12
+00:00:26,239 --> 00:00:31,239
+a rádio na página inicial. Desligada,
+
+13
+00:00:28,879 --> 00:00:33,880
+ela some do portal e os seus dados ficam
+
+14
+00:00:31,239 --> 00:00:36,560
+guardados. Em identidade, clique em
+
+15
+00:00:33,880 --> 00:00:38,279
+enviar foto e escolha o logo da rádio,
+
+16
+00:00:36,560 --> 00:00:40,400
+de preferência quadrado.
+
+17
+00:00:38,279 --> 00:00:42,119
+Preencha o nome da rádio, a frequência,
+
+18
+00:00:40,400 --> 00:00:45,080
+como 98,3
+
+19
+00:00:42,119 --> 00:00:47,479
+FM e a descrição. Em transmissão, no
+
+20
+00:00:45,080 --> 00:00:49,599
+link do player, cole o endereço do áudio
+
+21
+00:00:47,479 --> 00:00:52,639
+ou o link do player da sua rádio. Ele
+
+22
+00:00:49,599 --> 00:00:54,680
+precisa começar com https. Do lado, a
+
+23
+00:00:52,639 --> 00:00:57,360
+prévia no portal muda enquanto você
+
+24
+00:00:54,680 --> 00:00:59,520
+digita. Agora, clique em TV e ligue
+
+25
+00:00:57,360 --> 00:01:01,959
+mostrar a TV na página inicial.
+
+26
+00:00:59,520 --> 00:01:03,959
+Envie a foto ou logo da TV e preencha o
+
+27
+00:01:01,959 --> 00:01:06,519
+nome da TV, que aparece no título da
+
+28
+00:01:03,959 --> 00:01:08,599
+seção. Em no ar agora, escreva o
+
+29
+00:01:06,519 --> 00:01:11,080
+programa que está passando. É opcional.
+
+30
+00:01:08,599 --> 00:01:13,400
+Vazio, o quadro não aparece. Em
+
+31
+00:01:11,080 --> 00:01:16,400
+descrição, escreva o texto do cartão ao
+
+32
+00:01:13,400 --> 00:01:18,239
+lado do vídeo. Em link do player da TV,
+
+33
+00:01:16,400 --> 00:01:20,400
+cole o link da live do YouTube, do
+
+34
+00:01:18,239 --> 00:01:21,919
+Facebook, da Twitch ou do Vimeo ou o
+
+35
+00:01:20,400 --> 00:01:24,279
+código do player.
+
+36
+00:01:21,919 --> 00:01:26,480
+Embaixo, alterações ainda não salvas
+
+37
+00:01:24,279 --> 00:01:29,519
+avisa que falta salvar. Clique em salvar
+
+38
+00:01:26,480 --> 00:01:31,400
+e publicar. Pronto, a rádio e a TV já
+
+39
+00:01:29,519 --> 00:01:32,720
+estão no ar. Clique em ver no portal
+
+40
+00:01:31,400 --> 00:01:35,279
+para conferir.
+
+41
+00:01:32,720 --> 00:01:37,319
+Na página inicial, o visitante aperta o
+
+42
+00:01:35,279 --> 00:01:40,319
+play e ouve a rádio com o controle de
+
+43
+00:01:37,319 --> 00:01:42,440
+volume sem sair do portal. A TV aparece
+
+44
+00:01:40,319 --> 00:01:44,720
+com o selo ao vivo, o programa no ar
+
+45
+00:01:42,440 --> 00:01:46,040
+agora e o botão assistir ao vivo, também
+
+46
+00:01:44,720 --> 00:01:48,120
+em tela cheia.
+
+47
+00:01:46,040 --> 00:01:50,680
+O som só começa quando o visitante
+
+48
+00:01:48,120 --> 00:01:53,680
+clica, porque os navegadores não deixam
+
+49
+00:01:50,680 --> 00:01:56,080
+tocar sozinho. Pronto, agora a sua rádio
+
+50
+00:01:53,680 --> 00:01:58,040
+e a sua TV estão ao vivo no portal e
+
+51
+00:01:56,080 --> 00:02:00,652
+quem ouve você passa a visitar o portal
+
+52
+00:01:58,040 --> 00:02:00,652
+todos os dias.
+

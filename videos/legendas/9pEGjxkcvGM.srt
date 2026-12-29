@@ -1,0 +1,200 @@
+1
+00:00:00,079 --> 00:00:04,720
+Com o pesquisar com IA, você não precisa
+
+2
+00:00:02,440 --> 00:00:06,559
+caçar curso por curso. A IA procura os
+
+3
+00:00:04,720 --> 00:00:09,279
+cursos gratuitos da sua cidade para
+
+4
+00:00:06,559 --> 00:00:11,680
+você. Antes de começar, é importante
+
+5
+00:00:09,279 --> 00:00:13,399
+conectar a sua conta do ChatGPT.
+
+6
+00:00:11,680 --> 00:00:15,800
+Em configurações gerais, clique em
+
+7
+00:00:13,399 --> 00:00:18,760
+entrar com o ChatGPT e pode ser a conta
+
+8
+00:00:15,800 --> 00:00:20,799
+gratuita. No menu lateral, abra cursos
+
+9
+00:00:18,760 --> 00:00:23,200
+gratuitos e clique em cursos. Depois,
+
+10
+00:00:20,799 --> 00:00:25,600
+clique em pesquisar com IA.
+
+11
+00:00:23,200 --> 00:00:27,879
+A pesquisa começa na hora. A IA lê os
+
+12
+00:00:25,600 --> 00:00:30,360
+sites do SENAI, do SENAC, do IFES, da
+
+13
+00:00:27,879 --> 00:00:32,479
+prefeitura e das escolas públicas. Ela
+
+14
+00:00:30,360 --> 00:00:34,799
+confere as datas de inscrição e se o
+
+15
+00:00:32,479 --> 00:00:36,680
+curso é mesmo gratuito e compara com os
+
+16
+00:00:34,799 --> 00:00:38,560
+cursos que você já tem.
+
+17
+00:00:36,680 --> 00:00:40,759
+Cada sugestão traz o título, a
+
+18
+00:00:38,560 --> 00:00:43,040
+instituição e o prazo. A que já está
+
+19
+00:00:40,759 --> 00:00:45,720
+cadastrada vem como já cadastrado e não
+
+20
+00:00:43,040 --> 00:00:48,020
+entra. Marque os cursos que você quer e
+
+21
+00:00:45,720 --> 00:00:50,180
+clique em criar rascunhos.
+
+22
+00:00:48,020 --> 00:00:52,220
+Agora a IA procura a foto de cada curso
+
+23
+00:00:50,180 --> 00:00:55,299
+e confere se ela mostra o curso. Sem
+
+24
+00:00:52,220 --> 00:00:57,819
+foto certa, ele não é criado. Depois, o
+
+25
+00:00:55,299 --> 00:00:59,939
+andamento aparece no topo da lista. Pode
+
+26
+00:00:57,819 --> 00:01:02,619
+continuar usando o painel. O trabalho
+
+27
+00:00:59,939 --> 00:01:05,099
+segue no servidor. Cada curso passa por
+
+28
+00:01:02,619 --> 00:01:07,980
+lendo a página, conferindo a inscrição,
+
+29
+00:01:05,099 --> 00:01:10,099
+buscando a foto e IA conferindo a foto.
+
+30
+00:01:07,980 --> 00:01:12,860
+No fim, os cursos entram na lista como
+
+31
+00:01:10,099 --> 00:01:15,099
+rascunho com a etiqueta rascunho IA.
+
+32
+00:01:12,860 --> 00:01:17,260
+Abra cada um no lápis e confira as datas
+
+33
+00:01:15,099 --> 00:01:19,940
+e o link de inscrição. A tela avisa,
+
+34
+00:01:17,260 --> 00:01:22,500
+veio da IA, confira antes de publicar.
+
+35
+00:01:19,940 --> 00:01:24,940
+Está tudo certo? Use a faixa no topo da
+
+36
+00:01:22,500 --> 00:01:27,699
+lista para publicar todos de uma vez ou
+
+37
+00:01:24,940 --> 00:01:29,519
+marque só os que você quiser. Pronto, os
+
+38
+00:01:27,699 --> 00:01:31,800
+cursos já estão no site.
+
+39
+00:01:29,519 --> 00:01:34,919
+A pesquisa pode ser feita até 10 vezes
+
+40
+00:01:31,800 --> 00:01:36,800
+por dia. Agora as categorias. Clique em
+
+41
+00:01:34,919 --> 00:01:39,199
+categorias. O portal já vem com as
+
+42
+00:01:36,800 --> 00:01:41,160
+categorias mais comuns. Em nova
+
+43
+00:01:39,199 --> 00:01:43,680
+categoria, escreva o nome, escolha o
+
+44
+00:01:41,160 --> 00:01:45,800
+ícone e a cor e clique em criar.
+
+45
+00:01:43,680 --> 00:01:47,680
+O lápis edita e a lixeira apaga.
+
+46
+00:01:45,800 --> 00:01:50,959
+Categoria que tem cursos não pode ser
+
+47
+00:01:47,680 --> 00:01:52,839
+apagada. Mova os cursos antes. Pronto.
+
+48
+00:01:50,959 --> 00:01:54,559
+Com a IA, a página de cursos da sua
+
+49
+00:01:52,839 --> 00:01:57,559
+cidade fica sempre cheia de
+
+50
+00:01:54,559 --> 00:01:57,559
+oportunidades novas.
+

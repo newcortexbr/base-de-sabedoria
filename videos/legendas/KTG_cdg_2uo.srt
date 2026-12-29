@@ -1,0 +1,388 @@
+1
+00:00:00,119 --> 00:00:04,679
+Com os banners publicitários, a marca da
+
+2
+00:00:02,480 --> 00:00:07,519
+sua empresa aparece nas páginas mais
+
+3
+00:00:04,679 --> 00:00:10,199
+vistas do portal da sua cidade, levando
+
+4
+00:00:07,519 --> 00:00:12,279
+o visitante para o link que você quiser.
+
+5
+00:00:10,199 --> 00:00:14,800
+Na sua conta, clique em banners
+
+6
+00:00:12,279 --> 00:00:17,120
+publicitários, no menu da esquerda.
+
+7
+00:00:14,800 --> 00:00:19,239
+No topo, a faixa como você paga mostra
+
+8
+00:00:17,120 --> 00:00:21,760
+que o banner é contratado um por um,
+
+9
+00:00:19,239 --> 00:00:24,399
+pelo período escolhido e renova sozinho.
+
+10
+00:00:21,760 --> 00:00:26,799
+O botão ver preços mostra as opções.
+
+11
+00:00:24,399 --> 00:00:29,239
+Os quadros mostram quantos banners estão
+
+12
+00:00:26,799 --> 00:00:31,600
+no ar, quantos estão em análise e
+
+13
+00:00:29,239 --> 00:00:33,959
+quantos estão aguardando pagamento.
+
+14
+00:00:31,600 --> 00:00:36,479
+Quando o portal exige aprovação, a nota
+
+15
+00:00:33,959 --> 00:00:38,599
+avisa. Depois de pago, todo banner passa
+
+16
+00:00:36,479 --> 00:00:41,520
+pela análise do dono do portal antes de
+
+17
+00:00:38,599 --> 00:00:44,279
+ir ao ar. Para anunciar, clique em novo
+
+18
+00:00:41,520 --> 00:00:46,380
+banner. São três passos e o seu pedido
+
+19
+00:00:44,279 --> 00:00:48,819
+fica resumido do lado direito.
+
+20
+00:00:46,380 --> 00:00:51,020
+Passo um: onde sua marca vai aparecer.
+
+21
+00:00:48,819 --> 00:00:53,099
+As abas são as páginas do portal: página
+
+22
+00:00:51,020 --> 00:00:55,540
+inicial, notícias, guia comercial,
+
+23
+00:00:53,099 --> 00:00:57,340
+vagas, classificados, agenda de eventos
+
+24
+00:00:55,540 --> 00:00:59,819
+e outras páginas.
+
+25
+00:00:57,340 --> 00:01:01,979
+Cada cartão desenha a página e marca o
+
+26
+00:00:59,819 --> 00:01:04,300
+lugar exato do banner com o preço a
+
+27
+00:01:01,979 --> 00:01:06,739
+partir de. Só aparecem as posições que o
+
+28
+00:01:04,300 --> 00:01:08,940
+portal colocou à venda. Na página
+
+29
+00:01:06,739 --> 00:01:12,739
+inicial fica o outdoor, com a medida
+
+30
+00:01:08,940 --> 00:01:15,339
+certa de 1.200 por 310 pixels. Clique no
+
+31
+00:01:12,739 --> 00:01:17,260
+cartão que você quer. Passo dois: por
+
+32
+00:01:15,339 --> 00:01:19,739
+quanto tempo? Escolha um dos períodos
+
+33
+00:01:17,260 --> 00:01:22,019
+que o portal oferece, como uma semana,
+
+34
+00:01:19,739 --> 00:01:23,860
+um mês, seis meses ou um ano.
+
+35
+00:01:22,019 --> 00:01:26,339
+Passo três: enviar a arte. Ela pode ser
+
+36
+00:01:23,860 --> 00:01:29,459
+uma foto em PNG ou JPG, um GIF animado
+
+37
+00:01:26,339 --> 00:01:32,739
+ou um vídeo em MP4. A foto e o GIF podem
+
+38
+00:01:29,459 --> 00:01:34,860
+ter até 5 MB, o vídeo até 8 MB e 30
+
+39
+00:01:32,739 --> 00:01:35,879
+segundos e ele toca sem som, repetindo
+
+40
+00:01:34,860 --> 00:01:37,680
+sozinho.
+
+41
+00:01:35,879 --> 00:01:40,080
+Quando há mais de um banner no mesmo
+
+42
+00:01:37,680 --> 00:01:42,839
+espaço, cada um fica sete segundos na
+
+43
+00:01:40,080 --> 00:01:45,080
+tela e passa para o próximo. Errou a
+
+44
+00:01:42,839 --> 00:01:46,040
+arte? Clique em apagar a arte e envie de
+
+45
+00:01:45,080 --> 00:01:48,239
+novo.
+
+46
+00:01:46,040 --> 00:01:50,360
+Se você trocar de página ou escolher uma
+
+47
+00:01:48,239 --> 00:01:53,440
+posição de outro tamanho, a arte é
+
+48
+00:01:50,360 --> 00:01:55,519
+descartada e o aviso explica. Em link de
+
+49
+00:01:53,440 --> 00:01:58,400
+destino, coloque para onde o clique
+
+50
+00:01:55,519 --> 00:02:00,572
+leva, como seu site ou seu WhatsApp.
+
+51
+00:01:58,400 --> 00:02:02,452
+E em nome interno do banner, um nome
+
+52
+00:02:00,572 --> 00:02:05,412
+para você reconhecer. Os dois são
+
+53
+00:02:02,452 --> 00:02:07,732
+opcionais. Do lado direito, o quadro é
+
+54
+00:02:05,412 --> 00:02:09,731
+aqui que sua marca aparece, mostra a sua
+
+55
+00:02:07,732 --> 00:02:10,731
+arte no lugar e na proporção em que vai
+
+56
+00:02:09,731 --> 00:02:12,892
+ao ar.
+
+57
+00:02:10,731 --> 00:02:15,492
+Use computador e celular para conferir
+
+58
+00:02:12,892 --> 00:02:17,892
+as duas versões. O resumo mostra a
+
+59
+00:02:15,492 --> 00:02:19,972
+página, a posição, o tamanho, o período
+
+60
+00:02:17,892 --> 00:02:23,052
+e a renovação automática, que você pode
+
+61
+00:02:19,972 --> 00:02:25,412
+parar. Embaixo, o total. Tudo certo?
+
+62
+00:02:23,052 --> 00:02:27,732
+Clique em pagar e publicar. O pagamento
+
+63
+00:02:25,412 --> 00:02:30,612
+abre numa janela aqui mesmo, por Pix ou
+
+64
+00:02:27,732 --> 00:02:32,692
+cartão. Pago o banner, a tela confirma
+
+65
+00:02:30,612 --> 00:02:36,652
+que ele foi enviado para aprovação. A
+
+66
+00:02:32,692 --> 00:02:39,732
+análise leva de 24 a 48 horas úteis e
+
+67
+00:02:36,652 --> 00:02:41,732
+você recebe um e-mail. Pronto. O banner
+
+68
+00:02:39,732 --> 00:02:43,532
+foi enviado. Clique em ir para meus
+
+69
+00:02:41,732 --> 00:02:45,332
+banners para acompanhar.
+
+70
+00:02:43,532 --> 00:02:47,372
+Na lista, o banner aparece como
+
+71
+00:02:45,332 --> 00:02:49,652
+aguardando pagamento, com o botão
+
+72
+00:02:47,372 --> 00:02:51,812
+continuar pagamento, se você precisar
+
+73
+00:02:49,652 --> 00:02:54,012
+voltar a ele. Com o pagamento
+
+74
+00:02:51,812 --> 00:02:57,012
+confirmado, ele passa para aguardando
+
+75
+00:02:54,012 --> 00:02:59,612
+aprovação. Aprovado, fica publicado com
+
+76
+00:02:57,012 --> 00:03:01,492
+a data em que vence. Se o portal pedir
+
+77
+00:02:59,612 --> 00:03:03,732
+um ajuste, o banner aparece como
+
+78
+00:03:01,492 --> 00:03:06,212
+reprovado, com o motivo logo abaixo.
+
+79
+00:03:03,732 --> 00:03:08,812
+Clique em corrigir e reenviar.
+
+80
+00:03:06,212 --> 00:03:11,132
+Troque a arte, o link ou o nome e clique
+
+81
+00:03:08,812 --> 00:03:13,892
+em salvar alterações. O banner volta
+
+82
+00:03:11,132 --> 00:03:15,852
+para a análise sozinho. Atenção, num
+
+83
+00:03:13,892 --> 00:03:18,132
+banner que já está publicado, trocar a
+
+84
+00:03:15,852 --> 00:03:20,972
+arte, o link ou o nome tira o banner do
+
+85
+00:03:18,132 --> 00:03:22,612
+ar até o dono do portal aprovar de novo.
+
+86
+00:03:20,972 --> 00:03:24,972
+Use os filtros para encontrar cada
+
+87
+00:03:22,612 --> 00:03:27,732
+banner. Todos no ar, vencidos, em
+
+88
+00:03:24,972 --> 00:03:30,412
+análise, a pagar e reprovados. Não quer
+
+89
+00:03:27,732 --> 00:03:32,172
+renovar? Clique em parar renovação. O
+
+90
+00:03:30,412 --> 00:03:34,972
+banner continua no ar até o fim do
+
+91
+00:03:32,172 --> 00:03:37,212
+período já pago e não é cobrado de novo.
+
+92
+00:03:34,972 --> 00:03:39,452
+No site, o banner aparece no lugar que
+
+93
+00:03:37,212 --> 00:03:41,612
+você escolheu, no computador e no
+
+94
+00:03:39,452 --> 00:03:44,692
+celular. Quem clica, vai direto para o
+
+95
+00:03:41,612 --> 00:03:47,012
+seu link. Pronto. Agora é só escolher o
+
+96
+00:03:44,692 --> 00:03:50,252
+lugar, enviar a sua arte e acompanhar os
+
+97
+00:03:47,012 --> 00:03:50,252
+seus banners pela sua conta.
+

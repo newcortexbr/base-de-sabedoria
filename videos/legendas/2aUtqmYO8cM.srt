@@ -1,0 +1,316 @@
+1
+00:00:00,180 --> 00:00:04,739
+Com a função redes sociais, o portal
+
+2
+00:00:02,420 --> 00:00:07,340
+posta sozinho as suas notícias, os
+
+3
+00:00:04,739 --> 00:00:09,699
+artigos dos especialistas e as vagas nos
+
+4
+00:00:07,340 --> 00:00:11,939
+grupos de WhatsApp que você escolher.
+
+5
+00:00:09,699 --> 00:00:13,819
+Antes de começar, é importante conectar
+
+6
+00:00:11,939 --> 00:00:15,579
+a sua conta do ChatGPT.
+
+7
+00:00:13,819 --> 00:00:17,979
+Em configurações gerais, clique em
+
+8
+00:00:15,579 --> 00:00:21,059
+entrar com o ChatGPT e pode ser a conta
+
+9
+00:00:17,979 --> 00:00:23,700
+gratuita. No menu lateral, abra notícias
+
+10
+00:00:21,059 --> 00:00:25,899
+e clique em redes sociais. A mesma tela
+
+11
+00:00:23,700 --> 00:00:27,340
+também fica nos menus vagas de emprego e
+
+12
+00:00:25,899 --> 00:00:29,860
+especialistas.
+
+13
+00:00:27,340 --> 00:00:31,899
+No topo, três cartões resumem tudo.
+
+14
+00:00:29,860 --> 00:00:34,139
+Postagem automática nos seus grupos,
+
+15
+00:00:31,899 --> 00:00:36,659
+cada grupo recebe só o que interessa e
+
+16
+00:00:34,139 --> 00:00:38,740
+ou envie na mão, quando quiser. Logo
+
+17
+00:00:36,659 --> 00:00:41,159
+abaixo, em suas redes sociais, fica o
+
+18
+00:00:38,740 --> 00:00:43,759
+cartão do WhatsApp. Você conecta uma vez
+
+19
+00:00:41,159 --> 00:00:45,959
+e o portal posta por você. Use o
+
+20
+00:00:43,759 --> 00:00:48,840
+WhatsApp do celular que participa dos
+
+21
+00:00:45,959 --> 00:00:50,919
+grupos. Clique em conectar WhatsApp.
+
+22
+00:00:48,840 --> 00:00:53,000
+Abre a janela com o QR code.
+
+23
+00:00:50,919 --> 00:00:54,880
+No celular, abra o WhatsApp, toque em
+
+24
+00:00:53,000 --> 00:00:57,400
+aparelhos conectados e depois em
+
+25
+00:00:54,880 --> 00:00:59,599
+conectar um aparelho. Aponte a câmera
+
+26
+00:00:57,400 --> 00:01:01,919
+para o QR code. Se ele expirar antes,
+
+27
+00:00:59,599 --> 00:01:04,080
+clique em gerar novo QR code.
+
+28
+00:01:01,919 --> 00:01:06,160
+Pronto. Assim que o número conecta, o
+
+29
+00:01:04,080 --> 00:01:09,480
+portal já abre a janela novo grupo de
+
+30
+00:01:06,160 --> 00:01:11,480
+notícias. Em qual grupo? Digite o nome
+
+31
+00:01:09,480 --> 00:01:13,839
+para achar o grupo. O grupo em que só
+
+32
+00:01:11,480 --> 00:01:16,040
+administradores mandam mensagens aparece
+
+33
+00:01:13,839 --> 00:01:17,440
+apagado, com cadeado.
+
+34
+00:01:16,040 --> 00:01:19,400
+Nesse caso, peça para virar
+
+35
+00:01:17,440 --> 00:01:22,319
+administrador do grupo e ele fica
+
+36
+00:01:19,400 --> 00:01:24,319
+liberado. Escolha o grupo na lista. Em
+
+37
+00:01:22,319 --> 00:01:26,400
+quais notícias vão para este grupo?
+
+38
+00:01:24,319 --> 00:01:29,279
+Marque as origens, manuais escritas pela
+
+39
+00:01:26,400 --> 00:01:30,639
+redação com IA e RSS importadas de
+
+40
+00:01:29,279 --> 00:01:32,400
+outros sites.
+
+41
+00:01:30,639 --> 00:01:35,879
+Se o grupo estiver recebendo demais,
+
+42
+00:01:32,400 --> 00:01:38,080
+desmarque a RSS. Em de quais assuntos,
+
+43
+00:01:35,879 --> 00:01:40,400
+escolha as categorias e subcategorias
+
+44
+00:01:38,080 --> 00:01:43,519
+como esportes para o grupo de esportes.
+
+45
+00:01:40,400 --> 00:01:45,279
+Sem escolher, ele recebe todos. O resumo
+
+46
+00:01:43,519 --> 00:01:48,000
+embaixo confirma o que o grupo vai
+
+47
+00:01:45,279 --> 00:01:50,559
+receber, até 15 por dia. Clique em
+
+48
+00:01:48,000 --> 00:01:53,000
+salvar grupo. De volta ao cartão, você
+
+49
+00:01:50,559 --> 00:01:54,680
+vê o número conectado, os grupos em uso
+
+50
+00:01:53,000 --> 00:01:56,879
+e os enviados hoje.
+
+51
+00:01:54,680 --> 00:01:59,720
+Logo abaixo, em onde postar, ficam três
+
+52
+00:01:56,879 --> 00:02:02,252
+colunas, notícias, artigos e vagas. Cada
+
+53
+00:01:59,720 --> 00:02:04,372
+uma aceita até cinco grupos. E o mesmo
+
+54
+00:02:02,252 --> 00:02:06,612
+grupo pode estar em mais de uma coluna.
+
+55
+00:02:04,372 --> 00:02:09,492
+Por exemplo, o grupo principal recebe
+
+56
+00:02:06,612 --> 00:02:11,932
+notícias e vagas. Para mais um grupo,
+
+57
+00:02:09,492 --> 00:02:13,692
+clique em adicionar grupo na coluna. Em
+
+58
+00:02:11,932 --> 00:02:16,652
+artigos, o filtro é de quais
+
+59
+00:02:13,692 --> 00:02:19,292
+especialistas. Em vagas, escolha todas
+
+60
+00:02:16,652 --> 00:02:21,412
+as vagas do portal e dos contratantes ou
+
+61
+00:02:19,292 --> 00:02:22,392
+só as vagas pagas dos contratantes com
+
+62
+00:02:21,412 --> 00:02:24,652
+plano.
+
+63
+00:02:22,392 --> 00:02:27,012
+Cada grupo mostra as etiquetas do filtro
+
+64
+00:02:24,652 --> 00:02:30,572
+e a barra de envios do dia, como três de
+
+65
+00:02:27,012 --> 00:02:32,892
+15 hoje. Cada grupo recebe no máximo 15
+
+66
+00:02:30,572 --> 00:02:35,212
+por dia de cada tipo. É um limite do
+
+67
+00:02:32,892 --> 00:02:37,852
+sistema para não incomodar quem está no
+
+68
+00:02:35,212 --> 00:02:40,012
+grupo. Para mudar o filtro, clique no
+
+69
+00:02:37,852 --> 00:02:42,332
+lápis do grupo. Para tirar o grupo,
+
+70
+00:02:40,012 --> 00:02:44,372
+clique na lixeira e confirme.
+
+71
+00:02:42,332 --> 00:02:47,252
+Se o WhatsApp parar de postar, o cartão
+
+72
+00:02:44,372 --> 00:02:49,692
+mostra não está postando com o motivo e
+
+73
+00:02:47,252 --> 00:02:52,212
+o portal avisa você por e-mail. Para
+
+74
+00:02:49,692 --> 00:02:53,732
+trocar de número, clique em desconectar
+
+75
+00:02:52,212 --> 00:02:56,252
+e conecte o novo.
+
+76
+00:02:53,732 --> 00:02:58,452
+Pronto. Agora cada grupo da sua cidade
+
+77
+00:02:56,252 --> 00:03:00,572
+recebe só o que interessa. No próximo
+
+78
+00:02:58,452 --> 00:03:03,092
+vídeo, veja a postagem automática e o
+
+79
+00:03:00,572 --> 00:03:03,092
+envio na mão.
+

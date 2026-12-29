@@ -1,0 +1,396 @@
+1
+00:00:00,119 --> 00:00:04,760
+Os planos de publicidade definem quais
+
+2
+00:00:02,480 --> 00:00:07,280
+espaços de banner o seu portal vende e
+
+3
+00:00:04,760 --> 00:00:09,720
+por quanto. Vamos ver tudo, do painel
+
+4
+00:00:07,280 --> 00:00:11,920
+até o que a empresa enxerga. No menu
+
+5
+00:00:09,720 --> 00:00:13,920
+lateral, clique em meus planos, no grupo
+
+6
+00:00:11,920 --> 00:00:15,399
+comercial e desça até espaço de
+
+7
+00:00:13,920 --> 00:00:17,399
+publicidade.
+
+8
+00:00:15,399 --> 00:00:19,280
+O cartão publicidade mostra quantos
+
+9
+00:00:17,399 --> 00:00:21,959
+espaços já têm preço. Clique em
+
+10
+00:00:19,280 --> 00:00:24,120
+gerenciar espaços. À esquerda estão as
+
+11
+00:00:21,959 --> 00:00:25,920
+páginas do portal: página inicial,
+
+12
+00:00:24,120 --> 00:00:28,000
+notícias, guia comercial, vagas,
+
+13
+00:00:25,920 --> 00:00:31,000
+classificados, turismo, eventos,
+
+14
+00:00:28,000 --> 00:00:32,840
+orçamentos, especialistas e cupons.
+
+15
+00:00:31,000 --> 00:00:35,119
+Embaixo vêm as outras áreas que
+
+16
+00:00:32,840 --> 00:00:37,759
+estiverem ligadas no seu portal. Cada
+
+17
+00:00:35,119 --> 00:00:40,119
+área ligada tem os seus espaços e tudo
+
+18
+00:00:37,759 --> 00:00:42,119
+funciona do mesmo jeito. O número ao
+
+19
+00:00:40,119 --> 00:00:43,720
+lado mostra quantos espaços daquela
+
+20
+00:00:42,119 --> 00:00:46,439
+página já estão à venda.
+
+21
+00:00:43,720 --> 00:00:48,840
+A bolinha verde indica todos com preço,
+
+22
+00:00:46,439 --> 00:00:51,439
+a laranja indica alguns e a cinza indica
+
+23
+00:00:48,840 --> 00:00:54,240
+nenhum. Ao escolher uma página, aparece
+
+24
+00:00:51,439 --> 00:00:56,360
+a lista de espaços dela numerados com o
+
+25
+00:00:54,240 --> 00:00:58,520
+preço de cada um. Quando o espaço tem
+
+26
+00:00:56,360 --> 00:01:00,799
+medida fixa, ela aparece embaixo do
+
+27
+00:00:58,520 --> 00:01:03,360
+nome. Para saber onde cada banner
+
+28
+00:01:00,799 --> 00:01:05,839
+aparece, veja o desenho onde fica na
+
+29
+00:01:03,360 --> 00:01:07,199
+página. Cada número do desenho é o mesmo
+
+30
+00:01:05,839 --> 00:01:09,559
+número da lista.
+
+31
+00:01:07,199 --> 00:01:12,199
+Os espaços em verde estão à venda e os
+
+32
+00:01:09,559 --> 00:01:14,400
+pontilhados estão fora de venda. Passe o
+
+33
+00:01:12,199 --> 00:01:17,040
+mouse num espaço da lista e ele acende
+
+34
+00:01:14,400 --> 00:01:19,040
+no desenho. Agora, quase toda página tem
+
+35
+00:01:17,040 --> 00:01:20,199
+dois espaços, um no topo e outro no
+
+36
+00:01:19,040 --> 00:01:22,279
+rodapé.
+
+37
+00:01:20,199 --> 00:01:24,760
+Na página inicial, o um é o topo, o dois
+
+38
+00:01:22,279 --> 00:01:27,360
+é o rodapé e o três é o bloco outdoor de
+
+39
+00:01:24,760 --> 00:01:29,559
+1200 por 310.
+
+40
+00:01:27,360 --> 00:01:31,879
+Em notícias, o um é o topo, o dois é o
+
+41
+00:01:29,559 --> 00:01:34,000
+rodapé, o três fica entre os parágrafos
+
+42
+00:01:31,879 --> 00:01:35,000
+da matéria e o quatro na lateral da
+
+43
+00:01:34,000 --> 00:01:37,720
+matéria.
+
+44
+00:01:35,000 --> 00:01:39,720
+No guia comercial, o espaço três aparece
+
+45
+00:01:37,720 --> 00:01:42,800
+só dentro das páginas de categoria, por
+
+46
+00:01:39,720 --> 00:01:45,160
+exemplo, restaurantes. Em turismo, cada
+
+47
+00:01:42,800 --> 00:01:47,559
+espaço explica a sua regra, como até
+
+48
+00:01:45,160 --> 00:01:49,519
+três anunciantes por ponto turístico ou
+
+49
+00:01:47,559 --> 00:01:51,599
+um anunciante na lateral.
+
+50
+00:01:49,519 --> 00:01:54,120
+Para colocar um espaço à venda, clique
+
+51
+00:01:51,599 --> 00:01:56,400
+nele, dê um nome ao preço, escolha a
+
+52
+00:01:54,120 --> 00:01:59,120
+periodicidade e digite o preço. Depois
+
+53
+00:01:56,400 --> 00:02:01,452
+clique em criar preço. A A
+
+54
+00:01:59,120 --> 00:02:03,732
+pode ser semanal, mensal, semestral ou
+
+55
+00:02:01,452 --> 00:02:06,572
+anual e cada espaço aceita até três
+
+56
+00:02:03,732 --> 00:02:09,011
+preços, um por periodicidade. Para mudar
+
+57
+00:02:06,572 --> 00:02:11,492
+um preço, clique no espaço. Altere o
+
+58
+00:02:09,011 --> 00:02:13,652
+nome, a periodicidade ou valor e clique
+
+59
+00:02:11,492 --> 00:02:15,292
+em salvar ou clique em excluir para
+
+60
+00:02:13,652 --> 00:02:17,412
+tirar aquele preço.
+
+61
+00:02:15,292 --> 00:02:19,972
+Para oferecer outra opção, clique em
+
+62
+00:02:17,412 --> 00:02:22,812
+adicionar preço. Por exemplo, um preço
+
+63
+00:02:19,972 --> 00:02:24,972
+mensal e outro semestral com desconto.
+
+64
+00:02:22,812 --> 00:02:26,812
+Espaço sem nenhum preço fica fora de
+
+65
+00:02:24,972 --> 00:02:28,052
+venda e não aparece para a empresa
+
+66
+00:02:26,812 --> 00:02:30,332
+contratar.
+
+67
+00:02:28,052 --> 00:02:32,532
+Atenção, os espaços dentro de uma
+
+68
+00:02:30,332 --> 00:02:34,772
+categoria do guia e dentro de um ponto
+
+69
+00:02:32,532 --> 00:02:37,492
+turístico ou de um roteiro, a empresa
+
+70
+00:02:34,772 --> 00:02:40,012
+não compra sozinha. Esses você combina
+
+71
+00:02:37,492 --> 00:02:42,512
+direto com o anunciante e cadastra o
+
+72
+00:02:40,012 --> 00:02:44,832
+banner em banners publicitários.
+
+73
+00:02:42,512 --> 00:02:47,072
+Agora veja o lado da empresa. Na área do
+
+74
+00:02:44,832 --> 00:02:49,392
+cliente, em banners publicitários, ela
+
+75
+00:02:47,072 --> 00:02:51,392
+vê os banners no ar, em análise e
+
+76
+00:02:49,392 --> 00:02:52,312
+aguardando pagamento e clica em novo
+
+77
+00:02:51,392 --> 00:02:54,672
+banner.
+
+78
+00:02:52,312 --> 00:02:57,272
+As abas mostram as páginas do portal,
+
+79
+00:02:54,672 --> 00:02:59,392
+como página inicial e outras páginas, só
+
+80
+00:02:57,272 --> 00:03:01,232
+com os espaços à venda. Cada cartão
+
+81
+00:02:59,392 --> 00:03:03,672
+mostra o preço a partir de.
+
+82
+00:03:01,232 --> 00:03:05,912
+Ao escolher um cartão, o espelho ao lado
+
+83
+00:03:03,672 --> 00:03:09,112
+mostra em destaque onde a marca dela vai
+
+84
+00:03:05,912 --> 00:03:11,392
+aparecer no computador e no celular. Ela
+
+85
+00:03:09,112 --> 00:03:13,592
+escolhe por quanto tempo entre os preços
+
+86
+00:03:11,392 --> 00:03:15,712
+que você criou e envia a arte.
+
+87
+00:03:13,592 --> 00:03:18,352
+O espelho já mostra a arte no lugar em
+
+88
+00:03:15,712 --> 00:03:20,712
+que vai ao ar. Por fim, ela clica em
+
+89
+00:03:18,352 --> 00:03:23,032
+pagar e publicar. Depois do pagamento,
+
+90
+00:03:20,712 --> 00:03:25,672
+se o seu portal pede aprovação, o banner
+
+91
+00:03:23,032 --> 00:03:28,032
+entra na sua fila antes de ir ao ar.
+
+92
+00:03:25,672 --> 00:03:30,752
+E é assim que fica no portal de verdade.
+
+93
+00:03:28,032 --> 00:03:32,832
+O banner no topo da página de turismo.
+
+94
+00:03:30,752 --> 00:03:35,392
+Na página de notícias, no espaço do
+
+95
+00:03:32,832 --> 00:03:37,672
+topo. E no guia comercial, abrindo a
+
+96
+00:03:35,392 --> 00:03:40,392
+página logo abaixo do menu.
+
+97
+00:03:37,672 --> 00:03:42,752
+Pronto, defina os preços de cada espaço,
+
+98
+00:03:40,392 --> 00:03:46,632
+confira no desenho onde ele aparece e
+
+99
+00:03:42,752 --> 00:03:46,632
+deixe as empresas contratarem sozinhas.
+

@@ -1,0 +1,320 @@
+1
+00:00:00,079 --> 00:00:05,039
+Na escala do mês, você diz qual farmácia
+
+2
+00:00:02,599 --> 00:00:07,559
+fica de plantão em cada dia. O site só
+
+3
+00:00:05,039 --> 00:00:09,760
+mostra depois que você publica. No menu
+
+4
+00:00:07,559 --> 00:00:11,760
+lateral, abra farmácias de plantão e
+
+5
+00:00:09,760 --> 00:00:14,520
+clique em escala do mês.
+
+6
+00:00:11,760 --> 00:00:16,760
+No topo, responda, sua cidade tem regime
+
+7
+00:00:14,520 --> 00:00:19,760
+de farmácia em plantão? A resposta pode
+
+8
+00:00:16,760 --> 00:00:21,760
+ser trocada a qualquer momento. Sim, a
+
+9
+00:00:19,760 --> 00:00:23,319
+escala de plantão. O site mostra a
+
+10
+00:00:21,760 --> 00:00:26,639
+escala do calendário.
+
+11
+00:00:23,319 --> 00:00:29,239
+Não, só farmácias 24 horas. O site
+
+12
+00:00:26,639 --> 00:00:31,920
+mostra só as farmácias marcadas como 24
+
+13
+00:00:29,239 --> 00:00:34,360
+horas e o calendário não vale. Neste
+
+14
+00:00:31,920 --> 00:00:36,319
+vídeo, vamos com o sim. Use as setas ao
+
+15
+00:00:34,360 --> 00:00:39,159
+lado do mês para ir ao mês anterior ou
+
+16
+00:00:36,319 --> 00:00:41,599
+ao próximo. Se o seu portal cobre mais
+
+17
+00:00:39,159 --> 00:00:43,720
+de uma cidade, escolha a cidade ao lado.
+
+18
+00:00:41,599 --> 00:00:46,040
+Cada cidade tem a sua escala.
+
+19
+00:00:43,720 --> 00:00:48,279
+A faixa colorida mostra a situação.
+
+20
+00:00:46,040 --> 00:00:50,759
+Enquanto você monta, ela diz rascunho.
+
+21
+00:00:48,279 --> 00:00:53,119
+Ainda não está no site. Os quadros
+
+22
+00:00:50,759 --> 00:00:55,080
+contam os dias com plantão, os dias sem
+
+23
+00:00:53,119 --> 00:00:56,720
+plantão, os plantões lançados e as
+
+24
+00:00:55,080 --> 00:00:59,159
+farmácias no mês.
+
+25
+00:00:56,720 --> 00:01:02,200
+Para lançar um plantão, clique no dia do
+
+26
+00:00:59,159 --> 00:01:04,400
+calendário. Abre a janela do dia. Em já
+
+27
+00:01:02,200 --> 00:01:06,099
+no plantão deste dia ficam as farmácias
+
+28
+00:01:04,400 --> 00:01:08,040
+que você já colocou.
+
+29
+00:01:06,099 --> 00:01:10,599
+Em farmácia, digite para buscar e
+
+30
+00:01:08,040 --> 00:01:13,519
+escolha. Não achou? Clique em cadastrar
+
+31
+00:01:10,599 --> 00:01:15,639
+farmácia nova sem sair dali. Em horário,
+
+32
+00:01:13,519 --> 00:01:16,839
+escolha dia inteiro, noturno ou
+
+33
+00:01:15,639 --> 00:01:18,760
+personalizado.
+
+34
+00:01:16,839 --> 00:01:21,559
+As horas de cada tipo aparecem embaixo
+
+35
+00:01:18,760 --> 00:01:23,879
+do nome. No personalizado, você escolhe
+
+36
+00:01:21,559 --> 00:01:26,639
+o início e o fim. Se o fim for antes do
+
+37
+00:01:23,879 --> 00:01:28,760
+início, o plantão passa da meia-noite.
+
+38
+00:01:26,639 --> 00:01:31,120
+Em observação no site, se quiser,
+
+39
+00:01:28,760 --> 00:01:34,279
+escreva um aviso, como atendimento pela
+
+40
+00:01:31,120 --> 00:01:36,879
+janela depois das 22 horas. O quadro
+
+41
+00:01:34,279 --> 00:01:38,639
+como aparece no site mostra a farmácia e
+
+42
+00:01:36,879 --> 00:01:39,400
+o horário do jeito que o visitante vai
+
+43
+00:01:38,639 --> 00:01:42,120
+ver.
+
+44
+00:01:39,400 --> 00:01:44,360
+Clique em adicionar ao dia. Pode colocar
+
+45
+00:01:42,120 --> 00:01:47,000
+mais de uma farmácia no mesmo dia, até
+
+46
+00:01:44,360 --> 00:01:49,279
+no mesmo horário. Só não dá para colocar
+
+47
+00:01:47,000 --> 00:01:50,319
+a mesma farmácia duas vezes no mesmo
+
+48
+00:01:49,279 --> 00:01:52,480
+horário.
+
+49
+00:01:50,319 --> 00:01:55,199
+Para mudar um plantão, clique no lápis.
+
+50
+00:01:52,480 --> 00:01:57,400
+Para tirar, clique na lixeira. O site só
+
+51
+00:01:55,199 --> 00:01:59,452
+muda quando você publicar. No
+
+52
+00:01:57,400 --> 00:02:01,892
+calendário, cada cor é um tipo, dia
+
+53
+00:01:59,452 --> 00:02:04,772
+inteiro, noturno e personalizado. O dia
+
+54
+00:02:01,892 --> 00:02:06,932
+em vermelho está sem plantão. Embaixo, a
+
+55
+00:02:04,772 --> 00:02:09,132
+conferência antes de publicar lista os
+
+56
+00:02:06,932 --> 00:02:10,292
+dias sem plantão e as farmácias sem
+
+57
+00:02:09,132 --> 00:02:12,892
+telefone.
+
+58
+00:02:10,292 --> 00:02:14,612
+Nos dias sem plantão, o site avisa que a
+
+59
+00:02:12,892 --> 00:02:17,572
+escala ainda não foi confirmada para
+
+60
+00:02:14,612 --> 00:02:19,492
+aquela data. Tudo certo? Na faixa do
+
+61
+00:02:17,572 --> 00:02:21,992
+topo, clique em publicar escala de
+
+62
+00:02:19,492 --> 00:02:24,652
+dezembro e confirme em publicar.
+
+63
+00:02:21,992 --> 00:02:27,012
+Pronto, a faixa fica verde, publicada no
+
+64
+00:02:24,652 --> 00:02:29,772
+site. Mexeu depois? Ela avisa e o botão
+
+65
+00:02:27,012 --> 00:02:32,052
+vira publicar alterações. No site, a
+
+66
+00:02:29,772 --> 00:02:34,452
+página farmácias de plantão mostra em
+
+67
+00:02:32,052 --> 00:02:36,372
+destaque quem está aberta agora e quanto
+
+68
+00:02:34,452 --> 00:02:38,612
+tempo falta para fechar.
+
+69
+00:02:36,372 --> 00:02:40,852
+O visitante escolhe o dia, filtra pelo
+
+70
+00:02:38,612 --> 00:02:43,572
+bairro e pode ligar, chamar no WhatsApp
+
+71
+00:02:40,852 --> 00:02:45,332
+ou abrir o mapa e o Waze. Você também
+
+72
+00:02:43,572 --> 00:02:47,212
+pode colocar o bloco farmácias de
+
+73
+00:02:45,332 --> 00:02:50,092
+plantão na página inicial em
+
+74
+00:02:47,212 --> 00:02:51,892
+configurações, layout, tela início, no
+
+75
+00:02:50,092 --> 00:02:54,052
+botão adicionar bloco.
+
+76
+00:02:51,892 --> 00:02:56,012
+No próximo vídeo, veja como trazer a
+
+77
+00:02:54,052 --> 00:02:59,132
+escala pronta de um arquivo ou com a
+
+78
+00:02:56,012 --> 00:03:01,092
+ajuda da IA. Pronto, agora o morador
+
+79
+00:02:59,132 --> 00:03:04,972
+sabe qual farmácia está aberta a
+
+80
+00:03:01,092 --> 00:03:04,972
+qualquer hora direto no seu portal.
+

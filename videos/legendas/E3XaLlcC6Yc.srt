@@ -1,0 +1,316 @@
+1
+00:00:00,180 --> 00:00:05,179
+Quer vender alguma coisa na sua cidade?
+
+2
+00:00:02,779 --> 00:00:07,300
+Nos classificados do portal você anuncia
+
+3
+00:00:05,179 --> 00:00:09,899
+de graça como pessoa física e o
+
+4
+00:00:07,300 --> 00:00:12,300
+interessado chama você no WhatsApp. No
+
+5
+00:00:09,899 --> 00:00:14,180
+site, abra a página classificados.
+
+6
+00:00:12,300 --> 00:00:16,899
+No quadro anuncie seu classificado,
+
+7
+00:00:14,180 --> 00:00:19,819
+clique em quero anunciar. Na página que
+
+8
+00:00:16,899 --> 00:00:21,979
+abre, vá até o quadro anuncia agora. No
+
+9
+00:00:19,819 --> 00:00:24,899
+topo do quadro, deixe marcado pessoa
+
+10
+00:00:21,979 --> 00:00:27,500
+física. Empresa é para lojas e negócios.
+
+11
+00:00:24,899 --> 00:00:29,020
+Preencha seu nome, o WhatsApp, o e-mail
+
+12
+00:00:27,500 --> 00:00:31,459
+e uma senha com pelo menos oito
+
+13
+00:00:29,020 --> 00:00:34,180
+caracteres. Depois, clique em criar
+
+14
+00:00:31,459 --> 00:00:36,259
+conta. O portal manda um código de seis
+
+15
+00:00:34,180 --> 00:00:38,299
+dígitos para o seu e-mail. Digite o
+
+16
+00:00:36,259 --> 00:00:41,259
+código e clique em confirmar e
+
+17
+00:00:38,299 --> 00:00:43,580
+continuar. Pronto, a conta está criada e
+
+18
+00:00:41,259 --> 00:00:45,619
+você entra direto na sua área. Na
+
+19
+00:00:43,580 --> 00:00:47,959
+primeira vez, aparece complete seu
+
+20
+00:00:45,619 --> 00:00:50,279
+cadastro. Clique em adicionar foto, se
+
+21
+00:00:47,959 --> 00:00:52,919
+quiser, e escreva em sobre você o que
+
+22
+00:00:50,279 --> 00:00:55,360
+costuma anunciar. Clique em salvar e
+
+23
+00:00:52,919 --> 00:00:57,200
+continuar. Se estiver com pressa, clique
+
+24
+00:00:55,360 --> 00:00:59,560
+em preencher depois.
+
+25
+00:00:57,200 --> 00:01:01,000
+Agora o anúncio. Em título do anúncio,
+
+26
+00:00:59,560 --> 00:01:04,518
+escreva o que está vendendo, por
+
+27
+00:01:01,000 --> 00:01:06,680
+exemplo, bicicleta aro 29. Escolha a
+
+28
+00:01:04,518 --> 00:01:08,599
+categoria e a subcategoria, que são
+
+29
+00:01:06,680 --> 00:01:09,559
+opcionais, e confira a cidade e o
+
+30
+00:01:08,599 --> 00:01:12,080
+bairro.
+
+31
+00:01:09,559 --> 00:01:14,160
+Em descrição, conte como está o item, o
+
+32
+00:01:12,080 --> 00:01:17,000
+estado de conservação, os detalhes e
+
+33
+00:01:14,160 --> 00:01:19,839
+onde retirar. Em condição, escolha novo,
+
+34
+00:01:17,000 --> 00:01:21,400
+usado ou com defeito ou avarias. Depois,
+
+35
+00:01:19,839 --> 00:01:23,959
+digite o preço ou marque preço a
+
+36
+00:01:21,400 --> 00:01:26,839
+combinar. Marque aceito negociar ou
+
+37
+00:01:23,959 --> 00:01:28,760
+aceito troca, se for o caso. Em fotos,
+
+38
+00:01:26,839 --> 00:01:30,599
+clique em adicionar e escolha as
+
+39
+00:01:28,760 --> 00:01:33,360
+imagens. Pelo menos uma foto é
+
+40
+00:01:30,599 --> 00:01:35,760
+obrigatória. Confira o nome para contato
+
+41
+00:01:33,360 --> 00:01:38,720
+e WhatsApp para contato. O e-mail é
+
+42
+00:01:35,760 --> 00:01:41,199
+opcional. Deixe marcado mostrar telefone
+
+43
+00:01:38,720 --> 00:01:42,699
+no anúncio para o número aparecer junto
+
+44
+00:01:41,199 --> 00:01:45,400
+do botão de WhatsApp.
+
+45
+00:01:42,699 --> 00:01:48,319
+Clique em publicar anúncio. O anúncio
+
+46
+00:01:45,400 --> 00:01:51,360
+vai para aprovação. A análise leva de 24
+
+47
+00:01:48,319 --> 00:01:52,400
+a 48 horas úteis e você é avisado por
+
+48
+00:01:51,360 --> 00:01:54,360
+e-mail.
+
+49
+00:01:52,400 --> 00:01:56,480
+Na tela classificados, os quadros
+
+50
+00:01:54,360 --> 00:01:59,120
+mostram os anúncios no ar, os que estão
+
+51
+00:01:56,480 --> 00:02:01,372
+em análise e os vendidos. Em meus
+
+52
+00:01:59,120 --> 00:02:03,892
+anúncios, cada um mostra situação, o
+
+53
+00:02:01,372 --> 00:02:06,132
+preço e o local. Os botões ao lado abrem
+
+54
+00:02:03,892 --> 00:02:08,892
+no site, editam, pausam, marcam como
+
+55
+00:02:06,132 --> 00:02:10,651
+vendido ou excluem. Se o portal reprovar
+
+56
+00:02:08,892 --> 00:02:12,732
+o anúncio, aparece o motivo da
+
+57
+00:02:10,651 --> 00:02:15,732
+reprovação. Clique em corrigir e
+
+58
+00:02:12,732 --> 00:02:17,652
+reenviar. No topo fica o seu plano. O
+
+59
+00:02:15,732 --> 00:02:20,172
+grátis tem um limite de anúncios no ar
+
+60
+00:02:17,652 --> 00:02:22,392
+ao mesmo tempo. Chegou no limite, pause
+
+61
+00:02:20,172 --> 00:02:24,572
+um anúncio ou mude de plano.
+
+62
+00:02:22,392 --> 00:02:27,492
+Para ver os planos, clique em planos de
+
+63
+00:02:24,572 --> 00:02:30,012
+classificados, no menu da esquerda.
+
+64
+00:02:27,492 --> 00:02:32,292
+Compare o que cada plano tem. Nos planos
+
+65
+00:02:30,012 --> 00:02:34,732
+pagos, o anúncio fica mais tempo no ar,
+
+66
+00:02:32,292 --> 00:02:36,832
+aceita mais fotos e ganha destaque e o
+
+67
+00:02:34,732 --> 00:02:39,232
+selo anunciante verificado.
+
+68
+00:02:36,832 --> 00:02:42,072
+Escolheu? Clique em quero este e siga o
+
+69
+00:02:39,232 --> 00:02:44,432
+pagamento. Em meus dados, você muda o
+
+70
+00:02:42,072 --> 00:02:46,512
+contato padrão dos próximos anúncios e a
+
+71
+00:02:44,432 --> 00:02:48,092
+foto e apresentação que aparecem junto
+
+72
+00:02:46,512 --> 00:02:51,072
+deles no site.
+
+73
+00:02:48,092 --> 00:02:52,992
+E em segurança, você troca sua senha. Da
+
+74
+00:02:51,072 --> 00:02:55,352
+próxima vez, é só entrar com o seu
+
+75
+00:02:52,992 --> 00:02:57,832
+e-mail e a sua senha. Você cai direto
+
+76
+00:02:55,352 --> 00:02:59,712
+nos seus anúncios. Pronto!
+
+77
+00:02:57,832 --> 00:03:01,952
+Agora é só anunciar o que está parado em
+
+78
+00:02:59,712 --> 00:03:04,352
+casa e responder os interessados no
+
+79
+00:03:01,952 --> 00:03:04,352
+WhatsApp.
+

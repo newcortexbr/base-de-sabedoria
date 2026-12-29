@@ -1,0 +1,392 @@
+1
+00:00:00,119 --> 00:00:04,800
+Os banners publicitários são uma das
+
+2
+00:00:02,200 --> 00:00:07,239
+maiores fontes de receita do seu portal.
+
+3
+00:00:04,800 --> 00:00:10,239
+As empresas pagam para a marca aparecer
+
+4
+00:00:07,239 --> 00:00:12,159
+nas páginas mais vistas da cidade. Nesta
+
+5
+00:00:10,239 --> 00:00:14,159
+série, você vai ver a lista e o
+
+6
+00:00:12,159 --> 00:00:16,719
+cadastro, o mesmo banner em várias
+
+7
+00:00:14,159 --> 00:00:18,600
+páginas, o outdoor da página inicial e
+
+8
+00:00:16,719 --> 00:00:20,559
+os anunciantes do turismo.
+
+9
+00:00:18,600 --> 00:00:23,319
+No menu lateral, clique em banners
+
+10
+00:00:20,559 --> 00:00:25,559
+publicitários. O aviso amarelo lembra
+
+11
+00:00:23,319 --> 00:00:28,479
+que o anunciante pode se cadastrar pelo
+
+12
+00:00:25,559 --> 00:00:31,079
+portal e enviar a própria arte. Copie o
+
+13
+00:00:28,479 --> 00:00:33,360
+link ou clique em enviar no WhatsApp.
+
+14
+00:00:31,079 --> 00:00:35,200
+Cada linha mostra a arte, o título, a
+
+15
+00:00:33,360 --> 00:00:37,599
+página e o lugar do banner, como
+
+16
+00:00:35,200 --> 00:00:40,080
+notícias, topo da página, e o período em
+
+17
+00:00:37,599 --> 00:00:42,520
+que ele fica no ar. O selo colorido
+
+18
+00:00:40,080 --> 00:00:44,319
+mostra a situação: no ar, agendado,
+
+19
+00:00:42,520 --> 00:00:46,240
+vencido, fora do ar, aguardando
+
+20
+00:00:44,319 --> 00:00:47,580
+pagamento, pendente de aprovação ou
+
+21
+00:00:46,240 --> 00:00:49,459
+reprovado.
+
+22
+00:00:47,580 --> 00:00:52,099
+Para achar um banner, digite em buscar
+
+23
+00:00:49,459 --> 00:00:54,299
+por título. Ao lado, escolha a página e,
+
+24
+00:00:52,099 --> 00:00:57,099
+se quiser, o formato, como topo da
+
+25
+00:00:54,299 --> 00:00:59,540
+página, rodapé da página ou lateral. No
+
+26
+00:00:57,099 --> 00:01:01,740
+guia comercial, esse segundo filtro vira
+
+27
+00:00:59,540 --> 00:01:03,380
+onde no guia, para separar o banner
+
+28
+00:01:01,740 --> 00:01:04,599
+geral do guia do banner de uma
+
+29
+00:01:03,380 --> 00:01:06,660
+categoria.
+
+30
+00:01:04,599 --> 00:01:08,860
+Em todas as situações, veja só os
+
+31
+00:01:06,660 --> 00:01:11,419
+banners de uma situação e limpar tira
+
+32
+00:01:08,860 --> 00:01:13,699
+todos os filtros. Em cada banner,
+
+33
+00:01:11,419 --> 00:01:16,419
+desativar tira do ar sem apagar, editar
+
+34
+00:01:13,699 --> 00:01:18,900
+abre o cadastro e excluir apaga.
+
+35
+00:01:16,419 --> 00:01:20,739
+Banner vencido sai do site sozinho. E o
+
+36
+00:01:18,900 --> 00:01:23,180
+banner comprado por uma empresa, que
+
+37
+00:01:20,739 --> 00:01:26,099
+espera a sua aprovação, você aprova em
+
+38
+00:01:23,180 --> 00:01:29,019
+aprovações e denúncias. Agora um banner
+
+39
+00:01:26,099 --> 00:01:30,860
+novo. Clique em novo banner. Em título,
+
+40
+00:01:29,019 --> 00:01:33,099
+dê um nome para você reconhecer o
+
+41
+00:01:30,860 --> 00:01:35,739
+banner, como promoção de verão da loja
+
+42
+00:01:33,099 --> 00:01:38,400
+Praia Mar. Em arte do banner, escolha o
+
+43
+00:01:35,739 --> 00:01:41,379
+tipo: foto, GIF animado ou vídeo.
+
+44
+00:01:38,400 --> 00:01:44,660
+A foto pode ter até 10 MB, o GIF até 5
+
+45
+00:01:41,379 --> 00:01:47,339
+MB e o vídeo só em MP4 com até 8 MB e 30
+
+46
+00:01:44,660 --> 00:01:49,739
+segundos. O vídeo toca sempre sem som e
+
+47
+00:01:47,339 --> 00:01:52,019
+repete sozinho. A capa sai do primeiro
+
+48
+00:01:49,739 --> 00:01:54,980
+quadro e você pode trocar em usar outra
+
+49
+00:01:52,019 --> 00:01:57,379
+imagem. Repare no aviso. Cada banner
+
+50
+00:01:54,980 --> 00:02:00,372
+fica 7 segundos na tela e passa para o
+
+51
+00:01:57,379 --> 00:02:02,812
+próximo quando há mais de um no espaço.
+
+52
+00:02:00,372 --> 00:02:05,252
+Em URL de destino, coloque para onde o
+
+53
+00:02:02,812 --> 00:02:08,091
+clique leva, como site ou WhatsApp da
+
+54
+00:02:05,252 --> 00:02:10,412
+empresa. Agora, a posição. Clique no
+
+55
+00:02:08,091 --> 00:02:13,092
+campo e escolha onde o banner aparece. A
+
+56
+00:02:10,412 --> 00:02:14,972
+lista é separada por página do site e
+
+57
+00:02:13,092 --> 00:02:18,252
+cada opção já mostra o tamanho ideal da
+
+58
+00:02:14,972 --> 00:02:21,092
+arte em pixels. O topo e o rodapé das
+
+59
+00:02:18,252 --> 00:02:24,812
+páginas pedem 2000 por 400.
+
+60
+00:02:21,092 --> 00:02:28,292
+Dentro da matéria, 1800 por 560 e a
+
+61
+00:02:24,812 --> 00:02:30,932
+lateral 600 por 800 em pé. O outdoor da
+
+62
+00:02:28,292 --> 00:02:32,932
+página inicial tem medida fixa e só ele
+
+63
+00:02:30,932 --> 00:02:34,732
+recusa a arte fora do formato. Nas
+
+64
+00:02:32,932 --> 00:02:37,212
+outras posições, a medida é uma
+
+65
+00:02:34,732 --> 00:02:39,732
+recomendação. Use o filtro para achar
+
+66
+00:02:37,212 --> 00:02:42,092
+rápido. Digitando matéria, por exemplo,
+
+67
+00:02:39,732 --> 00:02:43,532
+aparecem as posições dentro e ao lado
+
+68
+00:02:42,092 --> 00:02:46,172
+das notícias.
+
+69
+00:02:43,532 --> 00:02:48,452
+Escolhendo guia topo da página, aparece
+
+70
+00:02:46,172 --> 00:02:50,932
+a categoria do guia. Com uma categoria,
+
+71
+00:02:48,452 --> 00:02:53,012
+o banner aparece só na página dela e sai
+
+72
+00:02:50,932 --> 00:02:54,892
+da página principal do guia.
+
+73
+00:02:53,012 --> 00:02:57,012
+Ao lado, a prévia abre a página de
+
+74
+00:02:54,892 --> 00:02:59,492
+verdade do seu site com o espaço do
+
+75
+00:02:57,012 --> 00:03:02,212
+banner aceso. Dá para ver no computador
+
+76
+00:02:59,492 --> 00:03:03,972
+e no celular. Em dados da venda, que
+
+77
+00:03:02,212 --> 00:03:06,452
+nunca aparecem para o visitante,
+
+78
+00:03:03,972 --> 00:03:07,892
+preencha o nome da empresa, o telefone e
+
+79
+00:03:06,452 --> 00:03:09,972
+o valor do plano.
+
+80
+00:03:07,892 --> 00:03:11,852
+Em atrelar a um cliente, você liga o
+
+81
+00:03:09,972 --> 00:03:15,012
+banner a um cliente já cadastrado em
+
+82
+00:03:11,852 --> 00:03:17,132
+meus clientes. É opcional. Por fim,
+
+83
+00:03:15,012 --> 00:03:19,492
+escolha a data início, a data fim e a
+
+84
+00:03:17,132 --> 00:03:20,772
+ordem, deixe ativo marcado e clique em
+
+85
+00:03:19,492 --> 00:03:23,012
+salvar banner.
+
+86
+00:03:20,772 --> 00:03:25,852
+Pronto, o banner já está na lista e
+
+87
+00:03:23,012 --> 00:03:28,132
+entra no ar na data de início. No site,
+
+88
+00:03:25,852 --> 00:03:30,052
+o banner aparece no lugar escolhido. Com
+
+89
+00:03:28,132 --> 00:03:33,172
+mais de um no mesmo espaço, eles se
+
+90
+00:03:30,052 --> 00:03:35,292
+revezam e o visitante passa pelas setas.
+
+91
+00:03:33,172 --> 00:03:37,572
+Para mudar um banner, clique em editar.
+
+92
+00:03:35,292 --> 00:03:40,052
+Você troca a arte, o link, a posição ou
+
+93
+00:03:37,572 --> 00:03:42,892
+as datas. Se não escolher uma arte nova,
+
+94
+00:03:40,052 --> 00:03:45,012
+a atual continua. Pronto, agora você
+
+95
+00:03:42,892 --> 00:03:45,812
+cadastra e acompanha cada banner do
+
+96
+00:03:45,012 --> 00:03:47,772
+portal.
+
+97
+00:03:45,812 --> 00:03:51,372
+No próximo vídeo, veja como colocar o
+
+98
+00:03:47,772 --> 00:03:51,372
+mesmo banner em várias páginas.
+

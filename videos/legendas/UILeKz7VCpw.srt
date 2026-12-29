@@ -1,0 +1,268 @@
+1
+00:00:00,119 --> 00:00:04,320
+Com o delivery com IA, você monta o
+
+2
+00:00:02,400 --> 00:00:06,639
+cardápio da sua loja de delivery em
+
+3
+00:00:04,320 --> 00:00:08,600
+poucos minutos. Manda uma foto e a
+
+4
+00:00:06,639 --> 00:00:11,399
+inteligência artificial cadastra os
+
+5
+00:00:08,600 --> 00:00:13,640
+produtos. O delivery aparece quando a
+
+6
+00:00:11,399 --> 00:00:15,960
+categoria da sua empresa tem delivery e
+
+7
+00:00:13,640 --> 00:00:17,079
+o seu plano do Guia inclui as páginas da
+
+8
+00:00:15,960 --> 00:00:19,639
+empresa.
+
+9
+00:00:17,079 --> 00:00:22,040
+Na sua conta, clique em Guia Comercial e
+
+10
+00:00:19,639 --> 00:00:23,920
+desça até Páginas da sua empresa. No
+
+11
+00:00:22,040 --> 00:00:27,040
+quadro cardápio do delivery, clique em
+
+12
+00:00:23,920 --> 00:00:29,200
+configurar. Aqui você cuida da sua loja.
+
+13
+00:00:27,040 --> 00:00:31,559
+A chave receber pedidos pelo delivery do
+
+14
+00:00:29,200 --> 00:00:33,500
+portal mantém o botão de pedido ligado
+
+15
+00:00:31,559 --> 00:00:35,560
+na página da sua empresa.
+
+16
+00:00:33,500 --> 00:00:37,639
+Na aba cardápio, no quadro monte seu
+
+17
+00:00:35,560 --> 00:00:40,759
+cardápio em poucos minutos, clique em
+
+18
+00:00:37,639 --> 00:00:43,080
+criar com IA. Envie a foto, o print ou o
+
+19
+00:00:40,759 --> 00:00:45,700
+PDF do seu cardápio até cinco partes e
+
+20
+00:00:43,080 --> 00:00:48,220
+clique em ler cardápio com IA. A leitura
+
+21
+00:00:45,700 --> 00:00:50,939
+leva cerca de um minuto. Se faltar algum
+
+22
+00:00:48,220 --> 00:00:52,819
+preço, a tela pede para você conferir.
+
+23
+00:00:50,939 --> 00:00:54,860
+Digite o preço que falta e no que só
+
+24
+00:00:52,819 --> 00:00:58,020
+precisa de conferência, clique em está
+
+25
+00:00:54,860 --> 00:01:00,220
+certo. Depois, em continuar. Em fotos
+
+26
+00:00:58,020 --> 00:01:02,540
+dos pratos, arraste as fotos que a IA
+
+27
+00:01:00,220 --> 00:01:04,900
+recortou do cardápio até cada produto ou
+
+28
+00:01:02,540 --> 00:01:07,419
+envie uma foto pelo botão de upload. É
+
+29
+00:01:04,900 --> 00:01:10,099
+opcional. Clique em um produto para
+
+30
+00:01:07,419 --> 00:01:12,419
+corrigir o nome, a descrição ou o preço
+
+31
+00:01:10,099 --> 00:01:15,580
+ou para marcar como mais pedido. Depois,
+
+32
+00:01:12,419 --> 00:01:17,699
+clique em salvar. Atenção, no delivery
+
+33
+00:01:15,580 --> 00:01:19,260
+só a tag mais pedido entra e o preço
+
+34
+00:01:17,699 --> 00:01:21,660
+promocional fica de fora.
+
+35
+00:01:19,260 --> 00:01:24,379
+Produto sem preço entra indisponível até
+
+36
+00:01:21,660 --> 00:01:26,819
+você preencher. Tudo certo? Clique em
+
+37
+00:01:24,379 --> 00:01:28,900
+publicar cardápio. Se a loja já tinha
+
+38
+00:01:26,819 --> 00:01:31,379
+produtos, deixe marcado adicionar ao que
+
+39
+00:01:28,900 --> 00:01:34,220
+já tem e clique em publicar.
+
+40
+00:01:31,379 --> 00:01:36,220
+Pronto. Aparece cardápio publicado e os
+
+41
+00:01:34,220 --> 00:01:38,379
+produtos novos já estão no cardápio do
+
+42
+00:01:36,220 --> 00:01:41,099
+delivery. Clique em editar para
+
+43
+00:01:38,379 --> 00:01:43,180
+completar cada produto. Coloque a foto,
+
+44
+00:01:41,099 --> 00:01:44,339
+escolha a seção e marque destacar no
+
+45
+00:01:43,180 --> 00:01:46,699
+cardápio.
+
+46
+00:01:44,339 --> 00:01:49,339
+Para tirar um produto do ar sem apagar,
+
+47
+00:01:46,699 --> 00:01:51,459
+desligue publicado no site. Na aba
+
+48
+00:01:49,339 --> 00:01:54,059
+entregue pagamento, confira o WhatsApp
+
+49
+00:01:51,459 --> 00:01:56,500
+dos pedidos, a taxa de entrega, o pedido
+
+50
+00:01:54,059 --> 00:01:58,300
+mínimo, o tempo de entrega e as formas
+
+51
+00:01:56,500 --> 00:02:01,412
+de pagamento. Clique em salvar
+
+52
+00:01:58,300 --> 00:02:03,932
+configuração. Sem o WhatsApp pedidos, o
+
+53
+00:02:01,412 --> 00:02:06,052
+pedido do cliente não chega até você. Se
+
+54
+00:02:03,932 --> 00:02:08,651
+ele faltar com a loja aberta, a tela
+
+55
+00:02:06,052 --> 00:02:10,892
+avisa em vermelho. E em onde entrego,
+
+56
+00:02:08,651 --> 00:02:11,612
+escolha as cidades e os bairros que você
+
+57
+00:02:10,892 --> 00:02:13,372
+atende.
+
+58
+00:02:11,612 --> 00:02:16,132
+Pedidos de fora dessas áreas são
+
+59
+00:02:13,372 --> 00:02:18,332
+recusados. No site, a sua loja de
+
+60
+00:02:16,132 --> 00:02:21,212
+delivery já mostra os produtos novos,
+
+61
+00:02:18,332 --> 00:02:23,372
+separados por seção. O cliente escolhe
+
+62
+00:02:21,212 --> 00:02:25,732
+os produtos e finaliza o pedido, que
+
+63
+00:02:23,372 --> 00:02:26,892
+chega no WhatsApp da loja e na sua fila
+
+64
+00:02:25,732 --> 00:02:29,372
+de pedidos.
+
+65
+00:02:26,892 --> 00:02:31,892
+Pronto! Sua loja de delivery está com o
+
+66
+00:02:29,372 --> 00:02:34,372
+cardápio completo, sem cadastrar produto
+
+67
+00:02:31,892 --> 00:02:34,372
+por produto.
+

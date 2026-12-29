@@ -1,0 +1,204 @@
+1
+00:00:00,219 --> 00:00:04,380
+Farmácias de plantão mostra no seu
+
+2
+00:00:02,180 --> 00:00:07,139
+portal qual farmácia está aberta agora
+
+3
+00:00:04,380 --> 00:00:09,539
+na cidade, com telefone, WhatsApp e como
+
+4
+00:00:07,139 --> 00:00:12,100
+chegar. Neste primeiro vídeo você
+
+5
+00:00:09,539 --> 00:00:13,619
+cadastra as farmácias, no próximo monta
+
+6
+00:00:12,100 --> 00:00:15,899
+a escala do mês.
+
+7
+00:00:13,619 --> 00:00:18,180
+Se o menu não aparecer, ligue o módulo
+
+8
+00:00:15,899 --> 00:00:20,540
+farmácias de plantão em configurações,
+
+9
+00:00:18,180 --> 00:00:23,579
+módulos do portal e clique em salvar
+
+10
+00:00:20,540 --> 00:00:26,180
+módulos. No menu lateral abra farmácias
+
+11
+00:00:23,579 --> 00:00:27,940
+de plantão e clique em farmácias.
+
+12
+00:00:26,180 --> 00:00:30,579
+Aqui fica a lista de farmácias do
+
+13
+00:00:27,940 --> 00:00:33,180
+plantão. Ela é só deste módulo, separada
+
+14
+00:00:30,579 --> 00:00:35,659
+do radar de preços. Em cada linha você
+
+15
+00:00:33,180 --> 00:00:37,779
+vê o nome, o endereço, o telefone, se
+
+16
+00:00:35,659 --> 00:00:39,020
+atende por WhatsApp e quantos plantões
+
+17
+00:00:37,779 --> 00:00:41,939
+ela já tem.
+
+18
+00:00:39,020 --> 00:00:44,180
+Para cadastrar, clique em nova farmácia.
+
+19
+00:00:41,939 --> 00:00:46,380
+Em nome que aparece no site, escreva o
+
+20
+00:00:44,180 --> 00:00:49,720
+nome da farmácia, como Drogaria Praia da
+
+21
+00:00:46,380 --> 00:00:52,279
+Costa e digite o CEP. A cidade, o bairro
+
+22
+00:00:49,720 --> 00:00:54,639
+e a rua se preenchem sozinhos. Depois
+
+23
+00:00:52,279 --> 00:00:56,680
+complete o número e o complemento. Em
+
+24
+00:00:54,639 --> 00:00:59,000
+telefone, coloque o número da farmácia.
+
+25
+00:00:56,680 --> 00:01:00,200
+Sem telefone, o botão ligar não aparece
+
+26
+00:00:59,000 --> 00:01:02,560
+no site.
+
+27
+00:01:00,200 --> 00:01:05,120
+Preencha o WhatsApp só se a farmácia
+
+28
+00:01:02,560 --> 00:01:07,400
+confirmou que atende por ele. Deixe
+
+29
+00:01:05,120 --> 00:01:10,000
+marcada a opção ativa para ela aparecer
+
+30
+00:01:07,400 --> 00:01:12,839
+na busca do calendário. Se ela abre o
+
+31
+00:01:10,000 --> 00:01:14,300
+tempo todo, marque funciona 24 horas
+
+32
+00:01:12,839 --> 00:01:16,760
+todos os dias.
+
+33
+00:01:14,300 --> 00:01:19,360
+Clique em salvar. Pronto, a farmácia já
+
+34
+00:01:16,760 --> 00:01:21,279
+está na lista. Farmácias que vieram de
+
+35
+00:01:19,360 --> 00:01:23,680
+um arquivo ou da pesquisa com IA
+
+36
+00:01:21,279 --> 00:01:25,160
+aparecem com a etiqueta veio do arquivo
+
+37
+00:01:23,680 --> 00:01:27,480
+ou veio da IA.
+
+38
+00:01:25,160 --> 00:01:29,599
+Para achar uma farmácia, digite o nome
+
+39
+00:01:27,480 --> 00:01:32,599
+ou endereço na busca. Em situação,
+
+40
+00:01:29,599 --> 00:01:34,800
+escolha todas, só ativas ou só inativas.
+
+41
+00:01:32,599 --> 00:01:37,400
+A chave de cada linha ativa ou desativa
+
+42
+00:01:34,800 --> 00:01:40,239
+a farmácia. Desativada, ela sai da busca
+
+43
+00:01:37,400 --> 00:01:42,879
+do calendário, mas o histórico fica. O
+
+44
+00:01:40,239 --> 00:01:44,360
+lápis edita e a lixeira exclui. Farmácia
+
+45
+00:01:42,879 --> 00:01:46,919
+que já tem plantão não pode ser
+
+46
+00:01:44,360 --> 00:01:49,239
+excluída. Nesse caso, desative.
+
+47
+00:01:46,919 --> 00:01:52,239
+E corrigir um telefone aqui muda no site
+
+48
+00:01:49,239 --> 00:01:54,480
+na hora, até numa escala já publicada.
+
+49
+00:01:52,239 --> 00:01:56,680
+Pronto, com as farmácias cadastradas, é
+
+50
+00:01:54,480 --> 00:01:59,319
+só montar a escala do mês. Veja no
+
+51
+00:01:56,680 --> 00:01:59,319
+próximo vídeo.
+

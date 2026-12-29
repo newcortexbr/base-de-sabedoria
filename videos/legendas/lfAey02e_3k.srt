@@ -1,0 +1,220 @@
+1
+00:00:00,119 --> 00:00:04,000
+Neste vídeo você vai organizar as
+
+2
+00:00:01,759 --> 00:00:06,360
+editorias do portal em categorias e
+
+3
+00:00:04,000 --> 00:00:09,720
+subcategorias e definir quem assina as
+
+4
+00:00:06,360 --> 00:00:11,680
+notícias em autor. No menu lateral abra
+
+5
+00:00:09,720 --> 00:00:13,039
+notícia e clique em categorias e
+
+6
+00:00:11,680 --> 00:00:15,520
+subcategorias.
+
+7
+00:00:13,039 --> 00:00:17,840
+Agora as duas ficam numa tela só. No
+
+8
+00:00:15,520 --> 00:00:20,559
+topo você vê quantas categorias e
+
+9
+00:00:17,840 --> 00:00:22,799
+quantas subcategorias o portal tem. Cada
+
+10
+00:00:20,559 --> 00:00:24,879
+cartão é uma categoria com a cor, o
+
+11
+00:00:22,799 --> 00:00:26,600
+nome, quantas subcategorias e quantas
+
+12
+00:00:24,879 --> 00:00:28,559
+notícias ela tem.
+
+13
+00:00:26,600 --> 00:00:30,920
+Para criar uma categoria clique em
+
+14
+00:00:28,559 --> 00:00:32,840
+cadastrar categoria. Escreva o nome,
+
+15
+00:00:30,920 --> 00:00:36,000
+escolha a cor numa das bolinhas ou no
+
+16
+00:00:32,840 --> 00:00:38,000
+seletor e clique em salvar. A etiqueta
+
+17
+00:00:36,000 --> 00:00:40,459
+ativo mostra que a categoria está em
+
+18
+00:00:38,000 --> 00:00:43,380
+uso. Clique nela para desativar. A
+
+19
+00:00:40,459 --> 00:00:45,619
+categoria inativa sai do menu do site. O
+
+20
+00:00:43,380 --> 00:00:48,060
+lápis edita o nome e a cor e a lixeira
+
+21
+00:00:45,619 --> 00:00:50,380
+exclui. Atenção, excluir leva junto as
+
+22
+00:00:48,060 --> 00:00:51,540
+subcategorias e as notícias ficam sem
+
+23
+00:00:50,380 --> 00:00:53,819
+categoria.
+
+24
+00:00:51,540 --> 00:00:55,340
+Agora as subcategorias. Clique na
+
+25
+00:00:53,819 --> 00:00:57,580
+setinha do cartão para abrir a
+
+26
+00:00:55,340 --> 00:01:00,540
+categoria. Os cartões começam sempre
+
+27
+00:00:57,580 --> 00:01:02,580
+fechados. Para criar clique em criar
+
+28
+00:01:00,540 --> 00:01:05,099
+subcategoria. Digite o nome, por
+
+29
+00:01:02,580 --> 00:01:07,860
+exemplo, Vila Velha dentro de cidades e
+
+30
+00:01:05,099 --> 00:01:10,059
+clique em salvar. Cada subcategoria
+
+31
+00:01:07,860 --> 00:01:12,739
+também tem a etiqueta ativo, o lápis
+
+32
+00:01:10,059 --> 00:01:15,300
+para editar e a lixeira para excluir.
+
+33
+00:01:12,739 --> 00:01:17,739
+Na edição da subcategoria dá até para
+
+34
+00:01:15,300 --> 00:01:20,099
+mudar a categoria em que ela fica. As
+
+35
+00:01:17,739 --> 00:01:22,379
+subcategorias aparecem no cadastro da
+
+36
+00:01:20,099 --> 00:01:24,519
+notícia logo depois da categoria e
+
+37
+00:01:22,379 --> 00:01:27,360
+também no filtro da lista.
+
+38
+00:01:24,519 --> 00:01:29,599
+Agora o autor. No menu clique em autor.
+
+39
+00:01:27,360 --> 00:01:32,000
+Aqui fica a assinatura do portal. Ela
+
+40
+00:01:29,599 --> 00:01:34,800
+vale para as notícias que você escreve e
+
+41
+00:01:32,000 --> 00:01:36,959
+para as importadas automaticamente.
+
+42
+00:01:34,800 --> 00:01:39,639
+As matérias dos jornalistas saem com a
+
+43
+00:01:36,959 --> 00:01:42,239
+assinatura de cada um, que eles mesmos
+
+44
+00:01:39,639 --> 00:01:44,440
+preenchem na área deles. Envia a foto,
+
+45
+00:01:42,239 --> 00:01:46,919
+escreva o nome e o cargo, como redação
+
+46
+00:01:44,440 --> 00:01:49,120
+ou editor chefe e uma bio curta.
+
+47
+00:01:46,919 --> 00:01:51,599
+Se quiser preencha o site, o Instagram,
+
+48
+00:01:49,120 --> 00:01:54,599
+o Facebook, o LinkedIn, o WhatsApp e o
+
+49
+00:01:51,599 --> 00:01:56,959
+e-mail público. Depois clique em salvar.
+
+50
+00:01:54,599 --> 00:01:59,440
+No site a assinatura aparece no topo de
+
+51
+00:01:56,959 --> 00:02:02,332
+cada notícia com a foto e o nome e no
+
+52
+00:01:59,440 --> 00:02:05,092
+fim matéria fica o quadro sobre o autor.
+
+53
+00:02:02,332 --> 00:02:07,612
+Pronto! Com as editorias organizadas e a
+
+54
+00:02:05,092 --> 00:02:11,052
+assinatura no lugar, o seu portal fica
+
+55
+00:02:07,612 --> 00:02:11,052
+com cara de jornal profissional.
+

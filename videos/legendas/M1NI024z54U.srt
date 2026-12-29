@@ -1,0 +1,396 @@
+1
+00:00:00,180 --> 00:00:04,539
+Com os sorteios, o seu portal promove
+
+2
+00:00:02,099 --> 00:00:07,420
+prêmios de empresas parceiras, atrai
+
+3
+00:00:04,539 --> 00:00:09,659
+visitantes e ganha audiência. E tudo
+
+4
+00:00:07,420 --> 00:00:11,579
+acontece dentro do portal, a inscrição,
+
+5
+00:00:09,659 --> 00:00:12,699
+a roleta ao vivo e o anúncio do
+
+6
+00:00:11,579 --> 00:00:14,699
+ganhador.
+
+7
+00:00:12,699 --> 00:00:17,260
+Os sorteios fazem parte da versão
+
+8
+00:00:14,699 --> 00:00:19,860
+avançado do portal e o módulo precisa
+
+9
+00:00:17,260 --> 00:00:22,299
+estar ligado em módulos do portal. No
+
+10
+00:00:19,860 --> 00:00:24,579
+painel, abra sorteios. Aqui ficam dois
+
+11
+00:00:22,299 --> 00:00:27,059
+itens: sorteios, onde você cria e
+
+12
+00:00:24,579 --> 00:00:29,659
+sorteia, e participantes de sorteio.
+
+13
+00:00:27,059 --> 00:00:31,620
+No topo, os números. Abertos agora,
+
+14
+00:00:29,659 --> 00:00:34,340
+participantes somados, aguardando
+
+15
+00:00:31,620 --> 00:00:36,939
+sorteio e ganhadores sorteados. As abas
+
+16
+00:00:34,340 --> 00:00:39,500
+filtram por situação: todos, abertos
+
+17
+00:00:36,939 --> 00:00:41,939
+para sortear, sorteados e rascunhos. E a
+
+18
+00:00:39,500 --> 00:00:44,700
+busca encontra um sorteio pelo título.
+
+19
+00:00:41,939 --> 00:00:46,819
+Cada sorteio mostra a capa, a situação,
+
+20
+00:00:44,700 --> 00:00:48,580
+as datas, quantos inscritos e quantos
+
+21
+00:00:46,819 --> 00:00:50,740
+ganhadores já saíram.
+
+22
+00:00:48,580 --> 00:00:52,659
+Os botões mudam conforme a situação:
+
+23
+00:00:50,740 --> 00:00:55,020
+realizar sorteio, participantes,
+
+24
+00:00:52,659 --> 00:00:57,979
+ganhadores ou publicar. E ainda copiar
+
+25
+00:00:55,020 --> 00:01:00,020
+link, o lápis para editar e a lixeira.
+
+26
+00:00:57,979 --> 00:01:03,139
+Vamos criar um sorteio na prática.
+
+27
+00:01:00,020 --> 00:01:06,339
+Clique em novo sorteio. Primeiro, a capa
+
+28
+00:01:03,139 --> 00:01:09,260
+do sorteio. O tamanho recomendado é 1600
+
+29
+00:01:06,339 --> 00:01:10,300
+por 900 pixels, deitada, com o principal
+
+30
+00:01:09,260 --> 00:01:12,660
+no centro.
+
+31
+00:01:10,300 --> 00:01:14,819
+Depois o título, a descrição do prêmio e
+
+32
+00:01:12,660 --> 00:01:16,980
+as regras, por exemplo, idade mínima e
+
+33
+00:01:14,819 --> 00:01:19,660
+cidade. Elas aparecem na página do
+
+34
+00:01:16,980 --> 00:01:21,980
+sorteio. Se quiser, cole um vídeo do
+
+35
+00:01:19,660 --> 00:01:24,419
+YouTube e o link da live, que mostra o
+
+36
+00:01:21,980 --> 00:01:26,779
+botão assistir a live no YouTube.
+
+37
+00:01:24,419 --> 00:01:28,980
+Agora as datas. Em inscrições de, se
+
+38
+00:01:26,779 --> 00:01:31,779
+ficar vazio, as inscrições abrem assim
+
+39
+00:01:28,980 --> 00:01:33,940
+que você publicar. Em inscrições até,
+
+40
+00:01:31,779 --> 00:01:36,260
+você define quando elas encerram. E em
+
+41
+00:01:33,940 --> 00:01:39,099
+sorteio em, o dia e a hora do sorteio ao
+
+42
+00:01:36,260 --> 00:01:41,580
+vivo. Defina a quantidade de ganhadores
+
+43
+00:01:39,099 --> 00:01:43,660
+e em oferecido por, escolha a empresa do
+
+44
+00:01:41,580 --> 00:01:46,940
+guia que patrocina o prêmio. Aqui, a
+
+45
+00:01:43,660 --> 00:01:49,379
+Churrascaria Gaúcha. Em a roleta mostra,
+
+46
+00:01:46,940 --> 00:01:51,339
+escolha nomes ou números e marque se
+
+47
+00:01:49,379 --> 00:01:53,940
+quer mostrar a contagem de participantes
+
+48
+00:01:51,339 --> 00:01:56,379
+no site. Salvar rascunho guarda sem
+
+49
+00:01:53,940 --> 00:01:57,699
+publicar e publicar coloca o sorteio no
+
+50
+00:01:56,379 --> 00:02:00,332
+ar na hora.
+
+51
+00:01:57,699 --> 00:02:02,492
+Pronto, o sorteio está no ar. Na
+
+52
+00:02:00,332 --> 00:02:05,732
+clique em copiar link para divulgar nas
+
+53
+00:02:02,492 --> 00:02:07,732
+redes e nos grupos de WhatsApp. Atenção,
+
+54
+00:02:05,732 --> 00:02:09,731
+depois que alguém se inscreve, o início
+
+55
+00:02:07,732 --> 00:02:12,492
+das inscrições, a quantidade de
+
+56
+00:02:09,731 --> 00:02:14,492
+ganhadores e a roleta não mudam mais.
+
+57
+00:02:12,492 --> 00:02:16,972
+Já o fim das inscrições e a data do
+
+58
+00:02:14,492 --> 00:02:19,852
+sorteio podem ser ajustados até sair o
+
+59
+00:02:16,972 --> 00:02:21,852
+primeiro ganhador. No portal, a página
+
+60
+00:02:19,852 --> 00:02:23,892
+do sorteio mostra a capa, a empresa que
+
+61
+00:02:21,852 --> 00:02:26,452
+oferece o prêmio com ver no guia e
+
+62
+00:02:23,892 --> 00:02:28,172
+WhatsApp, o prêmio e as regras.
+
+63
+00:02:26,452 --> 00:02:30,612
+O visitante clica em participar do
+
+64
+00:02:28,172 --> 00:02:33,292
+sorteio e informa o nome, o sobrenome e
+
+65
+00:02:30,612 --> 00:02:35,492
+o WhatsApp com DDD. Ele confirma que o
+
+66
+00:02:33,292 --> 00:02:37,612
+número é dele e que leu as regras e
+
+67
+00:02:35,492 --> 00:02:40,372
+clica em confirmar participação.
+
+68
+00:02:37,612 --> 00:02:42,732
+Na hora, recebe o número da sorte. No
+
+69
+00:02:40,372 --> 00:02:44,892
+painel, em participantes de sorteios,
+
+70
+00:02:42,732 --> 00:02:47,292
+você busca por nome ou WhatsApp, filtra
+
+71
+00:02:44,892 --> 00:02:49,172
+por sorteio, marca só ganhadores e
+
+72
+00:02:47,292 --> 00:02:51,332
+exporta em CSV o Excel.
+
+73
+00:02:49,172 --> 00:02:54,172
+Chegou a hora do sorteio? Na lista,
+
+74
+00:02:51,332 --> 00:02:56,252
+clique em realizar sorteio. Se a data
+
+75
+00:02:54,172 --> 00:02:58,252
+marcada ainda não chegou, o painel
+
+76
+00:02:56,252 --> 00:03:00,252
+pergunta se você quer adiantar.
+
+77
+00:02:58,252 --> 00:03:02,932
+Em realizar agora, as inscrições se
+
+78
+00:03:00,252 --> 00:03:05,132
+encerram na hora. Na tela sortear ao
+
+79
+00:03:02,932 --> 00:03:07,772
+vivo, use tela cheia para transmitir na
+
+80
+00:03:05,132 --> 00:03:09,252
+live ou num telão e clique em sortear
+
+81
+00:03:07,772 --> 00:03:11,732
+primeiro ganhador.
+
+82
+00:03:09,252 --> 00:03:13,972
+Começa a contagem regressiva, a roleta
+
+83
+00:03:11,732 --> 00:03:16,452
+gira e o ganhador aparece com confete na
+
+84
+00:03:13,972 --> 00:03:18,632
+tela. No cartão do ganhador fica o
+
+85
+00:03:16,452 --> 00:03:20,672
+número da sorte e o WhatsApp.
+
+86
+00:03:18,632 --> 00:03:22,952
+Clique em chamar no WhatsApp para
+
+87
+00:03:20,672 --> 00:03:25,472
+combinar a entrega. Em entrega do
+
+88
+00:03:22,952 --> 00:03:27,792
+prêmio, marque a situação aguardando
+
+89
+00:03:25,472 --> 00:03:29,152
+contato, contatado, prêmio entregue ou
+
+90
+00:03:27,792 --> 00:03:31,512
+não respondeu.
+
+91
+00:03:29,152 --> 00:03:33,992
+Se o ganhador não responder, use não
+
+92
+00:03:31,512 --> 00:03:36,472
+respondeu, sortear outro no lugar. A
+
+93
+00:03:33,992 --> 00:03:38,352
+troca fica registrada e o portal mostra
+
+94
+00:03:36,472 --> 00:03:39,552
+que o ganhador foi substituído por não
+
+95
+00:03:38,352 --> 00:03:42,472
+responder.
+
+96
+00:03:39,552 --> 00:03:44,672
+Pronto, crie, publique, sorteie ao vivo
+
+97
+00:03:42,472 --> 00:03:46,792
+e entregue o prêmio com audiência para o
+
+98
+00:03:44,672 --> 00:03:49,192
+portal e visibilidade para as empresas
+
+99
+00:03:46,792 --> 00:03:49,192
+parceiras.
+

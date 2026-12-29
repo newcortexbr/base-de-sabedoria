@@ -1,0 +1,172 @@
+1
+00:00:00,200 --> 00:00:04,480
+Benefícios Sociais ajuda o morador a
+
+2
+00:00:02,480 --> 00:00:07,519
+descobrir a quais programas do governo
+
+3
+00:00:04,480 --> 00:00:10,239
+federal ele pode ter direito, como Bolsa
+
+4
+00:00:07,519 --> 00:00:12,640
+Família, Gás do Povo e Farmácia Popular.
+
+5
+00:00:10,239 --> 00:00:15,039
+Os benefícios e as regras já vêm prontos
+
+6
+00:00:12,640 --> 00:00:17,559
+no sistema. Você não precisa cadastrar
+
+7
+00:00:15,039 --> 00:00:20,479
+nada. No menu lateral, clique em
+
+8
+00:00:17,559 --> 00:00:22,600
+Benefícios Sociais. Os quadros mostram
+
+9
+00:00:20,479 --> 00:00:24,799
+quantos benefícios tem o catálogo e
+
+10
+00:00:22,600 --> 00:00:27,520
+quantos aparecem no seu site.
+
+11
+00:00:24,799 --> 00:00:29,200
+Critérios, valores e links oficiais são
+
+12
+00:00:27,520 --> 00:00:31,440
+conferidos na fonte do governo e
+
+13
+00:00:29,200 --> 00:00:34,119
+atualizados no sistema para todos os
+
+14
+00:00:31,440 --> 00:00:36,639
+portais. Para achar um benefício, digite
+
+15
+00:00:34,119 --> 00:00:38,840
+o nome ou órgão, como INSS.
+
+16
+00:00:36,639 --> 00:00:41,720
+Em cada linha, você vê o benefício, o
+
+17
+00:00:38,840 --> 00:00:44,319
+órgão e a etiqueta pronto no sistema. A
+
+18
+00:00:41,720 --> 00:00:46,380
+chave mostra se ele aparece no site.
+
+19
+00:00:44,319 --> 00:00:48,500
+Desligue para esconder um benefício. Ele
+
+20
+00:00:46,380 --> 00:00:51,220
+fica escondido e você liga de novo
+
+21
+00:00:48,500 --> 00:00:53,900
+quando quiser. O botão ver no site abre
+
+22
+00:00:51,220 --> 00:00:56,340
+a página pública. Veja como fica. No
+
+23
+00:00:53,900 --> 00:00:59,259
+site, o morador escolhe fazer a triagem
+
+24
+00:00:56,340 --> 00:01:01,020
+completa ou verificar um benefício só.
+
+25
+00:00:59,259 --> 00:01:03,380
+Na triagem, ele responde poucas
+
+26
+00:01:01,020 --> 00:01:05,739
+perguntas, sem nome e sem CPF, como a
+
+27
+00:01:03,380 --> 00:01:08,739
+idade, quantas pessoas moram na casa e a
+
+28
+00:01:05,739 --> 00:01:10,980
+renda. No fim, cada benefício ganha uma
+
+29
+00:01:08,739 --> 00:01:13,260
+nota compatível com os critérios,
+
+30
+00:01:10,980 --> 00:01:15,099
+mostrando o que atende, o que não atende
+
+31
+00:01:13,260 --> 00:01:17,379
+e o que falta confirmar.
+
+32
+00:01:15,099 --> 00:01:20,139
+E o site deixa claro, é uma orientação,
+
+33
+00:01:17,379 --> 00:01:22,059
+não uma aprovação. Cada benefício tem a
+
+34
+00:01:20,139 --> 00:01:24,699
+sua página, com quem tem direito,
+
+35
+00:01:22,059 --> 00:01:26,180
+documentos, passo a passo e onde pedir,
+
+36
+00:01:24,699 --> 00:01:28,180
+com o link oficial.
+
+37
+00:01:26,180 --> 00:01:31,339
+E nada do que o morador responde fica
+
+38
+00:01:28,180 --> 00:01:32,819
+gravado. Para a página inicial, adicione
+
+39
+00:01:31,339 --> 00:01:35,900
+o bloco Benefícios Sociais em
+
+40
+00:01:32,819 --> 00:01:37,980
+configurações, layout, tela início.
+
+41
+00:01:35,900 --> 00:01:40,099
+Pronto, seu portal passa a ajudar as
+
+42
+00:01:37,980 --> 00:01:44,019
+famílias da cidade a encontrar os seus
+
+43
+00:01:40,099 --> 00:01:44,019
+direitos sem você cadastrar nada.
+

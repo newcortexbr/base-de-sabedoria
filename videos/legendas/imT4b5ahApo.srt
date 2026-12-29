@@ -1,0 +1,244 @@
+1
+00:00:00,180 --> 00:00:04,860
+Com aplicativos conectados, você liga o
+
+2
+00:00:02,660 --> 00:00:07,460
+Muse ao seu portal e passa a cuidar do
+
+3
+00:00:04,860 --> 00:00:09,779
+site pelo WhatsApp. Você pede por
+
+4
+00:00:07,460 --> 00:00:12,260
+mensagem e o Muse cadastra, edita e
+
+5
+00:00:09,779 --> 00:00:14,220
+publica notícias, vagas, classificados e
+
+6
+00:00:12,260 --> 00:00:16,459
+o resto usando a sua conta.
+
+7
+00:00:14,220 --> 00:00:18,860
+Só o administrador do portal consegue
+
+8
+00:00:16,459 --> 00:00:20,700
+conectar. No menu lateral, no grupo
+
+9
+00:00:18,860 --> 00:00:23,180
+sistema, clique em aplicativos
+
+10
+00:00:20,700 --> 00:00:25,500
+conectados. Enquanto o Muse não está
+
+11
+00:00:23,180 --> 00:00:27,399
+ligado, a tela mostra não conectado e
+
+12
+00:00:25,500 --> 00:00:30,299
+três passos simples.
+
+13
+00:00:27,399 --> 00:00:32,099
+Passo um: clique em copiar mensagem. Ela
+
+14
+00:00:30,299 --> 00:00:34,659
+já leva o endereço de conexão do seu
+
+15
+00:00:32,099 --> 00:00:37,020
+portal. Colle a mensagem na conversa com
+
+16
+00:00:34,659 --> 00:00:39,500
+o Muse no WhatsApp. Ele responde com o
+
+17
+00:00:37,020 --> 00:00:42,619
+link da tela de autorização. Abra esse
+
+18
+00:00:39,500 --> 00:00:44,740
+link. Passo dois: entre na sua conta.
+
+19
+00:00:42,619 --> 00:00:47,220
+Preencha o e-mail e a senha deste painel
+
+20
+00:00:44,740 --> 00:00:49,340
+e clique em entrar. Se o seu portal
+
+21
+00:00:47,220 --> 00:00:51,580
+entra pela área do cliente, clique em
+
+22
+00:00:49,340 --> 00:00:53,340
+entrar com a área do cliente e use a
+
+23
+00:00:51,580 --> 00:00:55,659
+mesma conta do painel.
+
+24
+00:00:53,340 --> 00:00:58,619
+Passo três: confira o nome do portal e
+
+25
+00:00:55,659 --> 00:01:00,819
+clique em autorizar. Pronto! Volte ao
+
+26
+00:00:58,619 --> 00:01:02,500
+painel. O Muse aparece na lista com a
+
+27
+00:01:00,819 --> 00:01:05,059
+etiqueta conectado.
+
+28
+00:01:02,500 --> 00:01:07,540
+Quer ler o texto antes de copiar? Clique
+
+29
+00:01:05,059 --> 00:01:09,940
+em ver a mensagem inteira. Embaixo fica
+
+30
+00:01:07,540 --> 00:01:11,900
+o endereço da conexão com o botão copiar
+
+31
+00:01:09,940 --> 00:01:13,059
+endereço, caso o Muse peça só o
+
+32
+00:01:11,900 --> 00:01:15,940
+endereço.
+
+33
+00:01:13,059 --> 00:01:17,739
+Agora o cartão do Muse. Acesso completo
+
+34
+00:01:15,940 --> 00:01:20,019
+quer dizer que ele faz por você tudo o
+
+35
+00:01:17,739 --> 00:01:22,419
+que o painel faz e ganha sozinho cada
+
+36
+00:01:20,019 --> 00:01:24,660
+módulo novo do portal. Se aparecer
+
+37
+00:01:22,419 --> 00:01:26,879
+acesso parcial, ele só faz o que você
+
+38
+00:01:24,660 --> 00:01:29,199
+liberou ao conectar. As etiquetas
+
+39
+00:01:26,879 --> 00:01:32,080
+mostram o quê? Como notícias, vagas e
+
+40
+00:01:29,199 --> 00:01:34,040
+classificados. No rodapé do cartão, você
+
+41
+00:01:32,080 --> 00:01:36,199
+vê quando o Muse foi usado pela última
+
+42
+00:01:34,040 --> 00:01:38,440
+vez e a data da conexão.
+
+43
+00:01:36,199 --> 00:01:40,680
+Veja na prática. No WhatsApp você
+
+44
+00:01:38,440 --> 00:01:42,959
+escreve: cadastra uma notícia sobre a
+
+45
+00:01:40,680 --> 00:01:45,760
+feira de artesanato da Praia da Costa,
+
+46
+00:01:42,959 --> 00:01:48,160
+em Vila Velha. O Muse monta a notícia e
+
+47
+00:01:45,760 --> 00:01:49,000
+publica no portal com as mesmas regras
+
+48
+00:01:48,160 --> 00:01:51,239
+do painel.
+
+49
+00:01:49,000 --> 00:01:53,440
+Ela aparece em notícias como qualquer
+
+50
+00:01:51,239 --> 00:01:55,800
+outra matéria. Antes de mexer em
+
+51
+00:01:53,440 --> 00:01:58,400
+dinheiro, planos ou acessos ou de tirar
+
+52
+00:01:55,800 --> 00:01:59,900
+algo do ar, ele mostra um resumo e pede
+
+53
+00:01:58,400 --> 00:02:02,592
+a sua confirmação.
+
+54
+00:01:59,900 --> 00:02:05,112
+Quer o acesso? Clique em desconectar e
+
+55
+00:02:02,592 --> 00:02:07,832
+confirme. O Muse deixa de acessar a sua
+
+56
+00:02:05,112 --> 00:02:10,511
+conta neste portal. Para ligar de novo,
+
+57
+00:02:07,832 --> 00:02:13,672
+é só repetir os três passos. Reconectar
+
+58
+00:02:10,511 --> 00:02:15,992
+substitui a conexão anterior. Pronto!
+
+59
+00:02:13,672 --> 00:02:17,952
+Com o Muse conectado, você cuida do seu
+
+60
+00:02:15,992 --> 00:02:20,272
+portal de qualquer lugar, só mandando
+
+61
+00:02:17,952 --> 00:02:20,272
+mensagem.
+

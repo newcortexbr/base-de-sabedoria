@@ -1,0 +1,216 @@
+1
+00:00:00,079 --> 00:00:04,559
+Em jornalistas, você dá um login próprio
+
+2
+00:00:02,440 --> 00:00:07,159
+para quem vai escrever no portal, como
+
+3
+00:00:04,559 --> 00:00:09,720
+estudantes de jornalismo e colaboradores
+
+4
+00:00:07,159 --> 00:00:12,119
+da cidade. Cada jornalista publica
+
+5
+00:00:09,720 --> 00:00:14,279
+direto, vê só as próprias matérias e
+
+6
+00:00:12,119 --> 00:00:17,079
+assina com o perfil dele. Ele não entra
+
+7
+00:00:14,279 --> 00:00:19,520
+no painel e sim na área do cliente. No
+
+8
+00:00:17,079 --> 00:00:22,239
+menu lateral, abra notícias e clique em
+
+9
+00:00:19,520 --> 00:00:24,479
+jornalistas. A lista mostra o nome e o
+
+10
+00:00:22,239 --> 00:00:26,719
+e-mail de cada jornalista. O texto do
+
+11
+00:00:24,479 --> 00:00:29,280
+topo lembra onde eles entram e como
+
+12
+00:00:26,719 --> 00:00:32,200
+recuperam a senha. Para cadastrar,
+
+13
+00:00:29,280 --> 00:00:33,959
+clique em novo jornalista. Em acesso do
+
+14
+00:00:32,200 --> 00:00:36,599
+jornalista, preencha o nome do
+
+15
+00:00:33,959 --> 00:00:38,799
+responsável e o e-mail de login. É com
+
+16
+00:00:36,599 --> 00:00:41,200
+esse e-mail que ele entra. Em senha
+
+17
+00:00:38,799 --> 00:00:43,400
+inicial, digite uma senha ou clique em
+
+18
+00:00:41,200 --> 00:00:46,360
+gerar senha e o portal cria uma senha
+
+19
+00:00:43,400 --> 00:00:49,680
+segura. Mostrar deixa a senha à vista.
+
+20
+00:00:46,360 --> 00:00:51,599
+Agora clique em salvar. Pronto. A janela
+
+21
+00:00:49,680 --> 00:00:53,520
+mostra os dados de acesso, onde ele
+
+22
+00:00:51,599 --> 00:00:56,319
+entra, o usuário que é o e-mail e a
+
+23
+00:00:53,520 --> 00:00:58,479
+senha. Cada linha tem o botão copiar.
+
+24
+00:00:56,319 --> 00:01:01,040
+O jornalista recebe esses dados por
+
+25
+00:00:58,479 --> 00:01:03,119
+e-mail. Se o e-mail não sair, o aviso
+
+26
+00:01:01,040 --> 00:01:06,000
+amarelo pede para você passar os dados
+
+27
+00:01:03,119 --> 00:01:08,199
+pessoalmente. Atenção, a senha aparece
+
+28
+00:01:06,000 --> 00:01:11,080
+só agora. Anote e clique em anotei os
+
+29
+00:01:08,199 --> 00:01:13,279
+dados, fechar. Na lista, três botões
+
+30
+00:01:11,080 --> 00:01:16,400
+cuidam de cada jornalista. A chave serve
+
+31
+00:01:13,279 --> 00:01:18,800
+para resetar senha. Digite a nova senha
+
+32
+00:01:16,400 --> 00:01:21,199
+e clique em redefinir. A nova senha vai
+
+33
+00:01:18,800 --> 00:01:23,239
+por e-mail para o jornalista. O lápis
+
+34
+00:01:21,199 --> 00:01:25,680
+abre a edição para corrigir o nome. O
+
+35
+00:01:23,239 --> 00:01:28,400
+e-mail de login não muda. Se precisar,
+
+36
+00:01:25,680 --> 00:01:30,580
+redefina a senha. O cadeado bloqueia o
+
+37
+00:01:28,400 --> 00:01:33,139
+jornalista. O cadastro e as matérias
+
+38
+00:01:30,580 --> 00:01:36,180
+publicadas continuam, mas o acesso dele
+
+39
+00:01:33,139 --> 00:01:38,180
+fica suspenso. Bloqueado, ele aparece
+
+40
+00:01:36,180 --> 00:01:40,819
+com a etiqueta bloqueado. Para devolver
+
+41
+00:01:38,180 --> 00:01:42,019
+o acesso, clique no cadeado de novo e em
+
+42
+00:01:40,819 --> 00:01:44,459
+desbloquear.
+
+43
+00:01:42,019 --> 00:01:46,940
+E se o jornalista esquecer a senha, ele
+
+44
+00:01:44,459 --> 00:01:49,300
+mesmo recupera em esqueci minha senha,
+
+45
+00:01:46,940 --> 00:01:51,699
+na tela de entrada. As matérias dos
+
+46
+00:01:49,300 --> 00:01:54,099
+jornalistas aparecem em listar notícias
+
+47
+00:01:51,699 --> 00:01:54,900
+com o nome de cada um na coluna postado
+
+48
+00:01:54,099 --> 00:01:57,300
+por.
+
+49
+00:01:54,900 --> 00:01:59,180
+Temos um vídeo só para o jornalista,
+
+50
+00:01:57,300 --> 00:02:00,732
+mostrando como ele publica a notícia
+
+51
+00:01:59,180 --> 00:02:02,972
+pela área
+
+52
+00:02:00,732 --> 00:02:05,052
+Pronto. Com uma equipe de jornalistas
+
+53
+00:02:02,972 --> 00:02:08,092
+publicando, o seu portal tem notícia
+
+54
+00:02:05,052 --> 00:02:08,092
+nova todos os dias.
+

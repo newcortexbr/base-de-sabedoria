@@ -1,0 +1,260 @@
+1
+00:00:00,180 --> 00:00:04,420
+Com a função fotos de eventos, o seu
+
+2
+00:00:02,259 --> 00:00:06,820
+portal ganha uma galeria gratuita com as
+
+3
+00:00:04,420 --> 00:00:09,899
+fotos das festas, shows e esportes da
+
+4
+00:00:06,820 --> 00:00:12,340
+cidade. O morador acha o evento, baixa
+
+5
+00:00:09,899 --> 00:00:14,260
+as fotos dele de graça e compartilha. E
+
+6
+00:00:12,340 --> 00:00:16,940
+cada álbum pode levar a marca de um
+
+7
+00:00:14,260 --> 00:00:19,579
+patrocinador. Todo álbum pertence a um
+
+8
+00:00:16,940 --> 00:00:21,600
+fotógrafo, por isso, o primeiro passo é
+
+9
+00:00:19,579 --> 00:00:24,059
+cadastrar quem fotografa.
+
+10
+00:00:21,600 --> 00:00:26,899
+No menu lateral, abra fotos de eventos e
+
+11
+00:00:24,059 --> 00:00:29,579
+clique em fotógrafos. Se você mesmo tira
+
+12
+00:00:26,899 --> 00:00:31,379
+as fotos, cadastre você como fotógrafo
+
+13
+00:00:29,579 --> 00:00:32,400
+com um e-mail que ainda não usa no
+
+14
+00:00:31,379 --> 00:00:35,060
+portal.
+
+15
+00:00:32,400 --> 00:00:37,180
+Clique em novo fotógrafo. Em nome
+
+16
+00:00:35,060 --> 00:00:39,900
+profissional, escreva o nome que vai
+
+17
+00:00:37,180 --> 00:00:41,900
+aparecer como crédito nas fotos. Em
+
+18
+00:00:39,900 --> 00:00:44,360
+e-mail de login, coloque o e-mail do
+
+19
+00:00:41,900 --> 00:00:46,880
+fotógrafo. Confira bem, porque ele não
+
+20
+00:00:44,360 --> 00:00:49,360
+pode ser alterado depois. Em senha
+
+21
+00:00:46,880 --> 00:00:51,840
+inicial, digite uma senha com pelo menos
+
+22
+00:00:49,360 --> 00:00:54,560
+oito caracteres ou clique em gerar senha
+
+23
+00:00:51,840 --> 00:00:56,720
+e o portal cria uma forte para você.
+
+24
+00:00:54,560 --> 00:00:59,479
+A opção pública direto decide se os
+
+25
+00:00:56,720 --> 00:01:01,520
+álbuns dele precisam da sua aprovação.
+
+26
+00:00:59,479 --> 00:01:03,919
+Desmarcada, cada álbum espera a sua
+
+27
+00:01:01,520 --> 00:01:06,800
+aprovação antes de ir ao site. É o mais
+
+28
+00:01:03,919 --> 00:01:09,000
+seguro para começar. Marcada, os álbuns
+
+29
+00:01:06,800 --> 00:01:11,800
+dele entram no ar sem passar por você.
+
+30
+00:01:09,000 --> 00:01:15,160
+Use com quem é da sua confiança. Clique
+
+31
+00:01:11,800 --> 00:01:17,279
+em salvar. Pronto! O fotógrafo está
+
+32
+00:01:15,160 --> 00:01:19,680
+cadastrado. A janela mostra onde ele
+
+33
+00:01:17,279 --> 00:01:22,360
+entra, o usuário e a senha com o botão
+
+34
+00:01:19,680 --> 00:01:24,519
+copiar em cada linha. Copie os dados
+
+35
+00:01:22,360 --> 00:01:26,879
+agora, porque a senha aparece só nesta
+
+36
+00:01:24,519 --> 00:01:29,919
+tela. O portal também envia tudo para o
+
+37
+00:01:26,879 --> 00:01:32,480
+e-mail do fotógrafo. Depois, clique em
+
+38
+00:01:29,919 --> 00:01:34,599
+anotei os dados fechar. O fotógrafo
+
+39
+00:01:32,480 --> 00:01:37,080
+entra pela área do cliente e vê só o que
+
+40
+00:01:34,599 --> 00:01:38,319
+é dele, os álbuns, o desempenho e o
+
+41
+00:01:37,080 --> 00:01:40,400
+perfil público.
+
+42
+00:01:38,319 --> 00:01:43,040
+De volta à lista, cada linha mostra o
+
+43
+00:01:40,400 --> 00:01:45,519
+nome, o e-mail, a quantidade de álbuns,
+
+44
+00:01:43,040 --> 00:01:47,639
+a chave pública direto e a situação.
+
+45
+00:01:45,519 --> 00:01:49,639
+Para mudar a regra de aprovação, é só
+
+46
+00:01:47,639 --> 00:01:52,319
+clicar na chave pública direto. Ela
+
+47
+00:01:49,639 --> 00:01:54,919
+mostra sim ou aprovação. Para achar
+
+48
+00:01:52,319 --> 00:01:57,879
+alguém, busque por nome ou e-mail ou use
+
+49
+00:01:54,919 --> 00:01:59,692
+os filtros situação e publicação. No fim
+
+50
+00:01:57,879 --> 00:02:02,132
+da linha ficam as ações.
+
+51
+00:01:59,692 --> 00:02:04,492
+O lápis edita o nome profissional. A
+
+52
+00:02:02,132 --> 00:02:06,852
+chave cria uma senha nova. Use quando o
+
+53
+00:02:04,492 --> 00:02:09,332
+fotógrafo esquecer a dele. A nova senha
+
+54
+00:02:06,852 --> 00:02:11,532
+também vai por e-mail. O cadeado
+
+55
+00:02:09,332 --> 00:02:13,852
+desativa o acesso. É uma pausa. Os
+
+56
+00:02:11,532 --> 00:02:16,652
+álbuns continuam no site e você ativa de
+
+57
+00:02:13,852 --> 00:02:18,852
+novo quando quiser. E o escudo revoga o
+
+58
+00:02:16,652 --> 00:02:20,692
+acesso de vez. Os álbuns e o crédito
+
+59
+00:02:18,852 --> 00:02:21,732
+continuam no site, mas ele não entra
+
+60
+00:02:20,692 --> 00:02:23,692
+mais.
+
+61
+00:02:21,732 --> 00:02:26,332
+Mudou de ideia depois de revogar?
+
+62
+00:02:23,692 --> 00:02:29,212
+Redefina a senha e o acesso volta.
+
+63
+00:02:26,332 --> 00:02:31,292
+Pronto! Com o fotógrafo cadastrado, você
+
+64
+00:02:29,212 --> 00:02:34,292
+já pode criar o primeiro álbum. É o que
+
+65
+00:02:31,292 --> 00:02:34,292
+mostra o próximo vídeo.
+

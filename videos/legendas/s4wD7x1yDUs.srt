@@ -1,0 +1,264 @@
+1
+00:00:00,079 --> 00:00:04,400
+O guia de saúde mostra os postos, as
+
+2
+00:00:02,440 --> 00:00:07,320
+UPAs e os hospitais da sua cidade, com
+
+3
+00:00:04,400 --> 00:00:09,920
+horário, serviços e como chegar. E você
+
+4
+00:00:07,320 --> 00:00:11,960
+não precisa digitar nada. O portal baixa
+
+5
+00:00:09,920 --> 00:00:13,399
+a lista oficial do governo e a IA
+
+6
+00:00:11,960 --> 00:00:15,600
+completa o resto.
+
+7
+00:00:13,399 --> 00:00:18,319
+Antes de começar, é importante conectar
+
+8
+00:00:15,600 --> 00:00:20,760
+a sua conta do ChatGPT. Em configurações
+
+9
+00:00:18,319 --> 00:00:23,159
+gerais, clique em entrar com o ChatGPT
+
+10
+00:00:20,760 --> 00:00:25,319
+que pode ser a conta gratuita. Sem o
+
+11
+00:00:23,159 --> 00:00:27,239
+ChatGPT, a busca traz só a lista do
+
+12
+00:00:25,319 --> 00:00:28,399
+governo, sem horários, WhatsApp e
+
+13
+00:00:27,239 --> 00:00:30,639
+serviços.
+
+14
+00:00:28,399 --> 00:00:33,159
+No menu lateral, abra a guia de saúde e
+
+15
+00:00:30,639 --> 00:00:36,040
+clique em unidades. Clique em buscar
+
+16
+00:00:33,159 --> 00:00:38,400
+unidades da cidade. Primeiro vem a lista
+
+17
+00:00:36,040 --> 00:00:40,340
+do governo, o cadastro CNES do
+
+18
+00:00:38,400 --> 00:00:42,900
+Ministério da Saúde. Só entram as
+
+19
+00:00:40,340 --> 00:00:45,740
+unidades públicas ou do SUS. Clínicas
+
+20
+00:00:42,900 --> 00:00:48,020
+particulares ficam de fora. Depois, a IA
+
+21
+00:00:45,740 --> 00:00:50,220
+está completando as unidades. Procure o
+
+22
+00:00:48,020 --> 00:00:52,299
+horário, o WhatsApp, os serviços e
+
+23
+00:00:50,220 --> 00:00:55,020
+outros telefones de cada uma.
+
+24
+00:00:52,299 --> 00:00:56,860
+Pode fechar, a busca continua. Clique em
+
+25
+00:00:55,020 --> 00:00:59,900
+fechar e continuar e siga usando o
+
+26
+00:00:56,860 --> 00:01:01,860
+painel. Quando termina, aparece quantos
+
+27
+00:00:59,900 --> 00:01:05,099
+rascunhos novos chegaram. Nada foi
+
+28
+00:01:01,860 --> 00:01:07,300
+publicado. Clique em conferir rascunhos.
+
+29
+00:01:05,099 --> 00:01:10,099
+Você também chega a esta tela pelo menu
+
+30
+00:01:07,300 --> 00:01:12,819
+em buscar unidades. Cada cartão mostra o
+
+31
+00:01:10,099 --> 00:01:14,940
+tipo, o bairro, o telefone, o horário e
+
+32
+00:01:12,819 --> 00:01:17,739
+os serviços. Em vermelho, horário não
+
+33
+00:01:14,940 --> 00:01:20,620
+encontrado. Em amarelo, sem WhatsApp.
+
+34
+00:01:17,739 --> 00:01:22,779
+Agora, clique em conferir. Em cima, o
+
+35
+00:01:20,620 --> 00:01:24,919
+que veio do cadastro do governo, o nome
+
+36
+00:01:22,779 --> 00:01:27,480
+no site, o telefone e o endereço.
+
+37
+00:01:24,919 --> 00:01:29,440
+Corrija o que precisar. Embaixo, o que
+
+38
+00:01:27,480 --> 00:01:31,400
+foi achado pela IA, o horário, os
+
+39
+00:01:29,440 --> 00:01:34,000
+serviços, o WhatsApp oficial, o
+
+40
+00:01:31,400 --> 00:01:36,319
+Instagram e o site. Cada informação da
+
+41
+00:01:34,000 --> 00:01:39,080
+IA tem o link ver onde a IA achou.
+
+42
+00:01:36,319 --> 00:01:41,160
+Clique para conferir na fonte. Se a IA
+
+43
+00:01:39,080 --> 00:01:42,836
+não achou o horário, a tela avisa.
+
+44
+00:01:41,160 --> 00:01:44,400
+Preencha ou publique assim. Campos
+
+45
+00:01:42,836 --> 00:01:47,319
+[limpando a garganta] vazios podem ficar
+
+46
+00:01:44,400 --> 00:01:49,559
+em branco. Tudo certo? Clique em aprovar
+
+47
+00:01:47,319 --> 00:01:52,319
+e publicar. Se a unidade não serve,
+
+48
+00:01:49,559 --> 00:01:54,959
+clique em descartar. Pronto, a unidade
+
+49
+00:01:52,319 --> 00:01:57,120
+já está no site. Confiou na busca?
+
+50
+00:01:54,959 --> 00:01:59,480
+Aprovar todos publica os rascunhos de
+
+51
+00:01:57,120 --> 00:02:02,192
+uma vez. Unidade sem horário vai ao site
+
+52
+00:01:59,480 --> 00:02:04,272
+com o aviso antes de ir. E dá para
+
+53
+00:02:02,192 --> 00:02:07,112
+buscar de novo quando quiser, no botão
+
+54
+00:02:04,272 --> 00:02:09,231
+buscar de novo. Nada é duplicado. Se
+
+55
+00:02:07,112 --> 00:02:11,472
+algo mudou numa unidade que já está no
+
+56
+00:02:09,231 --> 00:02:14,432
+site, aparece o aviso das mudanças.
+
+57
+00:02:11,472 --> 00:02:16,392
+Clique em ver mudanças. Em cada mudança
+
+58
+00:02:14,432 --> 00:02:18,552
+você vê o valor de antes e o novo.
+
+59
+00:02:16,392 --> 00:02:21,192
+Clique em aceitar ou ignorar ou em
+
+60
+00:02:18,552 --> 00:02:23,512
+aceitar todas. Campos que você editou à
+
+61
+00:02:21,192 --> 00:02:25,792
+mão só mudam se você aceitar. E se uma
+
+62
+00:02:23,512 --> 00:02:28,912
+unidade sumiu do cadastro do governo,
+
+63
+00:02:25,792 --> 00:02:31,232
+escolha manter no site ou tirar do site.
+
+64
+00:02:28,912 --> 00:02:33,192
+Pronto! Em poucos minutos, a saúde
+
+65
+00:02:31,232 --> 00:02:36,152
+pública da sua cidade está no portal,
+
+66
+00:02:33,192 --> 00:02:36,152
+conferida por você.
+

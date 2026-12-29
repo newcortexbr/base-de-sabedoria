@@ -33,6 +33,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           YTDLP: ${{ runner.temp }}/yt-dlp
+        shell: bash # com pipefail: sem ele o tee escondia a falha do script
         run: node scripts/atualizar-videos.mjs | tee "$RUNNER_TEMP/saida" && grep '^produtos=' "$RUNNER_TEMP/saida" >> "$GITHUB_OUTPUT"
       - name: Commit na main
         run: |

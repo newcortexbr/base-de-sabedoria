@@ -1,0 +1,232 @@
+1
+00:00:00,119 --> 00:00:04,679
+Neste vídeo você conhece a agenda de
+
+2
+00:00:02,039 --> 00:00:07,480
+eventos do painel, os selos, os filtros,
+
+3
+00:00:04,679 --> 00:00:09,760
+a edição e a galeria de cada evento. No
+
+4
+00:00:07,480 --> 00:00:11,920
+menu lateral, abra Guia Turístico e
+
+5
+00:00:09,760 --> 00:00:14,079
+Eventos e clique em Eventos.
+
+6
+00:00:11,920 --> 00:00:16,760
+Repare no aviso amarelo. Você não
+
+7
+00:00:14,079 --> 00:00:18,920
+precisa cadastrar o evento por aqui. O
+
+8
+00:00:16,760 --> 00:00:20,959
+organizador se cadastra de graça pelo
+
+9
+00:00:18,920 --> 00:00:23,299
+portal e publica os próprios eventos,
+
+10
+00:00:20,959 --> 00:00:25,719
+com fotos, data e local.
+
+11
+00:00:23,299 --> 00:00:27,680
+Clique em copiar link ou em enviar no
+
+12
+00:00:25,719 --> 00:00:30,200
+WhatsApp para mandar a página de
+
+13
+00:00:27,680 --> 00:00:32,560
+cadastro para ele. Se não quiser mais
+
+14
+00:00:30,200 --> 00:00:33,959
+ver o aviso, clique em entendi, não
+
+15
+00:00:32,560 --> 00:00:35,880
+mostrar de novo.
+
+16
+00:00:33,959 --> 00:00:38,439
+No topo ficam as abas eventos,
+
+17
+00:00:35,880 --> 00:00:41,159
+categorias e organizadores. O número de
+
+18
+00:00:38,439 --> 00:00:43,479
+cada aba mostra quantos itens existem.
+
+19
+00:00:41,159 --> 00:00:45,759
+Cada evento mostra a data com a capa ao
+
+20
+00:00:43,479 --> 00:00:47,779
+fundo, o título, o local e a cidade, a
+
+21
+00:00:45,759 --> 00:00:50,060
+categoria e o organizador.
+
+22
+00:00:47,779 --> 00:00:52,900
+À direita, o selo mostra a situação, no
+
+23
+00:00:50,060 --> 00:00:55,419
+ar, encerrado ou inativo. Encerrado é o
+
+24
+00:00:52,900 --> 00:00:57,779
+evento cuja data já passou. Ele sai do
+
+25
+00:00:55,419 --> 00:00:59,020
+site sozinho no dia seguinte ao último
+
+26
+00:00:57,779 --> 00:01:01,020
+dia do evento.
+
+27
+00:00:59,020 --> 00:01:04,059
+Inativo é o evento que você mesmo tirou
+
+28
+00:01:01,020 --> 00:01:06,860
+do ar. E a chave ao lado liga e desliga
+
+29
+00:01:04,059 --> 00:01:08,980
+o evento na hora, sem abrir o cadastro.
+
+30
+00:01:06,860 --> 00:01:11,339
+O número com o ícone de imagem mostra
+
+31
+00:01:08,980 --> 00:01:14,139
+quantos itens o evento tem na galeria.
+
+32
+00:01:11,339 --> 00:01:16,459
+Zero quer dizer que ele está sem foto.
+
+33
+00:01:14,139 --> 00:01:19,139
+Para achar um evento, digite em buscar
+
+34
+00:01:16,459 --> 00:01:21,779
+por título ou filtre por cidade, por
+
+35
+00:01:19,139 --> 00:01:24,300
+categoria e por status. O botão limpar
+
+36
+00:01:21,779 --> 00:01:26,379
+filtros volta a mostrar tudo. Para mudar
+
+37
+00:01:24,300 --> 00:01:28,699
+um evento, clique em editar. O
+
+38
+00:01:26,379 --> 00:01:31,279
+formulário abre com tudo preenchido e a
+
+39
+00:01:28,699 --> 00:01:33,480
+lista some enquanto você edita.
+
+40
+00:01:31,279 --> 00:01:36,120
+Na edição, a galeria de fotos e vídeos
+
+41
+00:01:33,480 --> 00:01:38,599
+salva na hora. Cada foto que você envia
+
+42
+00:01:36,120 --> 00:01:40,879
+já entra na página do evento. Escreva a
+
+43
+00:01:38,599 --> 00:01:43,239
+legenda de cada foto. Ela vira o texto
+
+44
+00:01:40,879 --> 00:01:45,519
+alternativo da imagem no site.
+
+45
+00:01:43,239 --> 00:01:47,279
+As setas mudam a ordem das fotos e o
+
+46
+00:01:45,519 --> 00:01:50,040
+botão de remover tira um item da
+
+47
+00:01:47,279 --> 00:01:52,800
+galeria. Para trocar a capa, clique em
+
+48
+00:01:50,040 --> 00:01:54,120
+trocar foto ou em remover foto para usar
+
+49
+00:01:52,800 --> 00:01:55,879
+o fundo padrão.
+
+50
+00:01:54,120 --> 00:01:58,440
+Ajuste o que precisar e clique em
+
+51
+00:01:55,879 --> 00:02:01,352
+salvar. Pronto, o aviso evento salvo
+
+52
+00:01:58,440 --> 00:02:04,512
+confirma a alteração. Para um evento,
+
+53
+00:02:01,352 --> 00:02:06,992
+clique em excluir e confirme. No site, a
+
+54
+00:02:04,512 --> 00:02:09,591
+agenda mostra só os eventos no ar, com o
+
+55
+00:02:06,992 --> 00:02:11,832
+carrossel eventos em destaque no topo.
+
+56
+00:02:09,591 --> 00:02:13,752
+Pronto! Agora a agenda do seu portal
+
+57
+00:02:11,832 --> 00:02:15,992
+fica sempre em dia, sem evento vencido
+
+58
+00:02:13,752 --> 00:02:15,992
+no ar.
+

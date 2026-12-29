@@ -1,0 +1,412 @@
+1
+00:00:00,119 --> 00:00:04,720
+Este é o painel do administrador do seu
+
+2
+00:00:02,039 --> 00:00:06,559
+portal. Daqui você controla o conteúdo,
+
+3
+00:00:04,720 --> 00:00:09,359
+os clientes, os planos e as
+
+4
+00:00:06,559 --> 00:00:11,600
+configurações do site. Ao entrar, você
+
+5
+00:00:09,359 --> 00:00:13,920
+cai no painel, a tela inicial, e no
+
+6
+00:00:11,600 --> 00:00:15,800
+canto de cima, o botão ver portal abre o
+
+7
+00:00:13,920 --> 00:00:18,399
+site como o visitante vê.
+
+8
+00:00:15,800 --> 00:00:20,600
+Em cada tela, o cartão vídeo explicativo
+
+9
+00:00:18,399 --> 00:00:22,600
+mostra o tutorial daquela página e o
+
+10
+00:00:20,600 --> 00:00:25,639
+botão de interrogação explica cada
+
+11
+00:00:22,600 --> 00:00:28,000
+parte. No topo fica o tráfego do portal,
+
+12
+00:00:25,639 --> 00:00:29,399
+as visitas ao site público contadas pelo
+
+13
+00:00:28,000 --> 00:00:32,360
+próprio portal.
+
+14
+00:00:29,399 --> 00:00:34,919
+Escolha o período, 7 dias, 30 dias, este
+
+15
+00:00:32,360 --> 00:00:37,639
+mês ou personalizado e clique em baixar
+
+16
+00:00:34,919 --> 00:00:40,040
+relatório PDF para guardar os números.
+
+17
+00:00:37,639 --> 00:00:42,919
+Os quatro quadros mostram os acessos, os
+
+18
+00:00:40,040 --> 00:00:44,900
+visitantes, o tempo médio na página e as
+
+19
+00:00:42,919 --> 00:00:46,939
+páginas por visitante. A etiqueta
+
+20
+00:00:44,900 --> 00:00:48,819
+compara com o período anterior. O
+
+21
+00:00:46,939 --> 00:00:51,900
+gráfico acessos por dia mostra os
+
+22
+00:00:48,819 --> 00:00:54,259
+acessos e os visitantes dia a dia. Logo
+
+23
+00:00:51,900 --> 00:00:56,619
+abaixo, acessos por sessão mostra as
+
+24
+00:00:54,259 --> 00:00:58,819
+áreas mais visitadas e mais lidas no
+
+25
+00:00:56,619 --> 00:00:59,700
+período, as páginas campeãs com o tempo
+
+26
+00:00:58,819 --> 00:01:01,659
+médio.
+
+27
+00:00:59,700 --> 00:01:05,099
+Em termos mais buscados aparece o que os
+
+28
+00:01:01,659 --> 00:01:06,699
+visitantes digitaram na busca do portal.
+
+29
+00:01:05,099 --> 00:01:08,940
+Fique de olho na etiqueta nenhum
+
+30
+00:01:06,699 --> 00:01:11,599
+resultado. É um assunto que a cidade
+
+31
+00:01:08,940 --> 00:01:13,580
+procura e o portal ainda não tem.
+
+32
+00:01:11,599 --> 00:01:15,699
+Em administração do portal ficam os
+
+33
+00:01:13,580 --> 00:01:18,699
+atalhos para cadastrar uma notícia, uma
+
+34
+00:01:15,699 --> 00:01:20,500
+empresa, uma vaga, um anúncio, um evento
+
+35
+00:01:18,699 --> 00:01:22,540
+ou um ponto turístico.
+
+36
+00:01:20,500 --> 00:01:25,180
+Os quadros mostram o que está no ar,
+
+37
+00:01:22,540 --> 00:01:27,419
+notícias publicadas, empresas ativas,
+
+38
+00:01:25,180 --> 00:01:29,459
+anúncios, eventos, rascunhos e as
+
+39
+00:01:27,419 --> 00:01:30,720
+ofertas no ar. Clique num quadro para
+
+40
+00:01:29,459 --> 00:01:32,839
+abrir a lista.
+
+41
+00:01:30,720 --> 00:01:34,839
+Em precisa da sua atenção ficam as
+
+42
+00:01:32,839 --> 00:01:37,440
+pendências, empresas aguardando
+
+43
+00:01:34,839 --> 00:01:39,519
+aprovação, a fila de aprovação, faturas
+
+44
+00:01:37,440 --> 00:01:41,800
+vencidas, denúncias de moradores e
+
+45
+00:01:39,519 --> 00:01:43,919
+comissões para pagar por fora.
+
+46
+00:01:41,800 --> 00:01:46,400
+Cada linha tem um botão que leva direto
+
+47
+00:01:43,919 --> 00:01:49,599
+para resolver e sem pendência aparece
+
+48
+00:01:46,400 --> 00:01:51,519
+tudo em dia. Agora, o menu lateral. Em
+
+49
+00:01:49,599 --> 00:01:54,040
+meus links estão todos os endereços do
+
+50
+00:01:51,519 --> 00:01:56,599
+portal. E em aprovações e denúncias, o
+
+51
+00:01:54,040 --> 00:01:59,239
+que clientes e moradores enviaram espera
+
+52
+00:01:56,599 --> 00:02:01,752
+a sua decisão. No grupo conteúdo ficam
+
+53
+00:01:59,239 --> 00:02:04,032
+as seções do site. Notícias e notícias
+
+54
+00:02:01,752 --> 00:02:06,472
+automáticas, guia comercial, radar de
+
+55
+00:02:04,032 --> 00:02:09,712
+preços, vagas de emprego, classificados,
+
+56
+00:02:06,472 --> 00:02:11,832
+guia turístico e eventos e especialista.
+
+57
+00:02:09,712 --> 00:02:14,032
+Depois vem orçamentos online, a voz do
+
+58
+00:02:11,832 --> 00:02:16,592
+povo, informações úteis, sorteios e
+
+59
+00:02:14,032 --> 00:02:18,952
+doações. E as seções de utilidade
+
+60
+00:02:16,592 --> 00:02:21,272
+pública, farmácias de plantão, guia de
+
+61
+00:02:18,952 --> 00:02:22,512
+saúde, cursos gratuitos e benefícios
+
+62
+00:02:21,272 --> 00:02:24,672
+sociais.
+
+63
+00:02:22,512 --> 00:02:27,472
+Também estão aqui ofertas relâmpago, com
+
+64
+00:02:24,672 --> 00:02:30,232
+resumo, listar ofertas e lojas e grupos
+
+65
+00:02:27,472 --> 00:02:33,112
+de WhatsApp. Fecham o grupo melhores da
+
+66
+00:02:30,232 --> 00:02:35,112
+cidade, banners publicitários e rádio e
+
+67
+00:02:33,112 --> 00:02:37,312
+TV, que aparece quando o recurso está
+
+68
+00:02:35,112 --> 00:02:39,632
+liberado para o seu portal.
+
+69
+00:02:37,312 --> 00:02:42,272
+Repare, o que você desliga em módulos do
+
+70
+00:02:39,632 --> 00:02:44,672
+portal some do menu também. No grupo
+
+71
+00:02:42,272 --> 00:02:46,992
+comercial você cuida do negócio. Meus
+
+72
+00:02:44,672 --> 00:02:48,692
+clientes, financeiro, contratos, meus
+
+73
+00:02:46,992 --> 00:02:51,272
+planos e parceiros.
+
+74
+00:02:48,692 --> 00:02:53,272
+E em sistema ficam as notificações push,
+
+75
+00:02:51,272 --> 00:02:54,992
+o assistente de IA, os aplicativos
+
+76
+00:02:53,272 --> 00:02:57,952
+conectados e as configurações.
+
+77
+00:02:54,992 --> 00:02:59,392
+Configurações gerais, layout, cobrança e
+
+78
+00:02:57,952 --> 00:03:01,872
+módulos do portal.
+
+79
+00:02:59,392 --> 00:03:03,672
+No rodapé do menu, o cartão sugestões de
+
+80
+00:03:01,872 --> 00:03:05,792
+funções para dizer o que falta no
+
+81
+00:03:03,672 --> 00:03:08,432
+portal. E logo abaixo, seus dados de
+
+82
+00:03:05,792 --> 00:03:11,272
+acesso e o botão de sair. Ficou com
+
+83
+00:03:08,432 --> 00:03:13,432
+dúvida? No canto inferior direito fica o
+
+84
+00:03:11,272 --> 00:03:15,952
+suporte do portal com inteligência
+
+85
+00:03:13,432 --> 00:03:18,752
+artificial. Clique em nova conversa e
+
+86
+00:03:15,952 --> 00:03:21,192
+escreva sua pergunta do seu jeito. A IA
+
+87
+00:03:18,752 --> 00:03:23,132
+responde na hora com base no manual do
+
+88
+00:03:21,192 --> 00:03:25,212
+portal. E quando existe um vídeo
+
+89
+00:03:23,132 --> 00:03:27,732
+tutorial sobre o assunto, ela já mostra
+
+90
+00:03:25,212 --> 00:03:30,132
+o vídeo. Se preferir, clique em me
+
+91
+00:03:27,732 --> 00:03:32,652
+mostra na tela. Ela guia você passo a
+
+92
+00:03:30,132 --> 00:03:35,332
+passo apontando na própria tela. No fim,
+
+93
+00:03:32,652 --> 00:03:37,572
+ela pergunta, conseguiu entender? Também
+
+94
+00:03:35,332 --> 00:03:39,692
+dá para anexar um print da tela pelo
+
+95
+00:03:37,572 --> 00:03:41,812
+botão de imagem. A IA lê o print e
+
+96
+00:03:39,692 --> 00:03:44,332
+explica o que está aparecendo.
+
+97
+00:03:41,812 --> 00:03:46,692
+E se a IA não resolver, ela abre um
+
+98
+00:03:44,332 --> 00:03:48,732
+chamado para a equipe de suporte. Você
+
+99
+00:03:46,692 --> 00:03:51,852
+acompanha o atendimento pela sua área do
+
+100
+00:03:48,732 --> 00:03:53,812
+cliente. Pronto. Agora você já sabe onde
+
+101
+00:03:51,852 --> 00:03:55,932
+encontrar cada coisa no painel.
+
+102
+00:03:53,812 --> 00:03:58,452
+Nos vídeos de cada seção mostramos tudo
+
+103
+00:03:55,932 --> 00:03:58,452
+em detalhes.
+

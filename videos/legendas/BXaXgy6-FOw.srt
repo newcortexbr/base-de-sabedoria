@@ -1,0 +1,452 @@
+1
+00:00:00,180 --> 00:00:03,980
+Neste vídeo você vai criar um álbum de
+
+2
+00:00:02,099 --> 00:00:06,820
+fotos do começo ao fim, os dados do
+
+3
+00:00:03,980 --> 00:00:09,140
+evento, a capa, o patrocinador, o envio
+
+4
+00:00:06,820 --> 00:00:11,180
+das fotos e a publicação. Antes de
+
+5
+00:00:09,140 --> 00:00:14,100
+começar, cadastre pelo menos um
+
+6
+00:00:11,180 --> 00:00:16,420
+fotógrafo. O vídeo anterior mostra como.
+
+7
+00:00:14,100 --> 00:00:18,780
+No menu lateral, abra fotos de eventos e
+
+8
+00:00:16,420 --> 00:00:21,540
+clique em álbuns, depois clique em novo
+
+9
+00:00:18,780 --> 00:00:23,579
+álbum. O cadastro tem cinco etapas:
+
+10
+00:00:21,540 --> 00:00:25,739
+evento, dados, capa, patrocínio e
+
+11
+00:00:23,579 --> 00:00:28,459
+revisar. A barra mostra em qual você
+
+12
+00:00:25,739 --> 00:00:31,020
+está. Na primeira etapa, diga de qual
+
+13
+00:00:28,459 --> 00:00:32,819
+evento são as fotos. Se ele já está na
+
+14
+00:00:31,020 --> 00:00:34,659
+agenda do portal, escolha o evento que
+
+15
+00:00:32,819 --> 00:00:36,500
+já está no portal.
+
+16
+00:00:34,659 --> 00:00:39,139
+Digite o nome do evento na busca e
+
+17
+00:00:36,500 --> 00:00:41,819
+clique nele. O título, a data, o local e
+
+18
+00:00:39,139 --> 00:00:44,020
+a categoria se preenchem sozinhos. Se o
+
+19
+00:00:41,819 --> 00:00:46,259
+evento não está no portal, escolha outro
+
+20
+00:00:44,020 --> 00:00:47,139
+evento e preencha tudo à mão na próxima
+
+21
+00:00:46,259 --> 00:00:49,779
+etapa.
+
+22
+00:00:47,139 --> 00:00:51,939
+Clique em avançar. Na etapa dados,
+
+23
+00:00:49,779 --> 00:00:53,979
+confira o título do álbum. Ele é
+
+24
+00:00:51,939 --> 00:00:56,340
+obrigatório e é o nome que o morador vai
+
+25
+00:00:53,979 --> 00:00:58,819
+procurar. Confira também a data de
+
+26
+00:00:56,340 --> 00:01:00,900
+realização, a categoria e o local.
+
+27
+00:00:58,819 --> 00:01:03,900
+São eles que ajudam o morador a achar as
+
+28
+00:01:00,900 --> 00:01:05,819
+fotos. Na descrição, que é opcional,
+
+29
+00:01:03,900 --> 00:01:08,459
+conte em poucas palavras como foi o
+
+30
+00:01:05,819 --> 00:01:10,779
+evento. Em fotógrafo, escolha quem
+
+31
+00:01:08,459 --> 00:01:12,900
+fotografou. O crédito já vem com o nome
+
+32
+00:01:10,779 --> 00:01:15,779
+dele e você pode ajustar. Clique em
+
+33
+00:01:12,900 --> 00:01:18,099
+avançar. Na etapa capa, você decide a
+
+34
+00:01:15,779 --> 00:01:20,419
+imagem de destaque. Com uma das fotos do
+
+35
+00:01:18,099 --> 00:01:21,400
+álbum, você escolhe depois de enviar as
+
+36
+00:01:20,419 --> 00:01:23,500
+fotos.
+
+37
+00:01:21,400 --> 00:01:26,339
+Com outra imagem, você envia uma foto do
+
+38
+00:01:23,500 --> 00:01:29,379
+palco, do local ou o cartaz. O tamanho
+
+39
+00:01:26,339 --> 00:01:32,139
+ideal é 1.600 por 900 pixels, na
+
+40
+00:01:29,379 --> 00:01:34,339
+horizontal. Na etapa patrocínio, você
+
+41
+00:01:32,139 --> 00:01:37,019
+coloca quem apoiou a cobertura. Clique
+
+42
+00:01:34,339 --> 00:01:39,019
+em adicionar patrocinador. Se a empresa
+
+43
+00:01:37,019 --> 00:01:41,900
+já está no guia comercial, busque pelo
+
+44
+00:01:39,019 --> 00:01:43,660
+nome e clique nela. O nome, o logo e o
+
+45
+00:01:41,900 --> 00:01:45,779
+contato entram sozinhos.
+
+46
+00:01:43,660 --> 00:01:48,220
+Se ela não está no guia, escote outro
+
+47
+00:01:45,779 --> 00:01:50,860
+patrocinador e preencha o nome, o link,
+
+48
+00:01:48,220 --> 00:01:53,660
+o WhatsApp e o logo. Depois, clique em
+
+49
+00:01:50,860 --> 00:01:55,779
+adicionar à lista. Pode ter mais de um.
+
+50
+00:01:53,660 --> 00:01:57,660
+As setas mudam a ordem, que é a mesma
+
+51
+00:01:55,779 --> 00:02:00,732
+ordem em que aparecem no álbum. Sem
+
+52
+00:01:57,660 --> 00:02:03,132
+patrocinador, clique em pular e
+
+53
+00:02:00,732 --> 00:02:05,492
+Na etapa revisar, confira o resumo. Se
+
+54
+00:02:03,132 --> 00:02:08,212
+algo estiver errado, clique em alterar,
+
+55
+00:02:05,492 --> 00:02:10,292
+ao lado do item. Logo abaixo, veja a
+
+56
+00:02:08,212 --> 00:02:12,452
+prévia da marca d'água. Ela protege o
+
+57
+00:02:10,292 --> 00:02:14,932
+crédito do fotógrafo e leva o nome do
+
+58
+00:02:12,452 --> 00:02:17,052
+seu portal. Agora clique em salvar e
+
+59
+00:02:14,932 --> 00:02:20,092
+enviar fotos. O álbum nasce como
+
+60
+00:02:17,052 --> 00:02:22,292
+rascunho e ninguém vê ainda. Abre a tela
+
+61
+00:02:20,092 --> 00:02:24,612
+enviar fotos. Arraste as fotos até a
+
+62
+00:02:22,292 --> 00:02:26,892
+área marcada ou clique em selecionar
+
+63
+00:02:24,612 --> 00:02:29,492
+fotos. Para uma pasta inteira, use
+
+64
+00:02:26,892 --> 00:02:32,492
+selecionar pasta. Cada álbum aceita até
+
+65
+00:02:29,492 --> 00:02:34,772
+200 fotos em JPG ou PNG. Se passar
+
+66
+00:02:32,492 --> 00:02:36,612
+disso, crie um segundo álbum. Você não
+
+67
+00:02:34,772 --> 00:02:39,412
+precisa diminuir as fotos antes. O
+
+68
+00:02:36,612 --> 00:02:41,332
+navegador reduz cada uma e envia. A tela
+
+69
+00:02:39,412 --> 00:02:42,512
+mostra quantas já subiram e quanto
+
+70
+00:02:41,332 --> 00:02:44,792
+falta.
+
+71
+00:02:42,512 --> 00:02:47,392
+Deixe a página aberta até terminar. Se
+
+72
+00:02:44,792 --> 00:02:50,112
+ela fechar, o que já subiu fica salvo e
+
+73
+00:02:47,392 --> 00:02:52,392
+você continua de onde parou. Importante,
+
+74
+00:02:50,112 --> 00:02:55,152
+guarde os arquivos originais com você. O
+
+75
+00:02:52,392 --> 00:02:57,712
+portal fica só com a versão reduzida.
+
+76
+00:02:55,152 --> 00:03:00,352
+Quando terminar, a janela avisa quantas
+
+77
+00:02:57,712 --> 00:03:01,992
+fotos foram enviadas. Se alguma falhou,
+
+78
+00:03:00,352 --> 00:03:03,092
+clique em tentar de novo as que
+
+79
+00:03:01,992 --> 00:03:05,952
+falharam.
+
+80
+00:03:03,092 --> 00:03:08,512
+Clique em revisar e publicar. Espere o
+
+81
+00:03:05,952 --> 00:03:11,072
+portal terminar de processar as fotos. A
+
+82
+00:03:08,512 --> 00:03:13,112
+lista se atualiza sozinha. Na foto que
+
+83
+00:03:11,072 --> 00:03:15,912
+deve ser a capa, clique em usar como
+
+84
+00:03:13,112 --> 00:03:18,312
+capa. Ela ganha a borda amarela. Para
+
+85
+00:03:15,912 --> 00:03:20,512
+mudar a ordem, arraste a foto pela alça
+
+86
+00:03:18,312 --> 00:03:23,072
+ou use as setas. Para tirar uma foto,
+
+87
+00:03:20,512 --> 00:03:25,232
+clique no X e confirme. Ao lado, no
+
+88
+00:03:23,072 --> 00:03:26,712
+resumo, confira a data, o local e o
+
+89
+00:03:25,232 --> 00:03:28,712
+endereço do álbum.
+
+90
+00:03:26,712 --> 00:03:31,072
+Marque confirmo que tenho autorização
+
+91
+00:03:28,712 --> 00:03:34,192
+para publicar estas imagens. Sem essa
+
+92
+00:03:31,072 --> 00:03:37,152
+confirmação, o botão não libera. Clique
+
+93
+00:03:34,192 --> 00:03:38,092
+em publicar. Pronto, o álbum está
+
+94
+00:03:37,152 --> 00:03:40,272
+publicado.
+
+95
+00:03:38,092 --> 00:03:42,792
+Clique em copiar para levar o endereço
+
+96
+00:03:40,272 --> 00:03:45,432
+ou em ver no site para conferir. Clique
+
+97
+00:03:42,792 --> 00:03:47,352
+em link e QR code para divulgar. Você
+
+98
+00:03:45,432 --> 00:03:49,892
+pode baixar o QR code, compartilhar no
+
+99
+00:03:47,352 --> 00:03:52,872
+WhatsApp ou imprimir o cartaz.
+
+100
+00:03:49,892 --> 00:03:55,112
+O cartaz sai pronto em tamanho A4. Fixe
+
+101
+00:03:52,872 --> 00:03:57,872
+no local do evento e as pessoas apontam
+
+102
+00:03:55,112 --> 00:03:59,832
+a câmera para achar as fotos. No site, o
+
+103
+00:03:57,872 --> 00:04:02,292
+álbum mostra a capa, o fotógrafo, o
+
+104
+00:03:59,832 --> 00:04:04,454
+patrocinador e todas as fotos.
+
+105
+00:04:02,292 --> 00:04:06,854
+O morador abre foto e clica em baixar
+
+106
+00:04:04,454 --> 00:04:09,654
+esta foto. Para levar várias, ele usa
+
+107
+00:04:06,854 --> 00:04:11,934
+selecionar fotos. O botão baixar álbum
+
+108
+00:04:09,654 --> 00:04:13,814
+completo aparece cerca de um minuto
+
+109
+00:04:11,934 --> 00:04:16,213
+depois da publicação.
+
+110
+00:04:13,814 --> 00:04:18,254
+Pronto! Agora as fotos dos eventos da
+
+111
+00:04:16,213 --> 00:04:20,294
+cidade ficam no seu portal, com o
+
+112
+00:04:18,254 --> 00:04:22,894
+crédito do fotógrafo e espaço para o
+
+113
+00:04:20,294 --> 00:04:22,894
+patrocinador.
+

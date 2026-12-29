@@ -1,0 +1,268 @@
+1
+00:00:00,119 --> 00:00:04,800
+Neste vídeo você cuida das unidades do
+
+2
+00:00:02,360 --> 00:00:07,400
+guia de saúde, a lista, o cadastro à mão
+
+3
+00:00:04,800 --> 00:00:09,560
+e o que o morador vê no site. No menu
+
+4
+00:00:07,400 --> 00:00:12,680
+lateral, abra a guia de saúde e clique
+
+5
+00:00:09,560 --> 00:00:14,960
+em unidades. No topo, os quadros mostram
+
+6
+00:00:12,680 --> 00:00:17,899
+quantas estão no site, quantas esperam
+
+7
+00:00:14,960 --> 00:00:20,239
+conferência e quando foi a última busca.
+
+8
+00:00:17,899 --> 00:00:22,440
+Se tiver rascunhos esperando, a faixa
+
+9
+00:00:20,239 --> 00:00:24,879
+roxa avisa. Clique em conferir agora
+
+10
+00:00:22,440 --> 00:00:27,079
+para ir direto a eles. Para achar uma
+
+11
+00:00:24,879 --> 00:00:29,799
+unidade, busque por nome, bairro ou
+
+12
+00:00:27,079 --> 00:00:31,639
+tipo. Em situação, filtre por no site,
+
+13
+00:00:29,799 --> 00:00:33,599
+rascunho ou desativado.
+
+14
+00:00:31,639 --> 00:00:35,840
+Em cada linha você vê a unidade com o
+
+15
+00:00:33,599 --> 00:00:37,759
+número CNES, o tipo, o bairro, a
+
+16
+00:00:35,840 --> 00:00:39,959
+situação, a origem e a data da
+
+17
+00:00:37,759 --> 00:00:42,180
+conferência. A chave ativo tira a
+
+18
+00:00:39,959 --> 00:00:44,299
+unidade do site sem apagar nada. Num
+
+19
+00:00:42,180 --> 00:00:47,139
+rascunho, ligar a chave é aprovar e
+
+20
+00:00:44,299 --> 00:00:49,819
+publicar. Os botões da direita editam,
+
+21
+00:00:47,139 --> 00:00:51,740
+abrem no site ou excluem a unidade.
+
+22
+00:00:49,819 --> 00:00:53,939
+Faltou alguma unidade? Clique em
+
+23
+00:00:51,740 --> 00:00:57,020
+cadastrar à mão. O cadastro tem quatro
+
+24
+00:00:53,939 --> 00:00:59,740
+passos. Em onde fica, escolha o tipo de
+
+25
+00:00:57,020 --> 00:01:02,099
+unidade. Unidade básica ou posto, pronto
+
+26
+00:00:59,740 --> 00:01:04,059
+atendimento ou UPA, hospital, central de
+
+27
+00:01:02,099 --> 00:01:06,139
+atendimento ou policlínica.
+
+28
+00:01:04,059 --> 00:01:08,540
+Escreva o nome que aparece no site e o
+
+29
+00:01:06,139 --> 00:01:11,300
+CEP. O endereço se preenche sozinho.
+
+30
+00:01:08,540 --> 00:01:13,540
+Clique em continuar. Em quando funciona,
+
+31
+00:01:11,300 --> 00:01:16,220
+escolha um atalho, como segunda a sexta
+
+32
+00:01:13,540 --> 00:01:18,419
+ou todos os dias, 24 horas.
+
+33
+00:01:16,220 --> 00:01:21,059
+Ou escolha personalizado e ligue cada
+
+34
+00:01:18,419 --> 00:01:23,940
+dia com início e fim. Dá para ter mais
+
+35
+00:01:21,059 --> 00:01:25,739
+de uma faixa no mesmo dia. Em baixo, a
+
+36
+00:01:23,940 --> 00:01:26,980
+tela mostra como o horário vai aparecer
+
+37
+00:01:25,739 --> 00:01:28,980
+no site.
+
+38
+00:01:26,980 --> 00:01:30,900
+Em serviços e contatos, toque nos
+
+39
+00:01:28,980 --> 00:01:32,940
+serviços que a unidade oferece, como
+
+40
+00:01:30,900 --> 00:01:35,699
+vacinação, consulta clínica e
+
+41
+00:01:32,940 --> 00:01:36,940
+odontologia. Coloque o telefone e o
+
+42
+00:01:35,699 --> 00:01:39,779
+WhatsApp oficial.
+
+43
+00:01:36,940 --> 00:01:42,139
+Esses viram os botões do site. Em outros
+
+44
+00:01:39,779 --> 00:01:44,739
+telefones e WhatsApps, adicione números
+
+45
+00:01:42,139 --> 00:01:46,980
+extras, como o do pronto socorro. Eles
+
+46
+00:01:44,739 --> 00:01:49,500
+aparecem na página da unidade.
+
+47
+00:01:46,980 --> 00:01:51,819
+Em mais informações, tudo é opcional. O
+
+48
+00:01:49,500 --> 00:01:54,540
+site, o Instagram e a observação para o
+
+49
+00:01:51,819 --> 00:01:57,180
+público. Clique em publicar ou em salvar
+
+50
+00:01:54,540 --> 00:01:59,379
+rascunho para terminar depois.
+
+51
+00:01:57,180 --> 00:02:02,432
+Pronto, a unidade entra na lista e no
+
+52
+00:01:59,379 --> 00:02:04,512
+site. site, a página guia de saúde
+
+53
+00:02:02,432 --> 00:02:06,792
+mostra quantas unidades estão abertas
+
+54
+00:02:04,512 --> 00:02:09,392
+agora, com os filtros de bairro, serviço
+
+55
+00:02:06,792 --> 00:02:11,792
+e tipo. O morador pode usar perto de
+
+56
+00:02:09,392 --> 00:02:14,392
+mim, ver em lista ou no mapa e ligar,
+
+57
+00:02:11,792 --> 00:02:16,752
+chamar no WhatsApp ou abrir a rota.
+
+58
+00:02:14,392 --> 00:02:18,912
+Com o chat GPT conectado, aparece também
+
+59
+00:02:16,752 --> 00:02:20,872
+a busca com IA. A pessoa escreve o que
+
+60
+00:02:18,912 --> 00:02:23,752
+sente ou procura e o guia indica a
+
+61
+00:02:20,872 --> 00:02:27,692
+unidade. E no fim da página fica sempre
+
+62
+00:02:23,752 --> 00:02:30,032
+o aviso de emergência com o SAMU 192.
+
+63
+00:02:27,692 --> 00:02:32,472
+Para a página inicial, adicione o bloco
+
+64
+00:02:30,032 --> 00:02:35,392
+guia de saúde em configurações, layout,
+
+65
+00:02:32,472 --> 00:02:37,792
+tela início. Pronto, seu portal ganha um
+
+66
+00:02:35,392 --> 00:02:41,192
+guia de saúde completo que o morador
+
+67
+00:02:37,792 --> 00:02:41,192
+consulta toda vez que precisa.
+
