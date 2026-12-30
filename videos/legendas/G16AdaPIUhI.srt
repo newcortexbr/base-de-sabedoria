@@ -1,0 +1,107 @@
+1
+00:00:00,080 --> 00:00:05,992
+O cadastro de álbum de fotos mudou. Agora, evento, dados, patrocínio e fotos ficam numa tela só, e o álbum já sai publicado.
+
+2
+00:00:06,312 --> 00:00:09,064
+No menu lateral, abra Fotos de Eventos e clique em Álbuns.
+
+3
+00:00:09,384 --> 00:00:11,232
+No topo da página, clique em Novo álbum.
+
+4
+00:00:11,552 --> 00:00:16,168
+São cinco etapas: Evento, Dados, Patrocínio, Fotos e Revisar. A barra mostra em qual você está.
+
+5
+00:00:16,488 --> 00:00:21,152
+Primeiro, diga de qual evento são as fotos. Se ele já está no portal, escolha Um evento do portal.
+
+6
+00:00:21,472 --> 00:00:26,024
+Digite o nome e clique no evento. O título, a data, o local e a categoria se preenchem sozinhos.
+
+7
+00:00:26,344 --> 00:00:31,640
+Se o evento não está no portal, escolha Outro evento e preencha os dados na próxima etapa. Clique em Avançar.
+
+8
+00:00:31,960 --> 00:00:35,904
+Em Dados, confira o título, a data, a categoria e o local. Só o título é obrigatório.
+
+9
+00:00:36,216 --> 00:00:39,664
+Na Descrição, que é opcional, conte em poucas palavras como foi o evento.
+
+10
+00:00:39,984 --> 00:00:47,576
+O fotógrafo agora é opcional. Se ele não está na lista, clique em Cadastrar fotógrafo. O nome dele vai no crédito. Sem fotógrafo, o crédito é o nome do portal.
+
+11
+00:00:47,896 --> 00:00:53,536
+Em Patrocínio, você coloca quem apoiou o evento. Se a empresa está no Guia Comercial, busque pelo nome e clique nela.
+
+12
+00:00:53,856 --> 00:00:58,432
+Se ela não está no guia, use Outro patrocinador e digite o nome e o link. As setas mudam a ordem.
+
+13
+00:00:58,752 --> 00:01:02,008
+Não tem patrocinador? O botão vira Pular, e você segue para as fotos.
+
+14
+00:01:02,328 --> 00:01:07,608
+Em Fotos, clique em Escolher fotos e marque várias de uma vez. Para mandar uma pasta inteira, clique em Pasta.
+
+15
+00:01:07,928 --> 00:01:12,528
+Cada álbum aceita até trezentas fotos. Elas sobem sozinhas, e você pode avançar enquanto isso.
+
+16
+00:01:12,848 --> 00:01:15,792
+Toque numa foto para usar como capa, mudar a ordem ou excluir.
+
+17
+00:01:16,112 --> 00:01:21,696
+Em Vídeos, cole o link do YouTube, Instagram, TikTok ou Facebook e clique em Adicionar. O vídeo toca dentro do álbum.
+
+18
+00:01:22,016 --> 00:01:26,968
+Em Capa, use uma das fotos ou envie Outra imagem, feita só para a capa. Sem escolher, vale a primeira foto.
+
+19
+00:01:27,288 --> 00:01:31,968
+O rascunho é salvo sozinho durante o cadastro. Ninguém vê o álbum no site antes de você publicar.
+
+20
+00:01:32,288 --> 00:01:36,784
+Na etapa Revisar, confira o resumo. Se algo estiver errado, clique em Alterar, ao lado do item.
+
+21
+00:01:37,104 --> 00:01:41,040
+Aqui você liga ou desliga a marca d'água, e a prévia mostra como ela sai em cada foto.
+
+22
+00:01:41,360 --> 00:01:45,480
+Tudo certo? Clique em Publicar álbum. Para terminar outra hora, use Salvar rascunho.
+
+23
+00:01:45,800 --> 00:01:49,232
+Pronto! O álbum está publicado. Clique em Link e QR Code para divulgar.
+
+24
+00:01:49,552 --> 00:01:54,336
+Copie o endereço para as redes sociais, ou clique em Imprimir cartaz A4 e fixe no local do evento.
+
+25
+00:01:54,656 --> 00:01:59,536
+Na lista de álbuns, a chave publica ou tira do ar, e o lápis abre a edição quando você quiser mudar algo.
+
+26
+00:01:59,856 --> 00:02:04,616
+No site, o álbum mostra as fotos, o crédito e os patrocinadores. O morador abre a foto e baixa a dele.
+
+27
+00:02:04,936 --> 00:02:10,592
+Pronto! Em poucos minutos, as fotos do evento estão no seu portal, com a marca do portal e espaço para o patrocinador.

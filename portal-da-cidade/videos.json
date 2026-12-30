@@ -7646,63 +7646,6 @@
       ]
     },
     {
-      "id": "BXaXgy6-FOw",
-      "titulo": "Como criar um álbum de fotos",
-      "resumo": "Ensina a criar um álbum de fotos de evento do começo ao fim: escolher o evento (do portal ou outro), conferir dados e fotógrafo, definir a capa, adicionar patrocinadores, revisar, enviar até 200 fotos JPG/PNG, organizar, publicar e divulgar com link, QR code e cartaz A4. É preciso ter ao menos um fotógrafo cadastrado antes; o portal guarda só a versão reduzida das fotos (guarde os originais) e a publicação exige marcar a confirmação de autorização das imagens.",
-      "perguntas": [
-        "como criar um álbum de fotos de evento",
-        "como enviar as fotos para o álbum",
-        "como escolher a foto de capa do álbum",
-        "como adicionar patrocinador no álbum de fotos",
-        "como publicar o álbum de fotos",
-        "por que o botão publicar não libera",
-        "quantas fotos cabem em um álbum",
-        "como gerar o QR code do álbum",
-        "como imprimir o cartaz do álbum para o evento",
-        "o que acontece se a página fechar durante o envio das fotos",
-        "como mudar a ordem das fotos do álbum",
-        "como tirar uma foto do álbum",
-        "por que o botão baixar álbum completo não aparece",
-        "como o morador baixa as fotos do álbum"
-      ],
-      "cobre": [
-        "abrir novo álbum",
-        "vincular álbum a um evento do portal",
-        "preencher evento manualmente",
-        "conferir título, data, categoria e local",
-        "escrever descrição do álbum",
-        "escolher fotógrafo e ajustar crédito",
-        "definir capa com foto do álbum ou outra imagem",
-        "adicionar patrocinador do guia comercial",
-        "adicionar outro patrocinador com nome, link, WhatsApp e logo",
-        "ordenar patrocinadores",
-        "pular etapa de patrocínio",
-        "revisar e alterar itens do resumo",
-        "ver prévia da marca d'água",
-        "enviar fotos arrastando, selecionando fotos ou pasta",
-        "tentar de novo envios que falharam",
-        "usar foto como capa",
-        "reordenar fotos",
-        "remover foto",
-        "confirmar autorização das imagens",
-        "publicar álbum",
-        "copiar endereço do álbum",
-        "baixar QR code, compartilhar no WhatsApp e imprimir cartaz A4"
-      ],
-      "telas": [
-        "Fotos de Eventos › Álbuns › Novo álbum",
-        "Fotos de Eventos › Álbuns › Enviar fotos",
-        "Fotos de Eventos › Álbuns › Revisar e publicar",
-        "Fotos de Eventos › Álbuns › Link e QR code"
-      ],
-      "nao_cobre": [
-        "cadastro de fotógrafos (vídeo anterior da série)",
-        "cadastro de empresas no guia comercial",
-        "cadastro de eventos na agenda do portal",
-        "edição ou exclusão de álbum já publicado"
-      ]
-    },
-    {
       "id": "aPa1TsnHjpk",
       "titulo": "Como gerenciar os álbuns e as remoções",
       "resumo": "Ensina a gerenciar os álbuns de fotos de eventos: buscar e filtrar, aprovar ou reprovar álbuns enviados por fotógrafos (motivo obrigatório, enviado por e-mail), editar um álbum publicado pelas cinco etapas, ocultar, publicar, copiar link/QR code e excluir. Também mostra como o morador pede a remoção de uma foto e como o administrador exclui de vez ou recoloca no ar. Excluir álbum é irreversível e quebra links e QR codes (na dúvida, prefira ocultar); quem pediu a remoção não é avisado pelo portal.",
@@ -7903,6 +7846,49 @@
         "receber só por chave Pix, sem provedor",
         "criar conta ou chave Pix no Mercado Pago",
         "criar planos e preços"
+      ]
+    },
+    {
+      "id": "G16AdaPIUhI",
+      "titulo": "Fotos de Eventos: Criar Álbum (Novo Passo a Passo)",
+      "resumo": "Ensina o dono do portal a criar um álbum em Fotos de Eventos › Álbuns › Novo álbum, no cadastro novo de cinco etapas (Evento, Dados, Patrocínio, Fotos e Revisar), com até 300 fotos, vídeo por link, capa, marca d'água, publicação e divulgação por link e QR Code.",
+      "perguntas": [
+        "como crio um álbum de fotos",
+        "quantas fotos cabem no álbum",
+        "precisa de fotógrafo para criar o álbum",
+        "como coloco vídeo no álbum",
+        "como escolho a capa do álbum",
+        "como mudo a ordem das fotos",
+        "como coloco patrocinador no álbum",
+        "como desligo a marca d'água",
+        "como salvo o álbum como rascunho",
+        "como tiro um álbum do ar",
+        "como pego o QR Code do álbum",
+        "como imprimo o cartaz do álbum",
+        "como envio uma pasta inteira de fotos"
+      ],
+      "cobre": [
+        "escolher o evento do portal ou outro evento",
+        "dados, fotógrafo opcional e crédito",
+        "patrocinadores",
+        "enviar até 300 fotos",
+        "vídeo por link",
+        "capa",
+        "rascunho automático",
+        "marca d'água",
+        "publicar",
+        "link, QR Code e cartaz",
+        "lista de álbuns"
+      ],
+      "telas": [
+        "Fotos de Eventos › Álbuns › Novo álbum",
+        "Fotos de Eventos › Álbuns"
+      ],
+      "nao_cobre": [
+        "preencher o cadastro do fotógrafo",
+        "o painel do fotógrafo",
+        "pedidos de remoção",
+        "configurar o modelo da marca d'água"
       ]
     }
   ]
