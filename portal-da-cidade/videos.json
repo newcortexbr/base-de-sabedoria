@@ -7691,68 +7691,6 @@
       ]
     },
     {
-      "id": "SOikUzsVGUw",
-      "titulo": "Como criar e publicar um álbum",
-      "resumo": "Ensina o fotógrafo a entrar na sua área do portal, criar um álbum em cinco etapas (evento, dados, capa, patrocínio e revisar), enviar até 200 fotos JPG ou PNG, escolher capa, ordenar e remover fotos e enviar para revisão ou publicar. Ressalvas: o portal não guarda o arquivo original, fotos HEIC só funcionam enviadas pelo próprio iPhone, o modelo da marca d'água é definido pelo dono do portal e o álbum normalmente passa pela aprovação dele antes de ir ao ar.",
-      "perguntas": [
-        "como criar um novo álbum de fotos no portal",
-        "como enviar as fotos para o álbum",
-        "como escolher a capa do álbum",
-        "como adicionar patrocinador no álbum",
-        "por que meu álbum não aparece no site depois de enviar",
-        "o que fazer quando o álbum volta como recusado",
-        "como mudar a ordem das fotos do álbum",
-        "como remover uma foto do álbum",
-        "como continuar um álbum que deixei pela metade",
-        "por que minhas fotos do iPhone não sobem",
-        "quantas fotos posso colocar em um álbum",
-        "o que fazer se o envio de fotos falhou",
-        "como compartilhar o álbum no Instagram e WhatsApp",
-        "como imprimir cartaz com QR code do álbum",
-        "como entrar na área do fotógrafo",
-        "como trocar minha senha"
-      ],
-      "cobre": [
-        "entrar na área do fotógrafo com e-mail e senha",
-        "recuperar senha em esqueci minha senha",
-        "trocar a senha em segurança",
-        "criar novo álbum",
-        "vincular álbum a evento da agenda do portal",
-        "preencher título, data, categoria, local, descrição e crédito",
-        "escolher capa entre as fotos ou enviar arte horizontal de até 10 MB",
-        "adicionar patrocinador do guia comercial ou outro patrocinador",
-        "pular a etapa de patrocínio",
-        "revisar resumo e prévia da marca d'água",
-        "salvar o álbum como rascunho",
-        "continuar álbum em rascunho",
-        "enviar fotos arrastando, selecionando fotos ou pasta",
-        "acompanhar o progresso do envio",
-        "tentar de novo as fotos que falharam",
-        "adicionar mais fotos",
-        "definir foto como capa",
-        "reordenar fotos",
-        "remover foto",
-        "editar dados do álbum",
-        "confirmar autorização de publicação",
-        "enviar para revisão ou publicar direto",
-        "corrigir e reenviar álbum recusado",
-        "copiar link, compartilhar e imprimir cartaz A4 com QR"
-      ],
-      "telas": [
-        "Meus álbuns › Novo álbum",
-        "Meus álbuns › Continuar",
-        "Meus álbuns › Link QR",
-        "Meus álbuns › Revisar",
-        "Segurança"
-      ],
-      "nao_cobre": [
-        "relatórios de desempenho dos álbuns (menu Desempenho)",
-        "configuração do meu perfil público",
-        "como o dono do portal aprova álbuns ou define a marca d'água",
-        "criação do acesso do fotógrafo pelo dono do portal"
-      ]
-    },
-    {
       "id": "G16AdaPIUhI",
       "titulo": "Fotos de Eventos: Criar Álbum (Novo Passo a Passo)",
       "resumo": "Ensina o dono do portal a criar um álbum em Fotos de Eventos › Álbuns › Novo álbum, no cadastro novo de cinco etapas (Evento, Dados, Patrocínio, Fotos e Revisar), com até 300 fotos, vídeo por link, capa, marca d'água, publicação e divulgação por link e QR Code.",
@@ -8033,6 +7971,46 @@
         "a compra e o pagamento do pacote",
         "cadastrar um evento à mão",
         "a importação feita pelo dono do portal no painel"
+      ]
+    },
+    {
+      "id": "bHbYW151EZs",
+      "titulo": "Para Fotógrafos: Criar Álbum de Fotos (Novo Passo a Passo)",
+      "resumo": "Ensina o fotógrafo a criar um álbum em Área do fotógrafo › Meus álbuns › Novo álbum, no cadastro de cinco etapas (Evento, Dados, Patrocínio, Fotos e Revisar), enviar para revisão, acompanhar a situação, corrigir álbum recusado e divulgar por link e QR Code.",
+      "perguntas": [
+        "sou fotógrafo, como crio um álbum",
+        "como o fotógrafo entra no portal",
+        "quantas fotos cabem no álbum do fotógrafo",
+        "o crédito das fotos é obrigatório",
+        "por que o botão Enviar para revisão não libera",
+        "quanto tempo o álbum fica Aguardando revisão",
+        "o que faço quando o álbum foi Recusado",
+        "o fotógrafo pode desligar a marca d'água",
+        "como coloco vídeo no meu álbum",
+        "como coloco patrocinador no meu álbum",
+        "onde pego o link e o QR Code do meu álbum",
+        "por que não consigo publicar direto"
+      ],
+      "cobre": [
+        "entrar na Área do fotógrafo",
+        "escolher o evento do portal ou outro evento",
+        "dados e crédito",
+        "patrocinadores",
+        "enviar até 300 fotos, vídeo por link e capa",
+        "rascunho automático",
+        "autorização das imagens",
+        "enviar para revisão ou publicar direto",
+        "situação do álbum e motivo da recusa",
+        "link, QR Code e cartaz"
+      ],
+      "telas": [
+        "Área do fotógrafo › Meus álbuns › Novo álbum",
+        "Área do fotógrafo › Meus álbuns"
+      ],
+      "nao_cobre": [
+        "o perfil público do fotógrafo",
+        "a tela Desempenho",
+        "como o dono do portal cadastra o fotógrafo"
       ]
     }
   ]

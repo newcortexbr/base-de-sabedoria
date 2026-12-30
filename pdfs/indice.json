@@ -1,5 +1,5 @@
 {
- "total": 7,
+ "total": 8,
  "pdfs": [
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/classificados-importar-anuncios-com-ia.pdf",
@@ -214,6 +214,34 @@
    "artigos": [
     "cliente-quem-pode-anunciar-classificados"
    ]
+  },
+  {
+   "caminho": "pdfs/portal-da-cidade/cliente/fotografo/para-fotografos-criar-album-de-fotos-novo-passo-a-passo.pdf",
+   "titulo": "Para Fotógrafos: Criar Álbum de Fotos (Novo Passo a Passo)",
+   "produto": "portal-da-cidade",
+   "publico": "cliente",
+   "modulo": "fotografo",
+   "video_id": "bHbYW151EZs",
+   "video": "https://youtu.be/bHbYW151EZs",
+   "paginas": 10,
+   "passos": 26,
+   "telas": 43,
+   "portal_commit": "8fce2e6ec",
+   "capturado_em": "2026-12-30",
+   "resumo": "Ensina o fotógrafo a criar um álbum em Área do fotógrafo › Meus álbuns › Novo álbum, no cadastro de cinco etapas (Evento, Dados, Patrocínio, Fotos e Revisar), enviar para revisão, acompanhar a situação, corrigir álbum recusado e divulgar por link e QR Code.",
+   "cobre": [
+    "entrar na Área do fotógrafo",
+    "escolher o evento do portal ou outro evento",
+    "dados e crédito",
+    "patrocinadores",
+    "enviar até 300 fotos, vídeo por link e capa",
+    "rascunho automático",
+    "autorização das imagens",
+    "enviar para revisão ou publicar direto",
+    "situação do álbum e motivo da recusa",
+    "link, QR Code e cartaz"
+   ],
+   "artigos": []
   }
  ]
 }

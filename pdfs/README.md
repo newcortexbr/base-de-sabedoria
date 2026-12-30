@@ -1,7 +1,7 @@
 <!-- gerado por scripts/pdfs.mjs: não editar à mão -->
 # passo a passo em PDF
 
-7 PDFs, um por vídeo tutorial, com as telas tiradas do próprio vídeo. Para busca por programa, use `indice.json` desta pasta.
+8 PDFs, um por vídeo tutorial, com as telas tiradas do próprio vídeo. Para busca por programa, use `indice.json` desta pasta.
 
 ## portal-da-cidade › admin › comercial
 
@@ -24,3 +24,7 @@
 ## portal-da-cidade › cliente › classificados
 
 - [Para Empresas: Importar Anúncios com IA nos Classificados](portal-da-cidade/cliente/classificados/para-empresas-importar-anuncios-com-ia-nos-classificados.pdf): 21 passos, 9 páginas · [vídeo](https://youtu.be/8yEdEe9jbfs) · artigos `cliente-quem-pode-anunciar-classificados`
+
+## portal-da-cidade › cliente › fotografo
+
+- [Para Fotógrafos: Criar Álbum de Fotos (Novo Passo a Passo)](portal-da-cidade/cliente/fotografo/para-fotografos-criar-album-de-fotos-novo-passo-a-passo.pdf): 26 passos, 10 páginas · [vídeo](https://youtu.be/bHbYW151EZs)

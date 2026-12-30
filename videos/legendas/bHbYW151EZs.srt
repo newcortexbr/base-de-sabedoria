@@ -1,0 +1,111 @@
+1
+00:00:00,100 --> 00:00:05,400
+Você é fotógrafo do portal? Então cria os álbuns dos eventos que cobriu na sua própria área, em cinco etapas.
+
+2
+00:00:05,800 --> 00:00:10,160
+Quem libera o seu acesso é o portal. Na página de login, entre com o seu e-mail e a sua senha.
+
+3
+00:00:10,560 --> 00:00:13,000
+No menu da Área do fotógrafo, clique em Meus álbuns.
+
+4
+00:00:13,400 --> 00:00:15,280
+No topo da página, clique em Novo álbum.
+
+5
+00:00:15,680 --> 00:00:20,280
+São cinco etapas: Evento, Dados, Patrocínio, Fotos e Revisar. A barra mostra em qual você está.
+
+6
+00:00:20,680 --> 00:00:25,340
+Primeiro, diga de qual evento são as fotos. Se ele já está no portal, escolha Um evento do portal.
+
+7
+00:00:25,740 --> 00:00:30,270
+Digite o nome e clique no evento. O título, a data, o local e a categoria se preenchem sozinhos.
+
+8
+00:00:30,670 --> 00:00:35,980
+Se o evento não está no portal, escolha Outro evento e preencha os dados na próxima etapa. Clique em Avançar.
+
+9
+00:00:36,380 --> 00:00:41,090
+Em Dados, confira o título, a data, a categoria e o local. Só o título e o crédito são obrigatórios.
+
+10
+00:00:41,490 --> 00:00:44,660
+O crédito já vem com o seu nome. Ele aparece em cada foto e no álbum.
+
+11
+00:00:45,060 --> 00:00:50,740
+Em Patrocínio, você coloca quem apoiou o evento. Se a empresa está no Guia Comercial, busque pelo nome e clique nela.
+
+12
+00:00:51,140 --> 00:00:56,370
+Se ela não está no guia, use Outro patrocinador. Não tem patrocinador? O botão muda para Pular, e você segue.
+
+13
+00:00:56,770 --> 00:01:02,070
+Em Fotos, clique em Escolher fotos e marque várias de uma vez. Para mandar uma pasta inteira, clique em Pasta.
+
+14
+00:01:02,470 --> 00:01:07,080
+Cada álbum aceita até trezentas fotos. Elas sobem sozinhas, e você pode avançar enquanto isso.
+
+15
+00:01:07,480 --> 00:01:10,430
+Toque numa foto para usar como capa, mudar a ordem ou excluir.
+
+16
+00:01:10,830 --> 00:01:15,810
+Entre na aba Vídeos. Ali, cole um link do YouTube, Instagram, TikTok ou Facebook e clique em Adicionar.
+
+17
+00:01:16,210 --> 00:01:20,250
+O rascunho é salvo sozinho durante o cadastro. Dá para parar e continuar outra hora.
+
+18
+00:01:20,650 --> 00:01:25,160
+Na etapa Revisar, confira o resumo. Se algo estiver errado, clique em Alterar, ao lado do item.
+
+19
+00:01:25,560 --> 00:01:30,220
+A prévia mostra como a marca d'água sai em cada foto. Quem decide se você pode desligar é o portal.
+
+20
+00:01:30,620 --> 00:01:34,980
+Marque a caixa Tenho autorização para publicar estas imagens. Sem ela, o botão não libera.
+
+21
+00:01:35,380 --> 00:01:40,390
+Agora, clique em Enviar para revisão. Se o portal deixou você publicar direto, o botão é Publicar álbum.
+
+22
+00:01:40,790 --> 00:01:45,720
+Pronto! O álbum foi enviado para revisão e vai ao site quando o portal aprovar. Clique em Ver na lista.
+
+23
+00:01:46,120 --> 00:01:50,180
+Em Meus álbuns, você acompanha a situação de cada um. Este está Aguardando revisão.
+
+24
+00:01:50,580 --> 00:01:56,210
+Se o portal devolver um álbum, ele aparece como Recusado, com o motivo. Clique em Continuar, corrija e envie de novo.
+
+25
+00:01:56,610 --> 00:02:00,560
+Quando o portal aprova, o álbum fica Publicado. Clique em Link e QR para divulgar.
+
+26
+00:02:00,960 --> 00:02:05,760
+Copie o endereço para as redes sociais, ou clique em Imprimir cartaz A4 e fixe no local do evento.
+
+27
+00:02:06,160 --> 00:02:10,440
+No site, o álbum mostra as fotos e o seu crédito. O morador abre a foto e clica para baixar.
+
+28
+00:02:10,840 --> 00:02:14,370
+Pronto! As suas fotos do evento estão no portal, com o seu nome em cada uma.
