@@ -1,5 +1,5 @@
 {
- "total": 3,
+ "total": 4,
  "pdfs": [
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/classificados-importar-anuncios-com-ia.pdf",
@@ -60,6 +60,38 @@
     "acompanhar-faturas-e-pagamentos",
     "conectar-asaas-e-entender-cobranca",
     "copiar-link-de-pagamento"
+   ]
+  },
+  {
+   "caminho": "pdfs/portal-da-cidade/admin/editorial/eventos-importar-o-calendario-com-ia.pdf",
+   "titulo": "Eventos: Importar o Calendário com IA",
+   "produto": "portal-da-cidade",
+   "publico": "admin",
+   "modulo": "editorial",
+   "video_id": "qLwKsb5Yp9c",
+   "video": "https://youtu.be/qLwKsb5Yp9c",
+   "paginas": 10,
+   "passos": 25,
+   "telas": 35,
+   "portal_commit": "495a2bdb0",
+   "capturado_em": "2026-12-30",
+   "resumo": "Ensina o dono do portal a usar o Importar com IA em Guia Turístico / Eventos › Eventos: escolher o organizador, enviar o calendário (arquivo, foto ou página do site), conferir cada evento no ano, resolver datas e repetidos e publicar todos de uma vez.",
+   "cobre": [
+    "conectar a conta do ChatGPT",
+    "escolher o organizador",
+    "enviar arquivo ou foto",
+    "a opção Página do site",
+    "O ano num olhar",
+    "conferir data, local, cidade e descrição",
+    "pôr foto",
+    "eventos repetidos, sem data e já na agenda",
+    "Terminar depois",
+    "publicar e ver no site"
+   ],
+   "artigos": [
+    "admin-eventos-organizadores",
+    "eventos-programacao",
+    "editorial-eventos"
    ]
   },
   {
