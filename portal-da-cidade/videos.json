@@ -7494,60 +7494,6 @@
       ]
     },
     {
-      "id": "wIkjDLx2T4w",
-      "titulo": "Informações Úteis",
-      "resumo": "Ensina a montar a página Informações úteis do portal: ligar ou desligar o impostômetro e os blocos automáticos (tempo, cotações, horóscopo, Brasileirão), mudar a ordem dos blocos e cadastrar telefones úteis e linhas de ônibus, com busca por IA ou à mão. A busca com IA exige a conta do ChatGPT conectada; confira a fonte de cada telefone antes de adicionar, e se a IA não achar horários dá para colar o link da página de horários ou cadastrar a linha à mão.",
-      "perguntas": [
-        "como buscar telefones úteis da cidade com IA",
-        "como buscar linhas de ônibus e horários com IA",
-        "por que a linha de ônibus veio sem horário",
-        "como adicionar uma empresa de ônibus que a IA não achou",
-        "como mudar a ordem dos blocos da página informações úteis",
-        "como desligar o impostômetro",
-        "como cadastrar um telefone útil à mão",
-        "como cadastrar uma linha de ônibus à mão",
-        "como tirar a previsão do tempo ou o horóscopo do site",
-        "como editar ou excluir um telefone útil",
-        "como esconder um telefone do site sem apagar",
-        "por que um telefone aparece apagado na busca da IA",
-        "o que é o impostômetro",
-        "como conectar o ChatGPT para usar a busca com IA"
-      ],
-      "cobre": [
-        "ligar ou desligar o impostômetro",
-        "ligar ou desligar blocos da página no site",
-        "reordenar blocos arrastando ou com as setas",
-        "abrir a lista pelo botão Gerenciar",
-        "buscar telefones com IA escolhendo a cidade",
-        "conferir endereço e fonte dos telefones encontrados",
-        "desmarcar telefones indesejados e adicionar os selecionados",
-        "cadastrar telefone à mão com órgão, número, endereço e horário",
-        "ativar ou desativar telefone pela chave de status",
-        "editar e excluir telefone",
-        "buscar linhas e horários de ônibus com IA",
-        "colar link da página de horários e usar Ler este link",
-        "adicionar empresa de ônibus faltante pelo link",
-        "selecionar e adicionar linhas de ônibus",
-        "cadastrar linha de ônibus à mão com número, nome, itinerário e horários",
-        "ver como a página aparece no site"
-      ],
-      "telas": [
-        "Informações úteis › Blocos da página",
-        "Informações úteis › Telefones",
-        "Informações úteis › Telefones › Buscar com IA",
-        "Informações úteis › Telefones › Cadastrar telefone",
-        "Informações úteis › Linhas de ônibus",
-        "Informações úteis › Linhas de ônibus › Buscar com IA",
-        "Informações úteis › Linhas de ônibus › Cadastrar linha"
-      ],
-      "nao_cobre": [
-        "como conectar a conta do ChatGPT (apenas citado como requisito)",
-        "configurar a fonte de dados dos blocos automáticos (tempo, cotações, horóscopo, futebol)",
-        "colocar a página Informações úteis no menu do site",
-        "editar ou excluir linhas de ônibus já cadastradas"
-      ]
-    },
-    {
       "id": "xsojCOTj2mY",
       "titulo": "Postar e acompanhar nas redes sociais",
       "resumo": "Ensina a postar matérias do portal nas redes sociais: escolher o estilo do card, ligar a postagem automática e marcar onde postar, acompanhar o status de cada rede na lista de publicados, postar uma matéria na hora, postar várias de uma vez (até 20 por vez, até 30 posts por rede por dia) e reagendar envios que falharam. A postagem automática exige a IA conectada e só vale para o que for publicado depois de ligar a chave. Vagas saem sozinhas só nos grupos de WhatsApp, e cada grupo recebe no máximo 15 itens por dia.",
@@ -7965,6 +7911,47 @@
         "a importação feita pelo organizador na conta dele",
         "cadastrar um evento à mão",
         "planos e limites de organizador"
+      ]
+    },
+    {
+      "id": "oGNdEpQ-Xwc",
+      "titulo": "Informações Úteis: Agora com Serviços Úteis",
+      "resumo": "Ensina o dono do portal a montar a página Informações Úteis: o novo bloco Serviços Úteis (21 sites oficiais, corrigir link), avisos na faixa Ao vivo, impostômetros, ligar e ordenar blocos, buscar telefones com IA e cadastrar ou buscar linhas de ônibus.",
+      "perguntas": [
+        "o que é o bloco Serviços Úteis",
+        "como corrijo o link da Prefeitura nos Serviços Úteis",
+        "por que um serviço não aparece no site",
+        "como volto ao link original de um serviço",
+        "o que são os avisos na faixa Ao vivo",
+        "como mudo a ordem dos blocos de informações úteis",
+        "como tiro um bloco do site",
+        "como busco os telefones úteis com IA",
+        "como cadastro um telefone útil",
+        "como busco as linhas de ônibus com IA",
+        "como ligo o impostômetro do estado"
+      ],
+      "cobre": [
+        "conectar a conta do ChatGPT",
+        "bloco Serviços Úteis e correção de link",
+        "avisos na faixa Ao vivo",
+        "impostômetros",
+        "blocos automáticos",
+        "ligar, desligar e ordenar blocos",
+        "telefones com IA e à mão",
+        "linhas de ônibus com IA e à mão",
+        "a página no site"
+      ],
+      "telas": [
+        "Informações Úteis › Blocos da página",
+        "Informações Úteis › Blocos da página › Serviços Úteis",
+        "Informações Úteis › Telefones",
+        "Informações Úteis › Linhas de ônibus"
+      ],
+      "nao_cobre": [
+        "incluir um serviço novo ou trocar a foto (não existe)",
+        "farmácias de plantão",
+        "conferir o resultado da busca de linhas de ônibus",
+        "preencher os horários de uma linha à mão"
       ]
     }
   ]

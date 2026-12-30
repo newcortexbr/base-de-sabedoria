@@ -1,0 +1,99 @@
+1
+00:00:00,080 --> 00:00:07,440
+A página Informações Úteis reúne o que o morador consulta todo dia: o tempo, as cotações, o futebol, os ônibus, os telefones e, agora, os Serviços Úteis.
+
+2
+00:00:07,760 --> 00:00:15,864
+Para usar a inteligência artificial nesta página, conecte a sua conta do ChatGPT. Em Configurações Gerais, clique em Entrar com o ChatGPT. E pode ser a conta gratuita.
+
+3
+00:00:16,184 --> 00:00:19,488
+No menu lateral, abra Informações Úteis e clique em Blocos da página.
+
+4
+00:00:19,808 --> 00:00:25,272
+A novidade é o bloco Serviços Úteis. São vinte e um sites oficiais já prontos, como Detran, Prefeitura, INSS e MEI.
+
+5
+00:00:25,592 --> 00:00:27,936
+Para conferir os endereços, clique em Gerenciar.
+
+6
+00:00:28,256 --> 00:00:32,096
+Os links já vêm prontos. Vale conferir os da cidade: Prefeitura, Água e Energia.
+
+7
+00:00:32,416 --> 00:00:36,960
+Se algum estiver errado, clique no lápis, cole o Endereço do site oficial e clique em Salvar.
+
+8
+00:00:37,280 --> 00:00:43,056
+O serviço ganha o aviso Link alterado por você. Para desfazer, abra o lápis de novo e clique em Voltar ao link original.
+
+9
+00:00:43,376 --> 00:00:47,744
+Serviço sem link não aparece no site. É melhor do que mandar o morador para o lugar errado.
+
+10
+00:00:48,064 --> 00:00:55,144
+De volta aos Blocos da página, no topo está a chave Avisos na faixa Ao vivo. Ela passa lembretes como IPVA, MEI e título de eleitor no topo do site.
+
+11
+00:00:55,464 --> 00:01:00,584
+Depois vêm os dois Impostômetros, o do estado e o da cidade. Eles são automáticos, e cada um tem a sua chave.
+
+12
+00:01:00,904 --> 00:01:06,080
+Previsão do Tempo, Cotações, Horóscopo e Brasileirão também são automáticos. O portal atualiza sozinho.
+
+13
+00:01:06,400 --> 00:01:11,296
+Para tirar um bloco do site, desligue a chave dele. Para mudar a ordem, arraste o bloco ou use as setas.
+
+14
+00:01:11,616 --> 00:01:15,216
+Agora, os telefones. No menu, clique em Telefones e depois em Buscar com IA.
+
+15
+00:01:15,536 --> 00:01:19,592
+Escolha a cidade e clique em Buscar telefones. A IA pesquisa os números na internet.
+
+16
+00:01:19,912 --> 00:01:25,112
+Eles vêm separados por grupo, com a fonte de cada um. Confira antes de adicionar e desmarque o que não quiser.
+
+17
+00:01:25,432 --> 00:01:30,304
+O que já está na sua lista aparece apagado e não entra de novo. Depois, clique em Adicionar telefones.
+
+18
+00:01:30,624 --> 00:01:35,992
+Para incluir um número à mão, clique em Cadastrar telefone. Na lista, a chave mostra ou esconde, e o lápis edita.
+
+19
+00:01:36,312 --> 00:01:41,440
+Para os ônibus, clique em Linhas de ônibus. Você pode cadastrar cada linha à mão ou clicar em Buscar com IA.
+
+20
+00:01:41,760 --> 00:01:47,056
+Clique em Buscar linhas e horários. A IA encontra as empresas da cidade e traz os horários do site de cada uma.
+
+21
+00:01:47,376 --> 00:01:52,504
+Nada é inventado: linha sem horário no site vem sem horário. E, se faltar uma empresa, você cola o link dela.
+
+22
+00:01:52,824 --> 00:01:58,400
+No site, o bloco Serviços Úteis aparece com uma foto para cada serviço. O morador toca e vai direto ao site oficial.
+
+23
+00:01:58,720 --> 00:02:02,488
+Ele também pode buscar pelo que precisa, como segunda via, passaporte ou CNH.
+
+24
+00:02:02,808 --> 00:02:07,760
+Mais abaixo ficam os outros blocos, na ordem que você escolheu, com os ônibus e os telefones da cidade.
+
+25
+00:02:08,080 --> 00:02:12,640
+Pronto! Com tudo isso num lugar só, o morador tem motivo para voltar ao seu portal todos os dias.
