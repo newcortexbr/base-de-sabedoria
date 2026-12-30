@@ -41,6 +41,13 @@ O workflow `atualizar-videos` roda de 5 em 5 h no i7 (runner `vps`) e chama `nod
 
 Secrets do repo: `ANTHROPIC_API_KEY` (obrigatório) e `PRODUTOS_TOKEN` (PAT com contents e pull requests de escrita em `area-clientes`, `extrator_maps` e `dadospj-backend`; sem ele os PRs são pulados com aviso). Local: `npm ci` e `ANTHROPIC_API_KEY=... node scripts/atualizar-videos.mjs`. `--so-legendas` só baixa as transcrições que faltam, sem Claude; `--ids=a,b` inclui vídeos que ainda não estão na planilha nem em tela do portal. As transcrições são lidas também pela ferramenta `pesquisar_nos_videos` do MCP do portal.
 
+## passo a passo em PDF
+
+[`pdfs/`](pdfs/README.md) tem um PDF por vídeo tutorial, com as telas e o passo a passo tirados do próprio vídeo, em `pdfs/<produto>/<publico>/<modulo>/<nome>.pdf`. O `<nome>.json` ao lado guarda o vídeo, as páginas e o commit do portal em que as telas foram capturadas.
+
+- `pdfs/indice.json` (para programa) e `pdfs/README.md` (para gente) são gerados: `node scripts/pdfs.mjs`, depois de `node scripts/indice.mjs`. `--conferir` só compara.
+- Vídeo regravado substitui o PDF antigo: cada vídeo tem um só. Quem gera é a skill `video-tutorial` do portal.
+
 ## tags
 
 Artigos de `portal-da-cidade/admin` e `cliente` levam `tags:` no frontmatter (lista YAML como `tipo_problema`): 4 a 10 itens, minúsculas, sem acento, só do vocabulário `scripts/tags-vocabulario.json` (`{"tag","sinonimos"}`, sinônimos são como o leigo fala). Entram nos termos de busca de `indice.json`. `node scripts/tags.mjs` lista as faltas; `--conferir` sai com 1 se houver.
