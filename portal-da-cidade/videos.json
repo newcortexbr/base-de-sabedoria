@@ -7955,6 +7955,45 @@
         "criar conta no Mercado Pago",
         "criar planos e preços"
       ]
+    },
+    {
+      "id": "8yEdEe9jbfs",
+      "titulo": "Para Empresas: Importar Anúncios com IA nos Classificados",
+      "resumo": "Ensina o cliente com plano pago de Classificados a usar o Importar com IA na Área do Cliente: enviar fotos, prints ou PDF (ou o site da empresa), conferir foto, preço, categoria e avisos de cada produto, ver as vagas do plano e publicar os marcados de uma vez. Quando o portal modera, os anúncios aguardam aprovação.",
+      "perguntas": [
+        "como coloco vários anúncios de uma vez nos classificados",
+        "como crio meus anúncios a partir de um catálogo em PDF",
+        "por que não aparece o botão Importar com IA para mim",
+        "importar com IA precisa de plano pago",
+        "posso importar os produtos do meu site",
+        "por que meu produto veio como Parece repetido",
+        "o que é Confira o preço",
+        "o que é Falta a foto",
+        "como troco a foto recortada do catálogo",
+        "posso sair da tela enquanto a IA lê",
+        "quantas vagas sobram no meu plano",
+        "por que meus anúncios importados não apareceram no site",
+        "onde ficam os produtos que não publiquei"
+      ],
+      "cobre": [
+        "onde fica o Importar com IA na Área do Cliente",
+        "a exigência de plano pago",
+        "enviar fotos, prints ou PDF",
+        "a opção Site da empresa",
+        "conferir foto, descrição, preço e categoria",
+        "avisos Confira o preço, Falta a foto e Parece repetido",
+        "vagas do plano",
+        "Terminar depois",
+        "publicar e aguardar a aprovação"
+      ],
+      "telas": [
+        "Área do Cliente › Classificados › Importar com IA"
+      ],
+      "nao_cobre": [
+        "contratar ou trocar de plano",
+        "cadastrar um anúncio à mão",
+        "a importação feita pelo dono do portal no painel"
+      ]
     }
   ]
 }

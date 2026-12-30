@@ -1,5 +1,5 @@
 {
- "total": 5,
+ "total": 6,
  "pdfs": [
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/classificados-importar-anuncios-com-ia.pdf",
@@ -153,6 +153,35 @@
    "artigos": [
     "admin-utilidade-linhas-de-onibus",
     "admin-utilidade-telefones-uteis"
+   ]
+  },
+  {
+   "caminho": "pdfs/portal-da-cidade/cliente/classificados/para-empresas-importar-anuncios-com-ia-nos-classificados.pdf",
+   "titulo": "Para Empresas: Importar Anúncios com IA nos Classificados",
+   "produto": "portal-da-cidade",
+   "publico": "cliente",
+   "modulo": "classificados",
+   "video_id": "8yEdEe9jbfs",
+   "video": "https://youtu.be/8yEdEe9jbfs",
+   "paginas": 9,
+   "passos": 21,
+   "telas": 29,
+   "portal_commit": "8fce2e6ec",
+   "capturado_em": "2026-12-30",
+   "resumo": "Ensina o cliente com plano pago de Classificados a usar o Importar com IA na Área do Cliente: enviar fotos, prints ou PDF (ou o site da empresa), conferir foto, preço, categoria e avisos de cada produto, ver as vagas do plano e publicar os marcados de uma vez. Quando o portal modera, os anúncios aguardam aprovação.",
+   "cobre": [
+    "onde fica o Importar com IA na Área do Cliente",
+    "a exigência de plano pago",
+    "enviar fotos, prints ou PDF",
+    "a opção Site da empresa",
+    "conferir foto, descrição, preço e categoria",
+    "avisos Confira o preço, Falta a foto e Parece repetido",
+    "vagas do plano",
+    "Terminar depois",
+    "publicar e aguardar a aprovação"
+   ],
+   "artigos": [
+    "cliente-quem-pode-anunciar-classificados"
    ]
   }
  ]

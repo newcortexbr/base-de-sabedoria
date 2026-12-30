@@ -1,0 +1,91 @@
+1
+00:00:00,100 --> 00:00:07,060
+O Importar com IA cria vários anúncios de uma vez nos Classificados. Você manda as fotos ou o catálogo, e a inteligência artificial monta tudo.
+
+2
+00:00:07,460 --> 00:00:10,520
+Entre na sua Área do Cliente. No menu, clique em Classificados.
+
+3
+00:00:10,920 --> 00:00:17,080
+O Importar com IA faz parte dos planos pagos de Classificados. Com o plano ativo, o botão aparece no topo da página. Clique nele.
+
+4
+00:00:17,480 --> 00:00:22,070
+Agora, como você quer enviar? Em Fotos ou arquivo, você manda fotos, prints ou um catálogo em PDF.
+
+5
+00:00:22,470 --> 00:00:26,520
+Em Site da empresa, você cola o endereço da página de produtos, e a IA lê direto de lá.
+
+6
+00:00:26,920 --> 00:00:31,760
+Vamos pelo arquivo. Clique em Escolher arquivos. Dá para mandar vários de uma vez, em foto ou em PDF.
+
+7
+00:00:32,160 --> 00:00:34,710
+Quando todos estiverem prontos, clique em Ler com IA.
+
+8
+00:00:35,110 --> 00:00:40,150
+A IA procura os produtos e separa a foto de cada um. Pode sair desta tela: a leitura continua e fica salva.
+
+9
+00:00:40,550 --> 00:00:46,560
+Leitura pronta, agora você confere. Vale para todos já vem com os seus dados: a condição, a cidade e o WhatsApp dos anúncios.
+
+10
+00:00:46,960 --> 00:00:51,630
+Cada produto vem com foto, título, descrição, preço e categoria. Tudo pode ser mudado aqui mesmo.
+
+11
+00:00:52,030 --> 00:00:56,450
+A foto foi recortada do catálogo. Clique nela para trocar, colocar outras ou mudar a ordem.
+
+12
+00:00:56,850 --> 00:01:02,400
+Quando o material não traz descrição, a IA escreve uma e avisa: escrita pela IA, pode mudar. Leia antes de publicar.
+
+13
+00:01:02,800 --> 00:01:07,870
+Confira o preço aparece quando o valor não estava escrito ou ficou difícil de ler. Preencha o valor certo.
+
+14
+00:01:08,270 --> 00:01:13,930
+O aviso Falta a foto aparece no produto que veio sem imagem. Ele só pode ser marcado depois que você clicar em Pôr foto.
+
+15
+00:01:14,330 --> 00:01:19,130
+Se você já tem um anúncio com o mesmo nome, o produto vem com o aviso Parece repetido, e desmarcado.
+
+16
+00:01:19,530 --> 00:01:24,180
+Só o que estiver marcado é publicado. Embaixo, você vê quantas vagas ainda sobram no seu plano.
+
+17
+00:01:24,580 --> 00:01:29,300
+Quer continuar outra hora? Clique em Terminar depois. A importação fica guardada por trinta dias.
+
+18
+00:01:29,700 --> 00:01:31,870
+Tudo conferido, clique em Publicar anúncios.
+
+19
+00:01:32,270 --> 00:01:37,560
+Pronto! Se o seu portal confere os anúncios antes, eles aguardam a aprovação. Se não, já entram no site na hora.
+
+20
+00:01:37,960 --> 00:01:41,760
+O que não foi publicado fica guardado. Para abrir, clique em Ver os que ficaram.
+
+21
+00:01:42,160 --> 00:01:47,420
+Clique em Ir para meus anúncios. Na lista, você acompanha a situação de cada um: aqui, Aguardando aprovação.
+
+22
+00:01:47,820 --> 00:01:52,390
+Aprovado, o anúncio aparece na página de Classificados do portal, com a foto, o preço e a cidade.
+
+23
+00:01:52,790 --> 00:01:57,370
+Pronto! Com um catálogo e poucos cliques, os seus produtos estão nos Classificados da cidade.
