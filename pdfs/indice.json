@@ -1,4 +1,37 @@
 {
- "total": 0,
- "pdfs": []
+ "total": 1,
+ "pdfs": [
+  {
+   "caminho": "pdfs/portal-da-cidade/admin/comercial/integracao-mercado-pago-como-conectar.pdf",
+   "titulo": "Integração Mercado Pago: Como Conectar",
+   "produto": "portal-da-cidade",
+   "publico": "admin",
+   "modulo": "comercial",
+   "video_id": "rNT1wl3SGzs",
+   "video": "https://youtu.be/rNT1wl3SGzs",
+   "paginas": 9,
+   "passos": 23,
+   "telas": 30,
+   "portal_commit": "509fb6b2a",
+   "capturado_em": "2026-12-29",
+   "resumo": "Ensina o dono do portal a conectar a conta do Mercado Pago em Configurações › Cobrança, pelo botão Conectar com o Mercado Pago, e a cobrar os clientes a partir daí. Mostra como registrar uma contratação em Meus Clientes, o e-mail com o botão Pagar agora, o link de pagamento no Financeiro e a confirmação automática. O cliente paga por Pix ou cartão.",
+   "cobre": [
+    "cadastrar a chave Pix antes de conectar",
+    "conectar a conta pelo botão",
+    "conferir a conta conectada e testar a conexão",
+    "ligar e desligar a cobrança automática",
+    "trocar de provedor",
+    "registrar a contratação de um cliente",
+    "e-mail da fatura com o botão Pagar agora",
+    "copiar o link de pagamento e cobrar pelo WhatsApp",
+    "ver a fatura paga",
+    "reconectar a conta"
+   ],
+   "artigos": [
+    "acompanhar-faturas-e-pagamentos",
+    "conectar-asaas-e-entender-cobranca",
+    "copiar-link-de-pagamento"
+   ]
+  }
+ ]
 }
