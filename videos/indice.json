@@ -3,22 +3,22 @@
  "planilha": "https://docs.google.com/spreadsheets/d/1T-8uwGcdqZxnH0W3l86UP6S8v5IeeIX7fwVUuH7f5Uc",
  "totais": {
   "geral": {
-   "linhas": 316,
-   "com_topico": 196,
-   "com_link": 193,
-   "publicadas": 116,
-   "com_legenda": 193,
-   "com_artigo": 182,
-   "ids_distintos": 180
+   "linhas": 319,
+   "com_topico": 199,
+   "com_link": 196,
+   "publicadas": 119,
+   "com_legenda": 196,
+   "com_artigo": 186,
+   "ids_distintos": 183
   },
   "por_aba": {
    "painel-admin": {
-    "linhas": 75,
-    "com_topico": 75,
-    "com_link": 75,
-    "publicadas": 75,
-    "com_legenda": 75,
-    "com_artigo": 73
+    "linhas": 78,
+    "com_topico": 78,
+    "com_link": 78,
+    "publicadas": 78,
+    "com_legenda": 78,
+    "com_artigo": 77
    },
    "area-empresa-parceiro-portal": {
     "linhas": 29,
@@ -103,12 +103,12 @@
   },
   "por_produto": {
    "portal-da-cidade": {
-    "linhas": 104,
-    "com_topico": 100,
-    "com_link": 100,
-    "publicadas": 100,
-    "com_legenda": 100,
-    "com_artigo": 98
+    "linhas": 107,
+    "com_topico": 103,
+    "com_link": 103,
+    "publicadas": 103,
+    "com_legenda": 103,
+    "com_artigo": 102
    },
    "dados-pj": {
     "linhas": 5,
@@ -2184,16 +2184,98 @@
     "thumbnail": null,
     "publicacao": "Publicado"
    },
-   "youtube_id": "2_M7Cwn_vxc",
+   "youtube_id": "rNT1wl3SGzs",
    "link_drive_ou_pagina": null,
    "produto": "portal-da-cidade",
-   "observacao": "publicado, sem artigo vinculado.",
+   "observacao": null,
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261230",
    "legenda_fonte": "manual",
-   "conteudo": "videos/conteudo/2_M7Cwn_vxc.md",
-   "artigos": []
+   "conteudo": "videos/conteudo/rNT1wl3SGzs.md",
+   "artigos": [
+    "acompanhar-faturas-e-pagamentos",
+    "conectar-asaas-e-entender-cobranca",
+    "copiar-link-de-pagamento"
+   ]
+  },
+  {
+   "aba": "painel-admin",
+   "gid": 1014831656,
+   "linha": 77,
+   "id_planilha": 71,
+   "topico": "Fotos de Eventos > Criar Álbum",
+   "status": {
+    "gravacao": "Gravado",
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": "Publicado"
+   },
+   "youtube_id": "G16AdaPIUhI",
+   "link_drive_ou_pagina": null,
+   "produto": "portal-da-cidade",
+   "observacao": null,
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261230",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/G16AdaPIUhI.md",
+   "artigos": [
+    "galeria-evento-legenda-ordem-remover"
+   ]
+  },
+  {
+   "aba": "painel-admin",
+   "gid": 1014831656,
+   "linha": 78,
+   "id_planilha": 72,
+   "topico": "Classificados > Importar Anúncios com IA",
+   "status": {
+    "gravacao": "Gravado",
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": "Publicado"
+   },
+   "youtube_id": "m0AN2rfn_3Q",
+   "link_drive_ou_pagina": null,
+   "produto": "portal-da-cidade",
+   "observacao": null,
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261230",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/m0AN2rfn_3Q.md",
+   "artigos": [
+    "admin-anunciantes-de-classificados",
+    "gerenciar-classificados"
+   ]
+  },
+  {
+   "aba": "painel-admin",
+   "gid": 1014831656,
+   "linha": 79,
+   "id_planilha": 73,
+   "topico": "Eventos > Importar Calendário com IA",
+   "status": {
+    "gravacao": "Gravado",
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": "Publicado"
+   },
+   "youtube_id": "qLwKsb5Yp9c",
+   "link_drive_ou_pagina": null,
+   "produto": "portal-da-cidade",
+   "observacao": null,
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261230",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/qLwKsb5Yp9c.md",
+   "artigos": [
+    "admin-eventos-organizadores",
+    "editorial-eventos",
+    "eventos-programacao"
+   ]
   },
   {
    "aba": "area-empresa-parceiro-portal",
@@ -9125,19 +9207,86 @@
    ]
   },
   {
-   "youtube_id": "2_M7Cwn_vxc",
+   "youtube_id": "rNT1wl3SGzs",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261230",
    "legenda_fonte": "manual",
-   "conteudo": "videos/conteudo/2_M7Cwn_vxc.md",
-   "artigos": [],
+   "conteudo": "videos/conteudo/rNT1wl3SGzs.md",
+   "artigos": [
+    "acompanhar-faturas-e-pagamentos",
+    "conectar-asaas-e-entender-cobranca",
+    "copiar-link-de-pagamento"
+   ],
    "linhas": [
     {
      "aba": "painel-admin",
      "linha": 76,
      "id_planilha": 70,
      "topico": "Configurações > Cobrança > Mercado Pago",
+     "produto": "portal-da-cidade"
+    }
+   ]
+  },
+  {
+   "youtube_id": "G16AdaPIUhI",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261230",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/G16AdaPIUhI.md",
+   "artigos": [
+    "galeria-evento-legenda-ordem-remover"
+   ],
+   "linhas": [
+    {
+     "aba": "painel-admin",
+     "linha": 77,
+     "id_planilha": 71,
+     "topico": "Fotos de Eventos > Criar Álbum",
+     "produto": "portal-da-cidade"
+    }
+   ]
+  },
+  {
+   "youtube_id": "m0AN2rfn_3Q",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261230",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/m0AN2rfn_3Q.md",
+   "artigos": [
+    "admin-anunciantes-de-classificados",
+    "gerenciar-classificados"
+   ],
+   "linhas": [
+    {
+     "aba": "painel-admin",
+     "linha": 78,
+     "id_planilha": 72,
+     "topico": "Classificados > Importar Anúncios com IA",
+     "produto": "portal-da-cidade"
+    }
+   ]
+  },
+  {
+   "youtube_id": "qLwKsb5Yp9c",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261230",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/qLwKsb5Yp9c.md",
+   "artigos": [
+    "admin-eventos-organizadores",
+    "editorial-eventos",
+    "eventos-programacao"
+   ],
+   "linhas": [
+    {
+     "aba": "painel-admin",
+     "linha": 79,
+     "id_planilha": 73,
+     "topico": "Eventos > Importar Calendário com IA",
      "produto": "portal-da-cidade"
     }
    ]
