@@ -7890,6 +7890,43 @@
         "pedidos de remoção",
         "configurar o modelo da marca d'água"
       ]
+    },
+    {
+      "id": "m0AN2rfn_3Q",
+      "titulo": "Classificados: Importar Anúncios com IA",
+      "resumo": "Ensina o dono do portal a usar o Importar com IA em Classificados › Listar Anúncios: escolher o anunciante, enviar fotos, prints ou PDF (ou o site da empresa), conferir foto, preço, categoria e avisos de cada produto e publicar os marcados de uma vez.",
+      "perguntas": [
+        "como importo vários anúncios de uma vez",
+        "como crio anúncios a partir de um catálogo em PDF",
+        "a IA cria anúncio de classificados",
+        "quais arquivos posso enviar para a IA ler",
+        "dá para importar produtos do site da empresa",
+        "o que é Confira o preço",
+        "o que é Falta a foto",
+        "por que o produto veio desmarcado como Parece repetido",
+        "como troco a foto recortada do catálogo",
+        "posso sair da tela enquanto a IA lê",
+        "onde ficam os anúncios que não publiquei",
+        "precisa do ChatGPT pago para importar anúncios"
+      ],
+      "cobre": [
+        "conectar a conta do ChatGPT",
+        "escolher o anunciante",
+        "enviar fotos, prints ou PDF",
+        "a opção Site da empresa",
+        "conferir foto, descrição, preço e categoria",
+        "avisos Confira o preço, Falta a foto e Parece repetido",
+        "Terminar depois",
+        "publicar e ver no site"
+      ],
+      "telas": [
+        "Classificados › Listar Anúncios › Importar com IA"
+      ],
+      "nao_cobre": [
+        "a importação feita pela própria empresa no painel dela",
+        "cadastrar um anúncio à mão",
+        "criar anunciantes e categorias"
+      ]
     }
   ]
 }

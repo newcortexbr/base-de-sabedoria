@@ -1,0 +1,95 @@
+1
+00:00:00,080 --> 00:00:07,048
+O Importar com IA cria vários anúncios de uma vez nos Classificados. Você manda as fotos ou o catálogo, e a inteligência artificial monta tudo.
+
+2
+00:00:07,368 --> 00:00:14,608
+Antes de começar, é importante conectar a sua conta do ChatGPT. Em Configurações Gerais, clique em Entrar com o ChatGPT. E pode ser a conta gratuita.
+
+3
+00:00:14,928 --> 00:00:18,064
+No menu lateral, abra Classificados e clique em Listar Anúncios.
+
+4
+00:00:18,384 --> 00:00:20,400
+No topo da página, clique em Importar com IA.
+
+5
+00:00:20,720 --> 00:00:24,944
+Primeiro, escolha para qual anunciante são os produtos. Os anúncios saem no nome dele.
+
+6
+00:00:25,264 --> 00:00:29,880
+Agora, como você quer enviar? Em Fotos ou arquivo, você manda fotos, prints ou um catálogo em PDF.
+
+7
+00:00:30,200 --> 00:00:34,240
+Em Site da empresa, você cola o endereço da página de produtos, e a IA lê direto de lá.
+
+8
+00:00:34,560 --> 00:00:39,408
+Vamos pelo arquivo. Clique em Escolher arquivos. Dá para mandar vários de uma vez, em foto ou em PDF.
+
+9
+00:00:39,728 --> 00:00:42,304
+Quando todos estiverem prontos, clique em Ler com IA.
+
+10
+00:00:42,624 --> 00:00:47,688
+A IA procura os produtos e separa a foto de cada um. Pode sair desta tela: a leitura continua e fica salva.
+
+11
+00:00:48,008 --> 00:00:53,344
+Leitura pronta, agora você confere. Em Vale para todos, escolha a condição, a cidade e o WhatsApp dos anúncios.
+
+12
+00:00:53,664 --> 00:00:58,296
+Cada produto vem com foto, título, descrição, preço e categoria. Tudo pode ser mudado aqui mesmo.
+
+13
+00:00:58,616 --> 00:01:02,992
+A foto foi recortada do catálogo. Clique nela para trocar, colocar outras ou mudar a ordem.
+
+14
+00:01:03,312 --> 00:01:08,872
+Quando o material não traz descrição, a IA escreve uma e avisa: escrita pela IA, pode mudar. Leia antes de publicar.
+
+15
+00:01:09,192 --> 00:01:14,240
+Confira o preço aparece quando o valor não estava escrito ou ficou difícil de ler. Preencha o valor certo.
+
+16
+00:01:14,560 --> 00:01:20,184
+O aviso Falta a foto aparece no produto que veio sem imagem. Ele só pode ser marcado depois que você clicar em Pôr foto.
+
+17
+00:01:20,504 --> 00:01:25,712
+Se o anunciante já tem um anúncio com o mesmo nome, o produto vem com o aviso Parece repetido, e desmarcado.
+
+18
+00:01:26,032 --> 00:01:29,760
+Só o que estiver marcado vai para o site. Para tirar um produto, é só desmarcar.
+
+19
+00:01:30,080 --> 00:01:34,896
+Quer continuar outra hora? Clique em Terminar depois. A importação fica guardada por trinta dias.
+
+20
+00:01:35,216 --> 00:01:37,376
+Tudo conferido, clique em Publicar anúncios.
+
+21
+00:01:37,696 --> 00:01:43,328
+Pronto! Os anúncios já estão no site. O que não foi publicado fica guardado. Para abrir, clique em Ver os que ficaram.
+
+22
+00:01:43,648 --> 00:01:49,488
+Clique em Ir para os anúncios. Eles entram na lista como qualquer outro: dá para editar, marcar como vendido ou excluir.
+
+23
+00:01:49,808 --> 00:01:53,968
+No site, cada produto aparece na página de Classificados, com a foto, o preço e a cidade.
+
+24
+00:01:54,288 --> 00:01:59,088
+Pronto! Com um catálogo e poucos cliques, os Classificados do seu portal ficam cheios de anúncios.
