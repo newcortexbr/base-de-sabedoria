@@ -1,5 +1,5 @@
 {
- "total": 1,
+ "total": 2,
  "pdfs": [
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/integracao-mercado-pago-como-conectar.pdf",
@@ -31,6 +31,37 @@
     "acompanhar-faturas-e-pagamentos",
     "conectar-asaas-e-entender-cobranca",
     "copiar-link-de-pagamento"
+   ]
+  },
+  {
+   "caminho": "pdfs/portal-da-cidade/admin/editorial/fotos-de-eventos-criar-album-novo-passo-a-passo.pdf",
+   "titulo": "Fotos de Eventos: Criar Álbum (Novo Passo a Passo)",
+   "produto": "portal-da-cidade",
+   "publico": "admin",
+   "modulo": "editorial",
+   "video_id": "G16AdaPIUhI",
+   "video": "https://youtu.be/G16AdaPIUhI",
+   "paginas": 10,
+   "passos": 25,
+   "telas": 46,
+   "portal_commit": "9600695ce",
+   "capturado_em": "2026-12-30",
+   "resumo": "Ensina o dono do portal a criar um álbum em Fotos de Eventos › Álbuns › Novo álbum, no cadastro novo de cinco etapas (Evento, Dados, Patrocínio, Fotos e Revisar), com até 300 fotos, vídeo por link, capa, marca d'água, publicação e divulgação por link e QR Code.",
+   "cobre": [
+    "escolher o evento do portal ou outro evento",
+    "dados, fotógrafo opcional e crédito",
+    "patrocinadores",
+    "enviar até 300 fotos",
+    "vídeo por link",
+    "capa",
+    "rascunho automático",
+    "marca d'água",
+    "publicar",
+    "link, QR Code e cartaz",
+    "lista de álbuns"
+   ],
+   "artigos": [
+    "galeria-evento-legenda-ordem-remover"
    ]
   }
  ]
