@@ -1,6 +1,35 @@
 {
- "total": 2,
+ "total": 3,
  "pdfs": [
+  {
+   "caminho": "pdfs/portal-da-cidade/admin/comercial/classificados-importar-anuncios-com-ia.pdf",
+   "titulo": "Classificados: Importar Anúncios com IA",
+   "produto": "portal-da-cidade",
+   "publico": "admin",
+   "modulo": "comercial",
+   "video_id": "m0AN2rfn_3Q",
+   "video": "https://youtu.be/m0AN2rfn_3Q",
+   "paginas": 9,
+   "passos": 22,
+   "telas": 33,
+   "portal_commit": "495a2bdb0",
+   "capturado_em": "2026-12-30",
+   "resumo": "Ensina o dono do portal a usar o Importar com IA em Classificados › Listar Anúncios: escolher o anunciante, enviar fotos, prints ou PDF (ou o site da empresa), conferir foto, preço, categoria e avisos de cada produto e publicar os marcados de uma vez.",
+   "cobre": [
+    "conectar a conta do ChatGPT",
+    "escolher o anunciante",
+    "enviar fotos, prints ou PDF",
+    "a opção Site da empresa",
+    "conferir foto, descrição, preço e categoria",
+    "avisos Confira o preço, Falta a foto e Parece repetido",
+    "Terminar depois",
+    "publicar e ver no site"
+   ],
+   "artigos": [
+    "admin-anunciantes-de-classificados",
+    "gerenciar-classificados"
+   ]
+  },
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/integracao-mercado-pago-como-conectar.pdf",
    "titulo": "Integração Mercado Pago: Como Conectar",
