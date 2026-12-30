@@ -1,0 +1,123 @@
+1
+00:00:00,100 --> 00:00:05,550
+Com o Mercado Pago conectado, o seu portal cobra os clientes sozinho e confirma o pagamento sem você fazer nada.
+
+2
+00:00:05,950 --> 00:00:08,740
+No menu lateral, abra Configurações e clique em Cobrança.
+
+3
+00:00:09,140 --> 00:00:13,680
+Em Escolha seu provedor, clique em Mercado Pago. Com ele, o seu cliente paga por Pix ou cartão.
+
+4
+00:00:14,080 --> 00:00:20,840
+Atenção a este aviso: você precisa ter uma chave Pix cadastrada nessa mesma conta do Mercado Pago. Sem ela, o Pix não aparece para o cliente.
+
+5
+00:00:21,240 --> 00:00:25,130
+Ainda não tem a chave? Abra o aplicativo do Mercado Pago no celular e toque em Pix.
+
+6
+00:00:25,530 --> 00:00:27,360
+No alto da tela, toque no ícone de chave.
+
+7
+00:00:27,760 --> 00:00:30,480
+Aqui ficam as suas chaves. Toque em Cadastrar outra chave.
+
+8
+00:00:30,880 --> 00:00:34,920
+Escolha celular, CPF, e-mail ou chave aleatória, e siga as instruções do aplicativo.
+
+9
+00:00:35,330 --> 00:00:41,180
+Com a chave pronta, volte ao painel do portal. A conexão acontece no site do Mercado Pago, e o portal nunca vê a sua senha.
+
+10
+00:00:41,580 --> 00:00:43,450
+Clique em Conectar com o Mercado Pago.
+
+11
+00:00:43,850 --> 00:00:48,430
+Abre uma janela do próprio Mercado Pago. Entre na sua conta e, se ele pedir, confirme que é você.
+
+12
+00:00:48,830 --> 00:00:54,280
+O botão Autorizar leva alguns segundos para liberar. Espere nessa janela, porque sair dela recomeça a contagem.
+
+13
+00:00:54,680 --> 00:00:56,940
+Quando o botão ficar azul, clique em Autorizar.
+
+14
+00:00:57,340 --> 00:01:01,850
+Pronto, conexão autorizada! A janela fecha sozinha, e o portal avisa: Conectado com sucesso.
+
+15
+00:01:02,250 --> 00:01:04,860
+Agora a tela mostra a conta que vai receber o dinheiro.
+
+16
+00:01:05,260 --> 00:01:09,430
+Em Cobrar pelo Mercado Pago, você liga e desliga a cobrança automática quando quiser.
+
+17
+00:01:09,830 --> 00:01:12,740
+Para conferir se está tudo certo, clique em Testar conexão.
+
+18
+00:01:13,140 --> 00:01:18,930
+Se você já cobrava por outro provedor, o portal pergunta antes de trocar. O que já foi cobrado continua valendo por lá.
+
+19
+00:01:19,330 --> 00:01:23,730
+Com a conta ligada, é hora de cobrar. No menu, abra Meus Clientes e clique no nome do cliente.
+
+20
+00:01:24,130 --> 00:01:28,360
+Confira se ele tem CPF ou CNPJ e e-mail no cadastro. Sem esses dados, a cobrança não sai.
+
+21
+00:01:28,760 --> 00:01:30,420
+Clique em Registrar contratação.
+
+22
+00:01:30,820 --> 00:01:32,730
+Escolha a Seção e o Plano que você vendeu.
+
+23
+00:01:33,130 --> 00:01:35,540
+O preço já vem do plano. Mude só se você deu desconto.
+
+24
+00:01:35,940 --> 00:01:38,140
+Clique em Registrar, e a cobrança sai na hora.
+
+25
+00:01:38,540 --> 00:01:43,360
+O cliente recebe a fatura por e-mail. O botão Pagar agora abre a página de pagamento do Mercado Pago.
+
+26
+00:01:43,760 --> 00:01:48,780
+Para acompanhar, abra Financeiro no menu. A fatura aparece com a mensagem Cobrança enviada ao cliente.
+
+27
+00:01:49,180 --> 00:01:52,230
+Quer mandar o link de novo? Clique em Copiar link de pagamento.
+
+28
+00:01:52,630 --> 00:01:56,180
+Ou clique em Cobrar, que abre o WhatsApp do cliente com a mensagem pronta.
+
+29
+00:01:56,580 --> 00:02:01,920
+Quando o cliente paga, a fatura vai sozinha para a aba Pagas. O dinheiro cai direto na sua conta do Mercado Pago.
+
+30
+00:02:02,320 --> 00:02:07,630
+Se um dia aparecer Precisa reconectar, clique em Conectar de novo. Até lá, as cobranças novas ficam paradas.
+
+31
+00:02:08,030 --> 00:02:12,260
+Pronto! Agora o seu portal cobra e confirma os pagamentos sozinho, e você só acompanha.

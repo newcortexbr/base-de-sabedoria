@@ -8,7 +8,7 @@
    "com_link": 196,
    "publicadas": 119,
    "com_legenda": 196,
-   "com_artigo": 186,
+   "com_artigo": 185,
    "ids_distintos": 183
   },
   "por_aba": {
@@ -18,7 +18,7 @@
     "com_link": 78,
     "publicadas": 78,
     "com_legenda": 78,
-    "com_artigo": 77
+    "com_artigo": 76
    },
    "area-empresa-parceiro-portal": {
     "linhas": 29,
@@ -108,7 +108,7 @@
     "com_link": 103,
     "publicadas": 103,
     "com_legenda": 103,
-    "com_artigo": 102
+    "com_artigo": 101
    },
    "dados-pj": {
     "linhas": 5,
@@ -2187,17 +2187,13 @@
    "youtube_id": "rNT1wl3SGzs",
    "link_drive_ou_pagina": null,
    "produto": "portal-da-cidade",
-   "observacao": null,
+   "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261230",
    "legenda_fonte": "manual",
    "conteudo": "videos/conteudo/rNT1wl3SGzs.md",
-   "artigos": [
-    "acompanhar-faturas-e-pagamentos",
-    "conectar-asaas-e-entender-cobranca",
-    "copiar-link-de-pagamento"
-   ]
+   "artigos": []
   },
   {
    "aba": "painel-admin",
@@ -9213,11 +9209,7 @@
    "upload_date": "20261230",
    "legenda_fonte": "manual",
    "conteudo": "videos/conteudo/rNT1wl3SGzs.md",
-   "artigos": [
-    "acompanhar-faturas-e-pagamentos",
-    "conectar-asaas-e-entender-cobranca",
-    "copiar-link-de-pagamento"
-   ],
+   "artigos": [],
    "linhas": [
     {
      "aba": "painel-admin",

@@ -7753,48 +7753,6 @@
       ]
     },
     {
-      "id": "rNT1wl3SGzs",
-      "titulo": "Integração Mercado Pago: Como Conectar",
-      "resumo": "Ensina o dono do portal a conectar a conta do Mercado Pago em Configurações › Cobrança, pelo botão Conectar com o Mercado Pago, e a cobrar os clientes a partir daí. Mostra como registrar uma contratação em Meus Clientes, o e-mail com o botão Pagar agora, o link de pagamento no Financeiro e a confirmação automática. O cliente paga por Pix ou cartão.",
-      "perguntas": [
-        "como conectar o Mercado Pago no portal",
-        "como cobrar meus clientes pelo Mercado Pago",
-        "o portal vê a minha senha do Mercado Pago",
-        "por que o Pix não aparece para o cliente no Mercado Pago",
-        "como gerar uma cobrança para um cliente",
-        "como mandar o link de pagamento para o cliente",
-        "onde vejo se o cliente pagou",
-        "como desligar a cobrança automática",
-        "dá para trocar o Asaas pelo Mercado Pago",
-        "o que acontece com as cobranças antigas quando troco de provedor",
-        "o que é Precisa reconectar",
-        "por que a cobrança não foi enviada ao cliente"
-      ],
-      "cobre": [
-        "cadastrar a chave Pix antes de conectar",
-        "conectar a conta pelo botão",
-        "conferir a conta conectada e testar a conexão",
-        "ligar e desligar a cobrança automática",
-        "trocar de provedor",
-        "registrar a contratação de um cliente",
-        "e-mail da fatura com o botão Pagar agora",
-        "copiar o link de pagamento e cobrar pelo WhatsApp",
-        "ver a fatura paga",
-        "reconectar a conta"
-      ],
-      "telas": [
-        "Configurações › Cobrança",
-        "Comercial › Meus Clientes › cliente › Contratações",
-        "Comercial › Financeiro"
-      ],
-      "nao_cobre": [
-        "conectar o Asaas",
-        "receber só por chave Pix, sem provedor",
-        "criar conta ou chave Pix no Mercado Pago",
-        "criar planos e preços"
-      ]
-    },
-    {
       "id": "G16AdaPIUhI",
       "titulo": "Fotos de Eventos: Criar Álbum (Novo Passo a Passo)",
       "resumo": "Ensina o dono do portal a criar um álbum em Fotos de Eventos › Álbuns › Novo álbum, no cadastro novo de cinco etapas (Evento, Dados, Patrocínio, Fotos e Revisar), com até 300 fotos, vídeo por link, capa, marca d'água, publicação e divulgação por link e QR Code.",
@@ -7952,6 +7910,50 @@
         "farmácias de plantão",
         "conferir o resultado da busca de linhas de ônibus",
         "preencher os horários de uma linha à mão"
+      ]
+    },
+    {
+      "id": "koybMuBByrY",
+      "titulo": "Integração Mercado Pago: Como Conectar",
+      "resumo": "Ensina o dono do portal a conectar a conta do Mercado Pago em Configurações › Cobrança, pelo botão Conectar com o Mercado Pago, e a cobrar os clientes a partir daí. Mostra como registrar uma contratação em Meus Clientes, o e-mail com o botão Pagar agora, o link de pagamento no Financeiro e a confirmação automática. O cliente paga por Pix ou cartão.",
+      "perguntas": [
+        "como conectar o Mercado Pago no portal",
+        "como cobrar meus clientes pelo Mercado Pago",
+        "o portal vê a minha senha do Mercado Pago",
+        "por que o Pix não aparece para o cliente no Mercado Pago",
+        "como criar uma chave Pix no Mercado Pago",
+        "o botão Autorizar do Mercado Pago está cinza e não clica",
+        "como gerar uma cobrança para um cliente",
+        "como mandar o link de pagamento para o cliente",
+        "onde vejo se o cliente pagou",
+        "como desligar a cobrança automática",
+        "dá para trocar o Asaas pelo Mercado Pago",
+        "o que acontece com as cobranças antigas quando troco de provedor",
+        "o que é Precisa reconectar",
+        "por que a cobrança não foi enviada ao cliente"
+      ],
+      "cobre": [
+        "cadastrar a chave Pix no aplicativo do Mercado Pago",
+        "conectar a conta pelo botão e autorizar na janela do Mercado Pago",
+        "conferir a conta conectada e testar a conexão",
+        "ligar e desligar a cobrança automática",
+        "trocar de provedor",
+        "registrar a contratação de um cliente",
+        "e-mail da fatura com o botão Pagar agora",
+        "copiar o link de pagamento e cobrar pelo WhatsApp",
+        "ver a fatura paga",
+        "reconectar a conta"
+      ],
+      "telas": [
+        "Configurações › Cobrança",
+        "Comercial › Meus Clientes › cliente › Contratações",
+        "Comercial › Financeiro"
+      ],
+      "nao_cobre": [
+        "conectar o Asaas",
+        "receber só por chave Pix, sem provedor",
+        "criar conta no Mercado Pago",
+        "criar planos e preços"
       ]
     }
   ]
