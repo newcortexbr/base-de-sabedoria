@@ -1,0 +1,107 @@
+1
+00:00:00,080 --> 00:00:06,960
+O Importar com IA preenche a agenda do ano inteiro de uma vez. Você manda o calendário de eventos, e a inteligência artificial separa cada um.
+
+2
+00:00:07,280 --> 00:00:14,528
+Antes de começar, é importante conectar a sua conta do ChatGPT. Em Configurações Gerais, clique em Entrar com o ChatGPT. E pode ser a conta gratuita.
+
+3
+00:00:14,848 --> 00:00:18,040
+No menu lateral, abra Guia Turístico, Eventos, e clique em Eventos.
+
+4
+00:00:18,360 --> 00:00:20,376
+No topo da página, clique em Importar com IA.
+
+5
+00:00:20,696 --> 00:00:25,616
+De quem é este calendário? Escolha o organizador, e ele aparece em todos os eventos. Não é obrigatório.
+
+6
+00:00:25,936 --> 00:00:29,744
+Em Arquivo ou foto, você manda PDF, planilha, Word, print ou foto do calendário.
+
+7
+00:00:30,064 --> 00:00:36,160
+Em Página do site, você cola o endereço onde está a programação. Se o site não deixar ler, o portal avisa, e você manda o arquivo.
+
+8
+00:00:36,480 --> 00:00:40,768
+Vamos pelo arquivo. Clique em Escolher arquivos e pegue o calendário no seu computador.
+
+9
+00:00:41,088 --> 00:00:43,024
+Com o arquivo pronto, clique em Ler com IA.
+
+10
+00:00:43,344 --> 00:00:47,576
+A IA procura as datas no material. Pode sair desta tela: a leitura continua e fica salva.
+
+11
+00:00:47,896 --> 00:00:51,424
+Quando terminar, aparece quantos eventos ela achou. Clique em Conferir.
+
+12
+00:00:51,744 --> 00:00:55,776
+O ano num olhar mostra quantos eventos há em cada mês. Clique num mês para ver só ele.
+
+13
+00:00:56,096 --> 00:01:01,280
+Embaixo, cada evento vem com dia, título, horário, local, cidade e WhatsApp. Tudo pode ser mudado aqui mesmo.
+
+14
+00:01:01,600 --> 00:01:07,328
+Quando o calendário não traz a descrição, a IA escreve uma e avisa: escrita pela IA, pode mudar. Leia antes de publicar.
+
+15
+00:01:07,648 --> 00:01:12,176
+Em Endereço, preço e link, você completa o valor da entrada e o link de ingresso ou inscrição.
+
+16
+00:01:12,496 --> 00:01:15,816
+Para colocar uma foto no evento, clique em Pôr foto e escolha a imagem.
+
+17
+00:01:16,136 --> 00:01:21,248
+Evento que se repete vira um evento por data. Aqui, a feira de fevereiro, março e abril entrou três vezes.
+
+18
+00:01:21,568 --> 00:01:26,368
+Se o evento já está na agenda, ele não será publicado de novo. Se for outro, clique em É outro evento.
+
+19
+00:01:26,688 --> 00:01:31,880
+Evento sem dia marcado fica no fim da lista, em Sem dia definido. Quando souber a data, preencha o campo Dia.
+
+20
+00:01:32,200 --> 00:01:36,944
+Se a data vier com o aviso Confira a data, olhe no calendário. Estando certa, clique em Está certa.
+
+21
+00:01:37,264 --> 00:01:41,424
+Só o que estiver marcado vai para o site. No painel do portal não há limite de eventos.
+
+22
+00:01:41,744 --> 00:01:46,560
+Quer continuar outra hora? Clique em Terminar depois. A importação fica guardada por trinta dias.
+
+23
+00:01:46,880 --> 00:01:48,968
+Tudo conferido, clique em Publicar eventos.
+
+24
+00:01:49,288 --> 00:01:52,728
+Pronto! Os eventos já estão no site, e cada um sai sozinho depois da data.
+
+25
+00:01:53,048 --> 00:01:57,952
+Clique em Ir para a agenda. Os eventos entram na lista como qualquer outro, e você pode editar cada um.
+
+26
+00:01:58,272 --> 00:02:02,552
+No site, a página de eventos mostra a programação completa, com o dia, o horário e o local.
+
+27
+00:02:02,872 --> 00:02:07,008
+Pronto! Com um único arquivo, a agenda do seu portal fica completa para o ano inteiro.
