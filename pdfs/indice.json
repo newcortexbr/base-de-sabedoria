@@ -1,5 +1,5 @@
 {
- "total": 6,
+ "total": 7,
  "pdfs": [
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/classificados-importar-anuncios-com-ia.pdf",
@@ -153,6 +153,37 @@
    "artigos": [
     "admin-utilidade-linhas-de-onibus",
     "admin-utilidade-telefones-uteis"
+   ]
+  },
+  {
+   "caminho": "pdfs/portal-da-cidade/cliente/agenda-de-eventos/para-empresas-importar-o-calendario-de-eventos-com-ia.pdf",
+   "titulo": "Para Empresas: Importar o Calendário de Eventos com IA",
+   "produto": "portal-da-cidade",
+   "publico": "cliente",
+   "modulo": "agenda-de-eventos",
+   "video_id": "Z68Q-84EnWo",
+   "video": "https://youtu.be/Z68Q-84EnWo",
+   "paginas": 10,
+   "passos": 26,
+   "telas": 36,
+   "portal_commit": "8fce2e6ec",
+   "capturado_em": "2026-12-30",
+   "resumo": "Ensina o cliente com pacote de eventos pago a usar o Importar com IA na Agenda de Eventos da Área do Cliente: enviar o calendário (arquivo, foto ou página do site), conferir datas, locais, repetidos e foto, ajustar ao limite do pacote e publicar de uma vez. Quando o portal modera, os eventos aguardam aprovação. A função pode não estar liberada em todos os portais.",
+   "cobre": [
+    "onde fica o Importar com IA na Área do Cliente",
+    "a exigência de pacote de eventos pago",
+    "enviar arquivo ou foto",
+    "a opção Página do site",
+    "O ano num olhar",
+    "conferir data, local, cidade e descrição",
+    "pôr foto",
+    "eventos repetidos, sem data e já na agenda",
+    "limite do pacote",
+    "Terminar depois",
+    "publicar e aguardar a aprovação"
+   ],
+   "artigos": [
+    "cliente-divulgar-evento"
    ]
   },
   {

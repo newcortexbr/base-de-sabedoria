@@ -1,0 +1,111 @@
+1
+00:00:00,100 --> 00:00:07,180
+O Importar com IA cadastra vários eventos de uma vez na agenda da cidade. Você manda o seu calendário, e a inteligência artificial separa cada um.
+
+2
+00:00:07,580 --> 00:00:10,750
+Entre na sua Área do Cliente. No menu, clique em Agenda de Eventos.
+
+3
+00:00:11,150 --> 00:00:13,280
+No topo da página, clique em Importar com IA.
+
+4
+00:00:13,680 --> 00:00:20,300
+Ele faz parte dos pacotes de eventos. Se você ainda não tem um, clique em Ver pacotes. A IA é liberada quando o pagamento for confirmado.
+
+5
+00:00:20,700 --> 00:00:25,930
+Com o pacote pago, é só enviar. Em Arquivo ou foto, você manda PDF, planilha, Word, print ou foto do calendário.
+
+6
+00:00:26,330 --> 00:00:32,440
+Em Página do site, você cola o endereço onde está a programação. Se o site não deixar ler, o portal avisa, e você manda o arquivo.
+
+7
+00:00:32,840 --> 00:00:37,130
+Vamos pelo arquivo. Clique em Escolher arquivos e pegue o calendário no seu computador.
+
+8
+00:00:37,530 --> 00:00:39,540
+Com o arquivo pronto, clique em Ler com IA.
+
+9
+00:00:39,940 --> 00:00:44,150
+A IA procura as datas no material. Pode sair desta tela: a leitura continua e fica salva.
+
+10
+00:00:44,550 --> 00:00:48,060
+Quando terminar, aparece quantos eventos ela achou. Clique em Conferir.
+
+11
+00:00:48,460 --> 00:00:52,490
+O ano num olhar mostra quantos eventos há em cada mês. Clique num mês para ver só ele.
+
+12
+00:00:52,890 --> 00:00:58,150
+Embaixo, cada evento vem com dia, título, horário, local, cidade e WhatsApp. Tudo pode ser mudado aqui mesmo.
+
+13
+00:00:58,550 --> 00:01:04,270
+Quando o calendário não traz a descrição, a IA escreve uma e avisa: escrita pela IA, pode mudar. Leia antes de publicar.
+
+14
+00:01:04,670 --> 00:01:09,120
+Em Endereço, preço e link, você completa o valor da entrada e o link de ingresso ou inscrição.
+
+15
+00:01:09,520 --> 00:01:12,940
+Para colocar uma foto no evento, clique em Pôr foto e escolha a imagem.
+
+16
+00:01:13,340 --> 00:01:18,450
+Evento que se repete vira um evento por data. Aqui, a feira de fevereiro, março e abril entrou três vezes.
+
+17
+00:01:18,850 --> 00:01:23,640
+Se o evento já está na agenda, ele não será publicado de novo. Se for outro, clique em É outro evento.
+
+18
+00:01:24,040 --> 00:01:29,270
+Evento sem dia marcado fica no fim da lista, em Sem dia definido. Quando souber a data, preencha o campo Dia.
+
+19
+00:01:29,670 --> 00:01:34,420
+Se a data vier com o aviso Confira a data, olhe no calendário. Estando certa, clique em Está certa.
+
+20
+00:01:34,820 --> 00:01:39,820
+Cada evento publicado usa um lugar do seu pacote. Por isso, o portal já marca só os que cabem: aqui, cinco.
+
+21
+00:01:40,220 --> 00:01:46,260
+Quer trocar? Desmarque um e marque outro. Se passar do limite do pacote, o portal avisa, e em Ver pacotes você contrata outro.
+
+22
+00:01:46,660 --> 00:01:51,380
+Quer continuar outra hora? Clique em Terminar depois. A importação fica guardada por trinta dias.
+
+23
+00:01:51,780 --> 00:01:53,880
+Tudo conferido, clique em Publicar eventos.
+
+24
+00:01:54,280 --> 00:01:59,680
+Pronto! Se o seu portal confere os eventos antes, eles aguardam a aprovação. Se não, já entram na agenda na hora.
+
+25
+00:02:00,080 --> 00:02:04,190
+Os que não foram publicados ficam guardados. Para abrir, clique em Ver os que ficaram.
+
+26
+00:02:04,590 --> 00:02:09,210
+Clique em Ir para a agenda. Na lista, você acompanha a situação de cada evento: aqui, Em análise.
+
+27
+00:02:09,610 --> 00:02:15,260
+Aprovado, o evento aparece na página de eventos do portal, com o dia, o horário e o local, e sai sozinho depois da data.
+
+28
+00:02:15,660 --> 00:02:19,100
+Pronto! Com um único arquivo, os seus eventos entram na agenda da cidade.

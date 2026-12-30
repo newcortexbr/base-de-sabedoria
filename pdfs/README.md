@@ -1,7 +1,7 @@
 <!-- gerado por scripts/pdfs.mjs: não editar à mão -->
 # passo a passo em PDF
 
-6 PDFs, um por vídeo tutorial, com as telas tiradas do próprio vídeo. Para busca por programa, use `indice.json` desta pasta.
+7 PDFs, um por vídeo tutorial, com as telas tiradas do próprio vídeo. Para busca por programa, use `indice.json` desta pasta.
 
 ## portal-da-cidade › admin › comercial
 
@@ -16,6 +16,10 @@
 ## portal-da-cidade › admin › portal
 
 - [Informações Úteis: Agora com Serviços Úteis](portal-da-cidade/admin/portal/informacoes-uteis-agora-com-servicos-uteis.pdf): 23 passos, 10 páginas · [vídeo](https://youtu.be/oGNdEpQ-Xwc) · artigos `admin-utilidade-linhas-de-onibus`, `admin-utilidade-telefones-uteis`
+
+## portal-da-cidade › cliente › agenda-de-eventos
+
+- [Para Empresas: Importar o Calendário de Eventos com IA](portal-da-cidade/cliente/agenda-de-eventos/para-empresas-importar-o-calendario-de-eventos-com-ia.pdf): 26 passos, 10 páginas · [vídeo](https://youtu.be/Z68Q-84EnWo) · artigos `cliente-divulgar-evento`
 
 ## portal-da-cidade › cliente › classificados
 
