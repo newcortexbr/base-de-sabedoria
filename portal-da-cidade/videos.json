@@ -8012,6 +8012,48 @@
         "a tela Desempenho",
         "como o dono do portal cadastra o fotógrafo"
       ]
+    },
+    {
+      "id": "Tum7AD7U-xk",
+      "titulo": "Fotos de Eventos: Todas as Telas e o Cadastro do Fotógrafo",
+      "resumo": "Passa pelas cinco telas do menu Fotos de Eventos no painel: lista de álbuns (publicar, aprovar, reprovar, editar, divulgar, excluir), criação em cinco etapas com o cadastro do fotógrafo dentro do álbum, tela Fotógrafos, pedidos de remoção, indicadores e marca d'água.",
+      "perguntas": [
+        "como cadastro um fotógrafo",
+        "cadastrar fotógrafo dentro do álbum",
+        "o que é Publica direto",
+        "como aprovo o álbum do fotógrafo",
+        "como reprovo um álbum",
+        "como tiro um álbum do ar",
+        "como redefino a senha do fotógrafo",
+        "qual a diferença entre desativar e revogar o fotógrafo",
+        "o que faço com um pedido de remoção de foto",
+        "onde vejo quantas fotos foram baixadas",
+        "como mudo a marca d'água das fotos",
+        "o fotógrafo pode desligar a marca d'água",
+        "como excluo um álbum"
+      ],
+      "cobre": [
+        "as cinco telas de Fotos de Eventos",
+        "busca, filtros e ações da lista de álbuns",
+        "aprovar e reprovar álbum de fotógrafo",
+        "criar álbum em cinco etapas (resumo)",
+        "cadastrar o fotógrafo dentro do álbum e na tela Fotógrafos",
+        "Publica direto, redefinir senha, desativar e revogar",
+        "pedidos de remoção",
+        "indicadores",
+        "marca d'água"
+      ],
+      "telas": [
+        "Fotos de Eventos › Álbuns",
+        "Fotos de Eventos › Fotógrafos",
+        "Fotos de Eventos › Pedidos de remoção",
+        "Fotos de Eventos › Indicadores",
+        "Fotos de Eventos › Marca d'água"
+      ],
+      "nao_cobre": [
+        "o passo a passo detalhado de cada etapa do álbum",
+        "a área do fotógrafo por dentro"
+      ]
     }
   ]
 }

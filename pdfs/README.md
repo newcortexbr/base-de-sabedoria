@@ -1,7 +1,7 @@
 <!-- gerado por scripts/pdfs.mjs: não editar à mão -->
 # passo a passo em PDF
 
-8 PDFs, um por vídeo tutorial, com as telas tiradas do próprio vídeo. Para busca por programa, use `indice.json` desta pasta.
+9 PDFs, um por vídeo tutorial, com as telas tiradas do próprio vídeo. Para busca por programa, use `indice.json` desta pasta.
 
 ## portal-da-cidade › admin › comercial
 
@@ -12,6 +12,7 @@
 
 - [Eventos: Importar o Calendário com IA](portal-da-cidade/admin/editorial/eventos-importar-o-calendario-com-ia.pdf): 25 passos, 10 páginas · [vídeo](https://youtu.be/qLwKsb5Yp9c) · artigos `admin-eventos-organizadores`, `eventos-programacao`, `editorial-eventos`
 - [Fotos de Eventos: Criar Álbum (Novo Passo a Passo)](portal-da-cidade/admin/editorial/fotos-de-eventos-criar-album-novo-passo-a-passo.pdf): 25 passos, 10 páginas · [vídeo](https://youtu.be/G16AdaPIUhI) · artigos `galeria-evento-legenda-ordem-remover`
+- [Fotos de Eventos: Todas as Telas e o Cadastro do Fotógrafo](portal-da-cidade/admin/editorial/fotos-de-eventos-todas-as-telas-e-o-cadastro-do-fotografo.pdf): 29 passos, 12 páginas · [vídeo](https://youtu.be/Tum7AD7U-xk)
 
 ## portal-da-cidade › admin › portal
 

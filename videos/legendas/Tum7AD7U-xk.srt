@@ -1,0 +1,123 @@
+1
+00:00:00,100 --> 00:00:05,670
+Em Fotos de Eventos ficam os álbuns do seu portal. Neste vídeo, você vê todas as telas e o cadastro novo do fotógrafo.
+
+2
+00:00:06,070 --> 00:00:12,070
+No menu lateral, abra Fotos de Eventos. São cinco telas: Álbuns, Fotógrafos, Pedidos de remoção, Indicadores e Marca d'água.
+
+3
+00:00:12,470 --> 00:00:19,050
+Em Álbuns, estão todos os álbuns do portal, os seus e os dos fotógrafos. No topo, você vê quantos estão no ar e quantos aguardam revisão.
+
+4
+00:00:19,450 --> 00:00:23,240
+Para achar um álbum, busque pelo título, local ou fotógrafo, ou use os filtros.
+
+5
+00:00:23,640 --> 00:00:28,150
+Em cada linha, a chave publica ou tira do ar, o olho abre o álbum no site e o lápis abre a edição.
+
+6
+00:00:28,550 --> 00:00:34,170
+Quando o fotógrafo envia um álbum, ele aparece como Aguardando revisão. Clique em Aprovar, e o álbum vai para o site.
+
+7
+00:00:34,570 --> 00:00:40,810
+Se faltar algo, clique em Reprovar e explique o motivo. O álbum volta para o fotógrafo corrigir, e ele recebe o texto por e-mail.
+
+8
+00:00:41,210 --> 00:00:46,600
+Nos três pontinhos, você pega o Link e QR Code para divulgar, ou exclui o álbum. Excluir apaga as fotos, sem volta.
+
+9
+00:00:47,000 --> 00:00:51,540
+Para criar, clique em Novo álbum. São cinco etapas: Evento, Dados, Patrocínio, Fotos e Revisar.
+
+10
+00:00:51,940 --> 00:00:58,170
+Em Evento, escolha um evento do portal, e os dados se preenchem sozinhos. Se não estiver lá, use Outro evento. Clique em Avançar.
+
+11
+00:00:58,570 --> 00:01:04,180
+O fotógrafo agora é cadastrado sem sair do álbum. Em Dados, abra o campo Fotógrafo e clique em Cadastrar fotógrafo.
+
+12
+00:01:04,580 --> 00:01:08,750
+Preencha o nome profissional e o e-mail de login. Para a senha inicial, clique em Gerar.
+
+13
+00:01:09,150 --> 00:01:15,120
+Com Publica direto desmarcado, os álbuns dele passam por você antes de ir ao site. Marque só se quiser dispensar a revisão.
+
+14
+00:01:15,520 --> 00:01:20,630
+Clique em Cadastrar. Os dados de acesso vão para o e-mail dele. Anote a senha, porque ela aparece só agora.
+
+15
+00:01:21,030 --> 00:01:25,690
+Clique em Usar neste álbum. O fotógrafo já entra no álbum, e o nome dele vai no crédito das fotos.
+
+16
+00:01:26,090 --> 00:01:31,260
+Em Patrocínio, coloque quem apoiou o evento. Em Fotos, envie até trezentas fotos, vídeos por link e a capa.
+
+17
+00:01:31,660 --> 00:01:36,530
+Em Revisar, confira o resumo e clique em Publicar álbum. Para terminar depois, use Salvar rascunho.
+
+18
+00:01:36,930 --> 00:01:41,970
+Para mudar um álbum pronto, clique no lápis. A edição tem as abas Fotos, Vídeos, Capa, Dados e Patrocínio.
+
+19
+00:01:42,370 --> 00:01:47,540
+Na tela Fotógrafos, você vê quem fotografa para o portal, quantos álbuns cada um tem e a situação do acesso.
+
+20
+00:01:47,940 --> 00:01:52,850
+O botão Novo fotógrafo abre o mesmo cadastro: nome, e-mail, uma senha inicial e a opção Publica direto.
+
+21
+00:01:53,250 --> 00:01:57,930
+Na lista, você liga ou desliga a opção Publica direto quando quiser. Ao lado, o lápis edita o nome.
+
+22
+00:01:58,330 --> 00:02:04,090
+Os outros botões redefinem a senha, desativam o acesso por um tempo ou revogam de vez. Os álbuns dele continuam no site.
+
+23
+00:02:04,490 --> 00:02:10,800
+Em Pedidos de remoção, chegam os pedidos de quem não quer aparecer numa foto. Em geral, ela sai do ar na hora, antes da sua análise.
+
+24
+00:02:11,200 --> 00:02:14,470
+Clique no pedido para ver a foto, o motivo e o contato de quem pediu.
+
+25
+00:02:14,870 --> 00:02:19,690
+Depois, você decide. Excluir de vez apaga a foto, sem volta. Recolocar no ar devolve a foto ao álbum.
+
+26
+00:02:20,090 --> 00:02:24,950
+Em Indicadores, veja quanto as fotos são vistas e baixadas. Escolha o período, o álbum e o fotógrafo.
+
+27
+00:02:25,350 --> 00:02:32,010
+Os cartões mostram Visualizações, Ações de download, Fotos baixadas e Downloads em lote. Embaixo, os números por álbum e por fotógrafo.
+
+28
+00:02:32,410 --> 00:02:38,400
+Em Marca d'água, escolha o conteúdo: logo do portal, nome do fotógrafo, ou os dois. Depois, a posição, o tamanho e a opacidade.
+
+29
+00:02:38,800 --> 00:02:44,860
+Aqui você também decide se os fotógrafos podem desligar a marca. Sem essa autorização, as fotos deles sempre saem marcadas.
+
+30
+00:02:45,260 --> 00:02:51,310
+A Prévia ao vivo mostra o resultado. Clique em Salvar configuração, e as fotos já publicadas são refeitas em poucos minutos.
+
+31
+00:02:51,710 --> 00:02:56,400
+Pronto! Agora você conhece todas as telas de Fotos de Eventos e já sabe cadastrar o seu fotógrafo.

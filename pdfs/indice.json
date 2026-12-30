@@ -1,5 +1,5 @@
 {
- "total": 8,
+ "total": 9,
  "pdfs": [
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/classificados-importar-anuncios-com-ia.pdf",
@@ -124,6 +124,33 @@
    "artigos": [
     "galeria-evento-legenda-ordem-remover"
    ]
+  },
+  {
+   "caminho": "pdfs/portal-da-cidade/admin/editorial/fotos-de-eventos-todas-as-telas-e-o-cadastro-do-fotografo.pdf",
+   "titulo": "Fotos de Eventos: Todas as Telas e o Cadastro do Fotógrafo",
+   "produto": "portal-da-cidade",
+   "publico": "admin",
+   "modulo": "editorial",
+   "video_id": "Tum7AD7U-xk",
+   "video": "https://youtu.be/Tum7AD7U-xk",
+   "paginas": 12,
+   "passos": 29,
+   "telas": 63,
+   "portal_commit": "8fce2e6ec",
+   "capturado_em": "2026-12-30",
+   "resumo": "Passa pelas cinco telas do menu Fotos de Eventos no painel: lista de álbuns (publicar, aprovar, reprovar, editar, divulgar, excluir), criação em cinco etapas com o cadastro do fotógrafo dentro do álbum, tela Fotógrafos, pedidos de remoção, indicadores e marca d'água.",
+   "cobre": [
+    "as cinco telas de Fotos de Eventos",
+    "busca, filtros e ações da lista de álbuns",
+    "aprovar e reprovar álbum de fotógrafo",
+    "criar álbum em cinco etapas (resumo)",
+    "cadastrar o fotógrafo dentro do álbum e na tela Fotógrafos",
+    "Publica direto, redefinir senha, desativar e revogar",
+    "pedidos de remoção",
+    "indicadores",
+    "marca d'água"
+   ],
+   "artigos": []
   },
   {
    "caminho": "pdfs/portal-da-cidade/admin/portal/informacoes-uteis-agora-com-servicos-uteis.pdf",
