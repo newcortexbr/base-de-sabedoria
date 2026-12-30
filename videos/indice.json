@@ -3,22 +3,22 @@
  "planilha": "https://docs.google.com/spreadsheets/d/1T-8uwGcdqZxnH0W3l86UP6S8v5IeeIX7fwVUuH7f5Uc",
  "totais": {
   "geral": {
-   "linhas": 315,
-   "com_topico": 195,
-   "com_link": 192,
-   "publicadas": 115,
-   "com_legenda": 192,
-   "com_artigo": 182,
-   "ids_distintos": 179
+   "linhas": 316,
+   "com_topico": 196,
+   "com_link": 193,
+   "publicadas": 116,
+   "com_legenda": 193,
+   "com_artigo": 183,
+   "ids_distintos": 180
   },
   "por_aba": {
    "painel-admin": {
-    "linhas": 74,
-    "com_topico": 74,
-    "com_link": 74,
-    "publicadas": 74,
-    "com_legenda": 74,
-    "com_artigo": 73
+    "linhas": 75,
+    "com_topico": 75,
+    "com_link": 75,
+    "publicadas": 75,
+    "com_legenda": 75,
+    "com_artigo": 74
    },
    "area-empresa-parceiro-portal": {
     "linhas": 29,
@@ -103,12 +103,12 @@
   },
   "por_produto": {
    "portal-da-cidade": {
-    "linhas": 103,
-    "com_topico": 99,
-    "com_link": 99,
-    "publicadas": 99,
-    "com_legenda": 99,
-    "com_artigo": 98
+    "linhas": 104,
+    "com_topico": 100,
+    "com_link": 100,
+    "publicadas": 100,
+    "com_legenda": 100,
+    "com_artigo": 99
    },
    "dados-pj": {
     "linhas": 5,
@@ -2170,6 +2170,33 @@
    "conteudo": "videos/conteudo/8v1W-gtTRow.md",
    "artigos": [
     "usuario-doacoes-instituicoes-de-caridade"
+   ]
+  },
+  {
+   "aba": "painel-admin",
+   "gid": 1014831656,
+   "linha": 76,
+   "id_planilha": 70,
+   "topico": "Configurações > Cobrança > Mercado Pago",
+   "status": {
+    "gravacao": "Gravado",
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": "Publicado"
+   },
+   "youtube_id": "2_M7Cwn_vxc",
+   "link_drive_ou_pagina": null,
+   "produto": "portal-da-cidade",
+   "observacao": null,
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261230",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/2_M7Cwn_vxc.md",
+   "artigos": [
+    "acompanhar-faturas-e-pagamentos",
+    "conectar-asaas-e-entender-cobranca",
+    "copiar-link-de-pagamento"
    ]
   },
   {
@@ -9097,6 +9124,28 @@
      "linha": 75,
      "id_planilha": 69,
      "topico": "Projetos Sociais [Animado Página Externa]",
+     "produto": "portal-da-cidade"
+    }
+   ]
+  },
+  {
+   "youtube_id": "2_M7Cwn_vxc",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261230",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/2_M7Cwn_vxc.md",
+   "artigos": [
+    "acompanhar-faturas-e-pagamentos",
+    "conectar-asaas-e-entender-cobranca",
+    "copiar-link-de-pagamento"
+   ],
+   "linhas": [
+    {
+     "aba": "painel-admin",
+     "linha": 76,
+     "id_planilha": 70,
+     "topico": "Configurações > Cobrança > Mercado Pago",
      "produto": "portal-da-cidade"
     }
    ]

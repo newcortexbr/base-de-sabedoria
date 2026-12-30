@@ -7,7 +7,7 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 
 | aba | produto | linhas | com tópico | com link | publicadas | com legenda | com artigo |
 |---|---|---|---|---|---|---|---|
-| painel-admin | portal-da-cidade | 74 | 74 | 74 | 74 | 74 | 73 |
+| painel-admin | portal-da-cidade | 75 | 75 | 75 | 75 | 75 | 74 |
 | area-empresa-parceiro-portal | portal-da-cidade | 29 | 25 | 25 | 25 | 25 | 25 |
 | sistema-dados-pj | dados-pj | 5 | 2 | 2 | 2 | 2 | 2 |
 | extrator-google-maps | extrator-maps | 6 | 3 | 3 | 3 | 3 | 3 |
@@ -23,7 +23,7 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 
 | produto | linhas | com tópico | com link | publicadas | com legenda | com artigo |
 |---|---|---|---|---|---|---|
-| portal-da-cidade | 103 | 99 | 99 | 99 | 99 | 98 |
+| portal-da-cidade | 104 | 100 | 100 | 100 | 100 | 99 |
 | dados-pj | 5 | 2 | 2 | 2 | 2 | 2 |
 | extrator-maps | 6 | 3 | 3 | 3 | 3 | 3 |
 | area-do-cliente | 15 | 13 | 11 | 11 | 11 | 11 |
@@ -31,7 +31,7 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 | vendas | 16 | 0 | 0 | 0 | 0 | 0 |
 | sem-produto | 154 | 77 | 77 | 0 | 77 | 68 |
 
-total: 315 linhas, 195 com tópico, 192 com link (179 ids distintos), 115 publicadas, 192 com legenda, 182 com artigo.
+total: 316 linhas, 196 com tópico, 193 com link (180 ids distintos), 116 publicadas, 193 com legenda, 183 com artigo.
 
 ## tópicos sem link
 
