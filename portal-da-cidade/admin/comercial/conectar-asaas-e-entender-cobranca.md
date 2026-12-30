@@ -24,6 +24,7 @@ revisado_em: 2026-10-27
 validacao: docs-e-codigo
 videos:
   - lwaG-T87hJI
+  - 2_M7Cwn_vxc
 ---
 
 ## objetivo
