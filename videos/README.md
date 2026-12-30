@@ -7,8 +7,8 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 
 | aba | produto | linhas | com tópico | com link | publicadas | com legenda | com artigo |
 |---|---|---|---|---|---|---|---|
-| painel-admin | portal-da-cidade | 78 | 78 | 78 | 78 | 78 | 76 |
-| area-empresa-parceiro-portal | portal-da-cidade | 29 | 25 | 25 | 25 | 25 | 25 |
+| painel-admin | portal-da-cidade | 79 | 79 | 79 | 79 | 79 | 77 |
+| area-empresa-parceiro-portal | portal-da-cidade | 29 | 28 | 28 | 28 | 28 | 27 |
 | sistema-dados-pj | dados-pj | 5 | 2 | 2 | 2 | 2 | 2 |
 | extrator-google-maps | extrator-maps | 6 | 3 | 3 | 3 | 3 | 3 |
 | claude-videos-basicos-area-do-cliente | area-do-cliente | 15 | 13 | 11 | 11 | 11 | 11 |
@@ -23,7 +23,7 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 
 | produto | linhas | com tópico | com link | publicadas | com legenda | com artigo |
 |---|---|---|---|---|---|---|
-| portal-da-cidade | 107 | 103 | 103 | 103 | 103 | 101 |
+| portal-da-cidade | 108 | 107 | 107 | 107 | 107 | 104 |
 | dados-pj | 5 | 2 | 2 | 2 | 2 | 2 |
 | extrator-maps | 6 | 3 | 3 | 3 | 3 | 3 |
 | area-do-cliente | 15 | 13 | 11 | 11 | 11 | 11 |
@@ -31,7 +31,7 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 | vendas | 16 | 0 | 0 | 0 | 0 | 0 |
 | sem-produto | 154 | 77 | 77 | 0 | 77 | 68 |
 
-total: 319 linhas, 199 com tópico, 196 com link (183 ids distintos), 119 publicadas, 196 com legenda, 185 com artigo.
+total: 320 linhas, 203 com tópico, 200 com link (187 ids distintos), 123 publicadas, 200 com legenda, 188 com artigo.
 
 ## tópicos sem link
 
@@ -44,7 +44,8 @@ total: 319 linhas, 199 com tópico, 196 com link (183 ids distintos), 119 public
 - painel-admin #6 `wukhVMFEHWg`: coluna Drive aponta a versão antiga JdJr7pXVx98 (fica no catálogo como 2º nos artigos do Guia).
 - painel-admin #7 `jl7GHmHVJcM`: mesmo vídeo da aba extrator-google-maps, linha 3.
 - painel-admin #null `L34LwSBIE_o`: publicado, sem artigo vinculado.
-- painel-admin #70 `rNT1wl3SGzs`: publicado, sem artigo vinculado.
+- painel-admin #74 `Tum7AD7U-xk`: publicado, sem artigo vinculado.
+- area-empresa-parceiro-portal #25 `bHbYW151EZs`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #2 `imT4b5ahApo`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #9 `KxzFZwMCm90`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #14 `BAdQB8JhT2Q`: publicado, sem artigo vinculado.
