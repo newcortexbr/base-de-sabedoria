@@ -1,5 +1,5 @@
 {
- "total": 4,
+ "total": 5,
  "pdfs": [
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/classificados-importar-anuncios-com-ia.pdf",
@@ -123,6 +123,36 @@
    ],
    "artigos": [
     "galeria-evento-legenda-ordem-remover"
+   ]
+  },
+  {
+   "caminho": "pdfs/portal-da-cidade/admin/portal/informacoes-uteis-agora-com-servicos-uteis.pdf",
+   "titulo": "Informações Úteis: Agora com Serviços Úteis",
+   "produto": "portal-da-cidade",
+   "publico": "admin",
+   "modulo": "portal",
+   "video_id": "oGNdEpQ-Xwc",
+   "video": "https://youtu.be/oGNdEpQ-Xwc",
+   "paginas": 10,
+   "passos": 23,
+   "telas": 35,
+   "portal_commit": "495a2bdb0",
+   "capturado_em": "2026-12-30",
+   "resumo": "Ensina o dono do portal a montar a página Informações Úteis: o novo bloco Serviços Úteis (21 sites oficiais, corrigir link), avisos na faixa Ao vivo, impostômetros, ligar e ordenar blocos, buscar telefones com IA e cadastrar ou buscar linhas de ônibus.",
+   "cobre": [
+    "conectar a conta do ChatGPT",
+    "bloco Serviços Úteis e correção de link",
+    "avisos na faixa Ao vivo",
+    "impostômetros",
+    "blocos automáticos",
+    "ligar, desligar e ordenar blocos",
+    "telefones com IA e à mão",
+    "linhas de ônibus com IA e à mão",
+    "a página no site"
+   ],
+   "artigos": [
+    "admin-utilidade-linhas-de-onibus",
+    "admin-utilidade-telefones-uteis"
    ]
   }
  ]
