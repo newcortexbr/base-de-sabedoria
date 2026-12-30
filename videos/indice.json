@@ -8,7 +8,7 @@
    "com_link": 193,
    "publicadas": 116,
    "com_legenda": 193,
-   "com_artigo": 183,
+   "com_artigo": 182,
    "ids_distintos": 180
   },
   "por_aba": {
@@ -18,7 +18,7 @@
     "com_link": 75,
     "publicadas": 75,
     "com_legenda": 75,
-    "com_artigo": 74
+    "com_artigo": 73
    },
    "area-empresa-parceiro-portal": {
     "linhas": 29,
@@ -108,7 +108,7 @@
     "com_link": 100,
     "publicadas": 100,
     "com_legenda": 100,
-    "com_artigo": 99
+    "com_artigo": 98
    },
    "dados-pj": {
     "linhas": 5,
@@ -2187,17 +2187,13 @@
    "youtube_id": "2_M7Cwn_vxc",
    "link_drive_ou_pagina": null,
    "produto": "portal-da-cidade",
-   "observacao": null,
+   "observacao": "publicado, sem artigo vinculado.",
    "titulo_youtube": null,
    "duracao_s": null,
    "upload_date": "20261230",
    "legenda_fonte": "manual",
    "conteudo": "videos/conteudo/2_M7Cwn_vxc.md",
-   "artigos": [
-    "acompanhar-faturas-e-pagamentos",
-    "conectar-asaas-e-entender-cobranca",
-    "copiar-link-de-pagamento"
-   ]
+   "artigos": []
   },
   {
    "aba": "area-empresa-parceiro-portal",
@@ -9135,11 +9131,7 @@
    "upload_date": "20261230",
    "legenda_fonte": "manual",
    "conteudo": "videos/conteudo/2_M7Cwn_vxc.md",
-   "artigos": [
-    "acompanhar-faturas-e-pagamentos",
-    "conectar-asaas-e-entender-cobranca",
-    "copiar-link-de-pagamento"
-   ],
+   "artigos": [],
    "linhas": [
     {
      "aba": "painel-admin",
