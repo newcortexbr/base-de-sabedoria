@@ -1,0 +1,119 @@
+1
+00:00:00,100 --> 00:00:06,820
+A aba Vídeos leva a sua cidade em vídeo para dentro do portal: eventos, passeios, negócios e histórias. O visitante assiste sem sair do site.
+
+2
+00:00:07,220 --> 00:00:09,930
+No painel, abra Vídeos no menu lateral e clique em Vídeos.
+
+3
+00:00:10,330 --> 00:00:16,520
+Aqui ficam todos os vídeos. No alto, você vê quantos estão no ar, quantos estão fora do ar e o total de visualizações no YouTube.
+
+4
+00:00:16,920 --> 00:00:19,540
+Para colocar um vídeo novo, clique em Adicionar vídeo.
+
+5
+00:00:19,940 --> 00:00:23,210
+Copie o link do vídeo no YouTube, cole aqui e clique em Buscar vídeo.
+
+6
+00:00:23,610 --> 00:00:29,090
+O portal já traz o título e a capa do vídeo. Se quiser, mude o título, ou clique em Trocar capa e envie outra imagem.
+
+7
+00:00:29,490 --> 00:00:34,450
+Em Categoria, escolha o assunto do vídeo. Não achou na lista? Clique em Criar nova categoria, ali mesmo.
+
+8
+00:00:34,850 --> 00:00:38,150
+Aqui, vamos usar Gastronomia. Ao lado, você já vê como fica no portal.
+
+9
+00:00:38,550 --> 00:00:40,470
+Confira tudo e clique em Publicar vídeo.
+
+10
+00:00:40,870 --> 00:00:46,250
+Pronto! O vídeo já está no site. Para tirar do ar sem apagar, clique na chave No ar. Outro clique coloca de volta.
+
+11
+00:00:46,650 --> 00:00:52,970
+Em Editar, você muda o título, a categoria, a capa e a descrição. Apagar tira o vídeo do portal, mas o original continua no YouTube.
+
+12
+00:00:53,370 --> 00:00:56,200
+Agora, as categorias. No menu Vídeos, clique em Categorias.
+
+13
+00:00:56,600 --> 00:01:02,400
+Cada categoria vira um bloco na página Vídeos. O portal já vem com dez prontas, e categoria sem vídeo não aparece no site.
+
+14
+00:01:02,800 --> 00:01:07,060
+Para criar outra, clique em Nova categoria, escreva o nome e clique em Salvar categoria.
+
+15
+00:01:07,460 --> 00:01:13,960
+Para mudar a ordem dos blocos, segure a categoria e arraste. Gastronomia, por exemplo, vai para o começo, e a nova ordem já vale no site.
+
+16
+00:01:14,360 --> 00:01:19,350
+Se você apagar uma categoria com vídeos, o portal pergunta para onde eles vão. Nenhum vídeo é apagado.
+
+17
+00:01:19,750 --> 00:01:25,040
+Agora, vamos colocar os vídeos na página inicial. Em Configurações, clique em Layout e depois em Tela Início.
+
+18
+00:01:25,440 --> 00:01:27,920
+Clique em Adicionar bloco e escolha o tipo Vídeos.
+
+19
+00:01:28,320 --> 00:01:33,420
+São dois modelos. O Modelo um é o Cinema: um vídeo grande, que troca sozinho, com a lista de quatro ao lado.
+
+20
+00:01:33,820 --> 00:01:39,950
+O Modelo dois é a Vitrine três D, com os vídeos girando. Clique no modelo para ver como fica no site e depois em Usar este modelo.
+
+21
+00:01:40,350 --> 00:01:44,670
+Dê um título ao bloco e escolha quais vídeos aparecem: os Mais recentes ou Por categoria.
+
+22
+00:01:45,070 --> 00:01:49,740
+Em Por categoria, marque até dez. No site, o visitante troca de uma para outra pelas abas do bloco.
+
+23
+00:01:50,140 --> 00:01:55,120
+Clique em Adicionar bloco. Ele entra no fim da lista. Depois é só arrastar para o lugar que você quiser.
+
+24
+00:01:55,520 --> 00:01:59,830
+Na página inicial, o bloco fica assim. O vídeo toca ali mesmo, e a ordem muda a cada visita.
+
+25
+00:02:00,230 --> 00:02:05,610
+Também dá para colocar banner no meio dos vídeos. No painel, clique em Banners Publicitários e em Novo Banner.
+
+26
+00:02:06,010 --> 00:02:11,430
+Preencha o título e envie a arte. Em Posição, procure por vídeos: são quatro lugares, do topo ao rodapé da página.
+
+27
+00:02:11,830 --> 00:02:16,690
+Para ele aparecer entre os vídeos, escolha No meio, entre os vídeos. Ao lado, a prévia mostra o lugar.
+
+28
+00:02:17,090 --> 00:02:22,310
+Em Dados da venda, preencha o nome da empresa, o telefone e o valor do plano. Depois, clique em Salvar Banner.
+
+29
+00:02:22,710 --> 00:02:26,710
+Pronto! No site, o banner aparece no meio da página, entre um bloco de vídeos e outro.
+
+30
+00:02:27,110 --> 00:02:33,200
+Pronto! Agora a sua cidade tem uma página de vídeos, com destaque na página inicial e mais um espaço para vender publicidade.

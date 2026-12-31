@@ -8099,6 +8099,45 @@
         "preço de clube",
         "cadastrar preço à mão"
       ]
+    },
+    {
+      "id": "xtzcmIYKMSQ",
+      "titulo": "Vídeos › Página, Categorias, Bloco na Home e Banner",
+      "resumo": "Ensina o dono do portal a usar a aba Vídeos: colar o link do YouTube, escolher a categoria e publicar, tirar do ar sem apagar, criar, ordenar e apagar categorias, colocar o bloco de vídeos na página inicial (Cinema ou Vitrine 3D) e publicar um banner no meio dos vídeos.",
+      "perguntas": [
+        "como coloco um vídeo no portal",
+        "como adiciono um vídeo do YouTube",
+        "como troco a capa do vídeo",
+        "como tiro um vídeo do ar sem apagar",
+        "como crio uma categoria de vídeos",
+        "como mudo a ordem das categorias de vídeos",
+        "por que a categoria não aparece na página Vídeos",
+        "o que acontece com os vídeos se eu apagar a categoria",
+        "como coloco os vídeos na página inicial",
+        "qual a diferença entre o Modelo 1 e o Modelo 2 do bloco de vídeos",
+        "como coloco um banner no meio dos vídeos"
+      ],
+      "cobre": [
+        "adicionar vídeo pelo link do YouTube",
+        "trocar título e capa",
+        "chave No ar",
+        "editar e apagar vídeo",
+        "criar, ordenar e apagar categoria",
+        "bloco de vídeos na Tela Início",
+        "Mais recentes ou Por categoria",
+        "banner no meio dos vídeos"
+      ],
+      "telas": [
+        "Vídeos › Vídeos",
+        "Vídeos › Categorias",
+        "Configurações › Layout › Tela Início",
+        "Banners Publicitários › Novo Banner"
+      ],
+      "nao_cobre": [
+        "vídeo de outro site que não seja o YouTube",
+        "venda do espaço de banner pelo site",
+        "datas de início e fim do banner"
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "total": 10,
+ "total": 11,
  "pdfs": [
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/classificados-importar-anuncios-com-ia.pdf",
@@ -215,6 +215,32 @@
     "radar-de-precos",
     "radar-produtos-e-precos"
    ]
+  },
+  {
+   "caminho": "pdfs/portal-da-cidade/admin/portal/videos-pagina-categorias-bloco-na-home-e-banner.pdf",
+   "titulo": "Vídeos › Página, Categorias, Bloco na Home e Banner",
+   "produto": "portal-da-cidade",
+   "publico": "admin",
+   "modulo": "portal",
+   "video_id": "xtzcmIYKMSQ",
+   "video": "https://youtu.be/xtzcmIYKMSQ",
+   "paginas": 11,
+   "passos": 28,
+   "telas": 56,
+   "portal_commit": "16e522461",
+   "capturado_em": "2026-12-31",
+   "resumo": "Ensina o dono do portal a usar a aba Vídeos: colar o link do YouTube, escolher a categoria e publicar, tirar do ar sem apagar, criar, ordenar e apagar categorias, colocar o bloco de vídeos na página inicial (Cinema ou Vitrine 3D) e publicar um banner no meio dos vídeos.",
+   "cobre": [
+    "adicionar vídeo pelo link do YouTube",
+    "trocar título e capa",
+    "chave No ar",
+    "editar e apagar vídeo",
+    "criar, ordenar e apagar categoria",
+    "bloco de vídeos na Tela Início",
+    "Mais recentes ou Por categoria",
+    "banner no meio dos vídeos"
+   ],
+   "artigos": []
   },
   {
    "caminho": "pdfs/portal-da-cidade/cliente/agenda-de-eventos/para-empresas-importar-o-calendario-de-eventos-com-ia.pdf",

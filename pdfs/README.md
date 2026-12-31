@@ -1,7 +1,7 @@
 <!-- gerado por scripts/pdfs.mjs: não editar à mão -->
 # passo a passo em PDF
 
-10 PDFs, um por vídeo tutorial, com as telas tiradas do próprio vídeo. Para busca por programa, use `indice.json` desta pasta.
+11 PDFs, um por vídeo tutorial, com as telas tiradas do próprio vídeo. Para busca por programa, use `indice.json` desta pasta.
 
 ## portal-da-cidade › admin › comercial
 
@@ -18,6 +18,7 @@
 
 - [Informações Úteis: Agora com Serviços Úteis](portal-da-cidade/admin/portal/informacoes-uteis-agora-com-servicos-uteis.pdf): 23 passos, 10 páginas · [vídeo](https://youtu.be/oGNdEpQ-Xwc) · artigos `admin-utilidade-linhas-de-onibus`, `admin-utilidade-telefones-uteis`
 - [Radar de Preços › Buscar com IA](portal-da-cidade/admin/portal/radar-de-precos-buscar-com-ia.pdf): 25 passos, 10 páginas · [vídeo](https://youtu.be/LFGcPN9W9cI) · artigos `radar-de-precos`, `radar-produtos-e-precos`
+- [Vídeos › Página, Categorias, Bloco na Home e Banner](portal-da-cidade/admin/portal/videos-pagina-categorias-bloco-na-home-e-banner.pdf): 28 passos, 11 páginas · [vídeo](https://youtu.be/xtzcmIYKMSQ)
 
 ## portal-da-cidade › cliente › agenda-de-eventos
 
