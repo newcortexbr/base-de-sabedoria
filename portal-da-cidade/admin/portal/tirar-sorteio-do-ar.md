@@ -22,7 +22,7 @@ videos:
 
 ## objetivo
 
-Retire um sorteio da publicação mantendo o cadastro, usando Salvar rascunho.
+Retire um sorteio da publicação mantendo o cadastro e os inscritos, com o botão Tirar do ar.
 
 ## pré-requisitos
 
@@ -32,7 +32,8 @@ Retire um sorteio da publicação mantendo o cadastro, usando Salvar rascunho.
 
 1. Na parte `Conteúdo` do menu, em `Sorteios`, clique em `Sorteios`. [t=17] [guia=menu:/painel/sorteios]
 2. Clique no lápis `Editar` do sorteio.  [guia=sorteios.editar]
-3. Clique em `Salvar rascunho`. [guia=sorteios.salvar-rascunho]
+3. Clique em `Tirar do ar`. [guia=sorteios.salvar-rascunho]
+4. Na janela `Tirar o sorteio do ar?`, clique em `Tirar do ar`. [guia=confirmacao.confirmar]
 
 ## resultado
 
@@ -40,6 +41,8 @@ O sorteio passa a rascunho. A consulta pública exige que ele esteja publicado, 
 
 ## desvios
 
+- Para só salvar uma mudança e manter o sorteio no site, use `Salvar alterações`.
+- Para voltar ao site, clique em `Publicar` na lista de sorteios.
 - Esta ação não encerra o sorteio com ganhadores. Para sortear, veja “realizar o sorteio ao vivo e combinar a entrega”.
 - Para esconder todos os sorteios e a seção, use “desligar o módulo Sorteios”.
 

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30",
+ "gerado_em": "2026-12-31",
  "produtos": {
   "area-do-cliente": 92,
   "dados-pj": 14,
@@ -16036,7 +16036,7 @@
   {
    "id": "tirar-sorteio-do-ar",
    "titulo": "tirar um sorteio do ar sem excluir",
-   "objetivo": "Retire um sorteio da publicação mantendo o cadastro, usando Salvar rascunho.",
+   "objetivo": "Retire um sorteio da publicação mantendo o cadastro e os inscritos, com o botão Tirar do ar.",
    "publico": [
     "admin"
    ],
@@ -16070,8 +16070,8 @@
     "publicacao",
     "mantendo",
     "cadastro",
-    "usando",
-    "salvar"
+    "inscritos",
+    "botao"
    ],
    "base": "portal-da-cidade",
    "caminho": "portal-da-cidade/admin/portal/tirar-sorteio-do-ar.md"

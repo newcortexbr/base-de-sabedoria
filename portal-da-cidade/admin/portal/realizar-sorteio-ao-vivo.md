@@ -46,12 +46,13 @@ O ganhador aparece no painel. Se há mais ganhadores previstos, o botão passa a
 ## se o ganhador não responder
 
 1. No cartão desse ganhador, clique em `Não respondeu? Sortear outro no lugar`. [t=223] [guia=sorteios-ao-vivo.substituir]
+2. Na janela `Sortear outro no lugar?`, clique em `Sortear outro`. Não dá para desfazer. [guia=confirmacao.confirmar]
 
 ## desvios
 
 - Ao clicar em sortear, há contagem regressiva e a roleta gira pelos participantes; o ganhador sai com confete. O cartão mostra o número da sorte e o WhatsApp. `Tela cheia` serve para transmitir na live ou em telão.
 - `Entrega do prêmio` tem as situações `Aguardando contato`, `Contatado`, `Prêmio entregue` e `Não respondeu`.
-- A substituição fica registrada e o portal mostra que o ganhador foi substituído por `Não respondeu`.
+- A substituição fica registrada e o portal mostra que o ganhador foi substituído por não responder ao contato. Depois de encerrar o sorteio, não dá mais para trocar.
 - O resultado aparece sozinho no portal: o sorteio fica `Sorteado`, com inscrições encerradas e o nome do ganhador de forma parcial, para proteger a privacidade.
 - Se abrir antes do horário do sorteio, a lista pode pedir confirmação para antecipar. Leia o aviso antes de confirmar.
 - A tela cheia depende do navegador.

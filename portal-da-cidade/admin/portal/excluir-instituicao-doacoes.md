@@ -36,7 +36,7 @@ Exclua uma instituição para retirá-la da página de Doações.
 
 ## resultado
 
-A instituição é excluída. Esta ação apaga o cadastro; não é uma pausa de publicação.
+A instituição é excluída. Esta ação apaga o cadastro; não é uma pausa de publicação. Para só tirar do site e manter o cadastro, desligue a chave `No ar` na lista ou use `Tirar do ar` no topo da ficha.
 
 ## fontes
 

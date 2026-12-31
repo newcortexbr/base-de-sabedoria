@@ -63,12 +63,12 @@ Após a publicação, aparece `Instituição salva` e a lista de instituições 
 - Nome, causa, descrição completa, cidade e foto de capa do card são obrigatórios.
 - A localização do mapa é descoberta a partir do endereço e da cidade; digitar somente o CEP não garante o mapa.
 - Capa da página e Galeria são áreas opcionais de fotos e vídeos. Veja “adicionar fotos à página de uma instituição de doações”. A publicação pode concluir com erro em alguma mídia; nesse caso, a tela informa o que precisa ser enviado novamente.
-- Para mudar dados já publicados, abra `Editar` na lista de instituições; para retirar uma instituição, veja “excluir uma instituição de doações”.
+- Para mudar dados já publicados, abra `Editar` na lista de instituições; para tirar do ar sem apagar, use `Tirar do ar`; para apagar, veja “excluir uma instituição de doações”.
 
 ## como funciona
 
 - Menu `Doações` tem as abas `Instituições` e `Causas`. A lista de instituições tem busca por nome e mostra causa e cidade, com editar, ver no site e excluir.
-- Salvou, está no site: a instituição vai ao ar na hora. Para tirar do ar, exclua.
+- Instituição nova já começa como publicada: ao confirmar em `Sim, publicar`, vai ao ar na hora. Para tirar do ar sem apagar, use `Tirar do ar` no topo da ficha ou a chave `No ar` da lista.
 - `Capa da página`: slide do topo com fotos e vídeos do YouTube; setas ordenam e o primeiro item é o que abre. `Foto de capa do card` aparece na listagem; `Logo` é um selo quadrado sobre a capa.
 - `Frase de destaque` aparece em letra grande numa faixa rosa; `Resumo do card` aparece na listagem; `Descrição completa` fica na página da instituição.
 - Endereço usa os mesmos campos do Guia: CEP, cidade, bairro; o mapa é encontrado sozinho.
