@@ -1,0 +1,99 @@
+1
+00:00:00,100 --> 00:00:05,690
+Tem mais gente cuidando do portal com você? Em Equipe, cada pessoa ganha o próprio acesso e só vê o que você liberar.
+
+2
+00:00:06,090 --> 00:00:08,680
+No menu lateral, abra Configurações e clique em Equipe.
+
+3
+00:00:09,080 --> 00:00:10,560
+Clique em Adicionar pessoa.
+
+4
+00:00:10,960 --> 00:00:14,050
+Escreva o e-mail da pessoa. É com ele que ela vai entrar no painel.
+
+5
+00:00:14,450 --> 00:00:18,190
+Agora, a senha. Clique em Criar uma senha forte, e o portal preenche para você.
+
+6
+00:00:18,590 --> 00:00:22,900
+Se preferir, digite uma: oito caracteres ou mais, com letra maiúscula, número e símbolo.
+
+7
+00:00:23,300 --> 00:00:25,660
+Com tudo preenchido, clique em Escolher as áreas.
+
+8
+00:00:26,060 --> 00:00:31,230
+Cada cartão é uma área do painel. Marque só o que a pessoa vai usar, como Notícias, Fotos de Eventos e Vídeos.
+
+9
+00:00:31,630 --> 00:00:34,680
+Ao lado, o Menu da pessoa mostra como o painel vai ficar para ela.
+
+10
+00:00:35,080 --> 00:00:39,510
+Para liberar tudo de uma vez, use Marcar todas. Ou marque só uma parte, como Marcar Conteúdo.
+
+11
+00:00:39,910 --> 00:00:45,800
+Em Painel com os números, a pessoa vê as visitas e as páginas mais lidas. Sem essa área, ela começa em uma tela com atalhos.
+
+12
+00:00:46,200 --> 00:00:52,760
+Atenção com Meus Clientes, Financeiro e Cobrança. Elas mostram dados de clientes e dinheiro, então libere só para quem é de confiança.
+
+13
+00:00:53,160 --> 00:00:58,890
+Mesmo com tudo marcado, a assinatura do portal, a conta do ChatGPT e a ligação das redes sociais continuam só com você.
+
+14
+00:00:59,290 --> 00:01:00,910
+Terminou? Clique em Criar acesso.
+
+15
+00:01:01,310 --> 00:01:06,420
+Pronto! Clique em Copiar acesso e mande para a pessoa. Faça isso agora, porque a senha não aparece de novo.
+
+16
+00:01:06,820 --> 00:01:10,460
+Na lista, você vê cada pessoa, se o acesso está ativo e quantas áreas ela tem.
+
+17
+00:01:10,860 --> 00:01:16,170
+Agora, veja como ela entra. No endereço do portal, com barra painel no final, ela escolhe a opção Sou da equipe.
+
+18
+00:01:16,570 --> 00:01:19,930
+Depois, digita o e-mail e a senha que recebeu e clica em Efetuar Login.
+
+19
+00:01:20,330 --> 00:01:23,690
+Pronto! Ela já está no painel e só encontra as áreas que você liberou.
+
+20
+00:01:24,090 --> 00:01:27,170
+Se quiser, ela mesma muda a senha em Trocar minha senha, no menu.
+
+21
+00:01:27,570 --> 00:01:32,540
+E se ela esquecer a senha? Quem cria uma nova é você. Volte em Configurações, Equipe, e clique em Editar.
+
+22
+00:01:32,940 --> 00:01:35,940
+Ali, você pode Trocar a senha, Trocar o e-mail ou Mudar as áreas.
+
+23
+00:01:36,340 --> 00:01:42,140
+Para suspender o acesso por um tempo, clique em Bloquear. A pessoa sai do painel na hora, e as marcações ficam guardadas.
+
+24
+00:01:42,540 --> 00:01:48,230
+Se ela não trabalha mais com você, clique em Remover. O acesso acaba na hora, e o que ela publicou continua no portal.
+
+25
+00:01:48,630 --> 00:01:52,900
+Pronto! Agora você divide o trabalho do portal com a equipe, e cada um só mexe no que é seu.

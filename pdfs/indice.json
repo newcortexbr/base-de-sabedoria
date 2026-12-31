@@ -1,5 +1,5 @@
 {
- "total": 11,
+ "total": 12,
  "pdfs": [
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/classificados-importar-anuncios-com-ia.pdf",
@@ -149,6 +149,32 @@
     "pedidos de remoção",
     "indicadores",
     "marca d'água"
+   ],
+   "artigos": []
+  },
+  {
+   "caminho": "pdfs/portal-da-cidade/admin/portal/configuracoes-equipe-como-criar-usuarios-adicionais.pdf",
+   "titulo": "Configurações › Equipe: como criar usuários adicionais",
+   "produto": "portal-da-cidade",
+   "publico": "admin",
+   "modulo": "portal",
+   "video_id": "QprmwEqpdps",
+   "video": "https://youtu.be/QprmwEqpdps",
+   "paginas": 9,
+   "passos": 23,
+   "telas": 38,
+   "portal_commit": "16e522461",
+   "capturado_em": "2026-12-31",
+   "resumo": "Ensina o dono do portal a criar usuários adicionais em Configurações › Equipe: e-mail e senha, áreas liberadas, copiar o acesso, entrada por Sou da equipe, trocar senha, e-mail e áreas, bloquear e remover.",
+   "cobre": [
+    "Adicionar pessoa",
+    "Criar uma senha forte",
+    "escolher as áreas",
+    "Copiar acesso",
+    "entrar por Sou da equipe",
+    "Trocar minha senha",
+    "Editar, Bloquear e Remover",
+    "o que fica só com o dono"
    ],
    "artigos": []
   },
