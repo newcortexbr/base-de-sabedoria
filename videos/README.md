@@ -17,7 +17,7 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 | tutoriais-novos-19-12 | sem-produto | 32 | 32 | 32 | 0 | 32 | 26 |
 | regravar-tutoriais-19-12 | sem-produto | 56 | 0 | 0 | 0 | 0 | 0 |
 | correcoes-e-novos-19-12 | sem-produto | 45 | 45 | 45 | 0 | 45 | 42 |
-| aulas-de-treinamento | sem-produto | 21 | 0 | 0 | 0 | 0 | 0 |
+| aulas-de-treinamento | sem-produto | 29 | 0 | 0 | 0 | 0 | 0 |
 
 ## por produto
 
@@ -29,9 +29,9 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 | area-do-cliente | 15 | 13 | 11 | 11 | 11 | 11 |
 | treinamento-do-franqueado | 16 | 1 | 0 | 0 | 0 | 0 |
 | vendas | 16 | 0 | 0 | 0 | 0 | 0 |
-| sem-produto | 154 | 77 | 77 | 0 | 77 | 68 |
+| sem-produto | 162 | 77 | 77 | 0 | 77 | 68 |
 
-total: 320 linhas, 203 com tópico, 200 com link (187 ids distintos), 123 publicadas, 200 com legenda, 188 com artigo.
+total: 328 linhas, 203 com tópico, 200 com link (187 ids distintos), 123 publicadas, 200 com legenda, 188 com artigo.
 
 ## tópicos sem link
 
