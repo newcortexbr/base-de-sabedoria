@@ -1,0 +1,107 @@
+1
+00:00:00,100 --> 00:00:08,770
+O Buscar com IA atualiza o Radar de Preços para você. Envie um encarte, um print ou uma página do site do mercado, da farmácia ou do posto, e a inteligência artificial lê os preços.
+
+2
+00:00:09,170 --> 00:00:16,380
+Antes de começar, é importante conectar a sua conta do ChatGPT. Em Configurações Gerais, clique em Entrar com o ChatGPT. E pode ser a conta gratuita.
+
+3
+00:00:16,780 --> 00:00:19,790
+No menu lateral, abra Radar de Preços e clique em Buscar com IA.
+
+4
+00:00:20,190 --> 00:00:25,730
+Primeiro, escolha o estabelecimento. Dá para buscar pelo nome ou filtrar por Supermercados, Farmácias e Postos.
+
+5
+00:00:26,130 --> 00:00:30,720
+Aqui, vamos usar o Mercadinho Boa Vista. Se o seu não estiver na lista, clique em Cadastrar novo.
+
+6
+00:00:31,120 --> 00:00:36,540
+Agora, de onde a IA vai ler? Em Página do site, você cola o endereço da página de ofertas. A IA lê uma seção por vez.
+
+7
+00:00:36,940 --> 00:00:43,120
+Rede com lojas em várias cidades pode mostrar no site um preço diferente do que vale na loja daqui. Confira antes de publicar.
+
+8
+00:00:43,520 --> 00:00:48,340
+Instagram e Facebook não deixam ler por link. Nesse caso, tire um print da postagem e mande a imagem.
+
+9
+00:00:48,740 --> 00:00:53,290
+Em Print, foto ou encarte, você manda imagens ou PDF. Cabem até vinte fotos ou páginas por vez.
+
+10
+00:00:53,690 --> 00:00:59,180
+Clique em Escolher arquivos. Você pode mandar vários de uma vez. Aqui, um encarte em PDF e o print de uma postagem.
+
+11
+00:00:59,580 --> 00:01:01,730
+Com os arquivos prontos, clique em Ler com IA.
+
+12
+00:01:02,130 --> 00:01:07,200
+A IA lê cada produto e compara com os preços atuais. Pode sair desta tela: a leitura continua e fica salva.
+
+13
+00:01:07,600 --> 00:01:14,770
+Leitura pronta, agora você confere. Em As ofertas valem até, aparece a data que a IA leu no encarte. Depois desse dia, os preços saem sozinhos do site.
+
+14
+00:01:15,170 --> 00:01:19,700
+Cada linha traz o produto, o preço atual e o preço novo. Se precisar, corrija o valor aqui mesmo.
+
+15
+00:01:20,100 --> 00:01:24,160
+A etiqueta mostra a situação de cada um: Mudou de preço, Mesmo preço ou Produto novo.
+
+16
+00:01:24,560 --> 00:01:30,540
+O produto novo é criado quando você publica. Se ele já está no portal com outro nome, clique em Já existe? Juntar a um produto.
+
+17
+00:01:30,940 --> 00:01:36,380
+Em amarelo fica o que pede atenção, e chega desmarcado. Para ver só esses, abra o filtro e escolha Confira o preço.
+
+18
+00:01:36,780 --> 00:01:41,540
+Neste café, não deu para ler o preço. Digite o valor certo em Preço novo, e o produto já fica marcado.
+
+19
+00:01:41,940 --> 00:01:47,700
+Preço por quilo e promoção como leve três e pague dois também esperam a sua decisão. Se o valor servir, marque o produto.
+
+20
+00:01:48,100 --> 00:01:52,020
+Só os produtos marcados vão para o site. Para deixar algum de fora, é só desmarcar.
+
+21
+00:01:52,420 --> 00:01:57,320
+Quer continuar outra hora? Clique em Terminar depois. A conferência fica guardada por trinta dias.
+
+22
+00:01:57,720 --> 00:02:00,880
+Quando tudo estiver conferido, clique no botão Publicar preços.
+
+23
+00:02:01,280 --> 00:02:07,000
+Pronto! Os preços já estão no site. O resumo mostra os preços atualizados, os produtos novos e os preços confirmados.
+
+24
+00:02:07,400 --> 00:02:13,830
+Tem outro estabelecimento? Clique em Buscar em outro lugar. No posto, uma foto da placa já basta para ler Gasolina, Etanol e Diesel.
+
+25
+00:02:14,230 --> 00:02:20,640
+Para ver tudo o que está cadastrado, clique em Produtos e preços. Dali, dá para abrir cada produto e corrigir um preço quando quiser.
+
+26
+00:02:21,040 --> 00:02:25,440
+No site, o morador já vê o preço novo, com o nome do estabelecimento e a data da atualização.
+
+27
+00:02:25,840 --> 00:02:29,880
+Pronto! Com um encarte e poucos cliques, o Radar de Preços do seu portal fica em dia.

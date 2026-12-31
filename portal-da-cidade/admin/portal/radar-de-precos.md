@@ -20,6 +20,7 @@ validacao: docs-e-codigo
 videos:
   - iuCYHVzr37g
   - O3sdByn6xK8
+  - LFGcPN9W9cI
 ---
 
 ## objetivo

@@ -1,5 +1,5 @@
 {
- "total": 9,
+ "total": 10,
  "pdfs": [
   {
    "caminho": "pdfs/portal-da-cidade/admin/comercial/classificados-importar-anuncios-com-ia.pdf",
@@ -180,6 +180,40 @@
    "artigos": [
     "admin-utilidade-linhas-de-onibus",
     "admin-utilidade-telefones-uteis"
+   ]
+  },
+  {
+   "caminho": "pdfs/portal-da-cidade/admin/portal/radar-de-precos-buscar-com-ia.pdf",
+   "titulo": "Radar de Preços › Buscar com IA",
+   "produto": "portal-da-cidade",
+   "publico": "admin",
+   "modulo": "portal",
+   "video_id": "LFGcPN9W9cI",
+   "video": "https://youtu.be/LFGcPN9W9cI",
+   "paginas": 10,
+   "passos": 25,
+   "telas": 47,
+   "portal_commit": "6c627669a",
+   "capturado_em": "2026-12-31",
+   "resumo": "Ensina o dono do portal a usar Radar de Preços › Buscar com IA: escolher o estabelecimento, mandar a página do site ou prints, fotos e PDF, conferir preço por preço e publicar. Nada vai para o site antes de publicar, e o que pede atenção chega desmarcado e em amarelo. Precisa do ChatGPT conectado, e pode ser a conta gratuita.",
+   "cobre": [
+    "conectar a conta do ChatGPT",
+    "escolher ou cadastrar o estabelecimento",
+    "a opção Página do site",
+    "por que Instagram e Facebook não leem por link",
+    "enviar encarte em PDF e prints",
+    "As ofertas valem até",
+    "as etiquetas Mudou de preço, Mesmo preço e Produto novo",
+    "juntar a um produto que já existe",
+    "filtro Confira o preço",
+    "preço que não deu para ler, preço por quilo e leve três",
+    "Terminar depois",
+    "publicar e ver no site",
+    "foto da placa do posto"
+   ],
+   "artigos": [
+    "radar-de-precos",
+    "radar-produtos-e-precos"
    ]
   },
   {
