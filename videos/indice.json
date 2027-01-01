@@ -1,24 +1,24 @@
 {
- "gerado_em": "2026-12-31",
+ "gerado_em": "2027-01-01",
  "planilha": "https://docs.google.com/spreadsheets/d/1T-8uwGcdqZxnH0W3l86UP6S8v5IeeIX7fwVUuH7f5Uc",
  "totais": {
   "geral": {
-   "linhas": 328,
-   "com_topico": 203,
-   "com_link": 200,
-   "publicadas": 123,
-   "com_legenda": 200,
-   "com_artigo": 188,
-   "ids_distintos": 187
+   "linhas": 331,
+   "com_topico": 206,
+   "com_link": 203,
+   "publicadas": 126,
+   "com_legenda": 203,
+   "com_artigo": 189,
+   "ids_distintos": 190
   },
   "por_aba": {
    "painel-admin": {
-    "linhas": 79,
-    "com_topico": 79,
-    "com_link": 79,
-    "publicadas": 79,
-    "com_legenda": 79,
-    "com_artigo": 77
+    "linhas": 82,
+    "com_topico": 82,
+    "com_link": 82,
+    "publicadas": 82,
+    "com_legenda": 82,
+    "com_artigo": 78
    },
    "area-empresa-parceiro-portal": {
     "linhas": 29,
@@ -103,12 +103,12 @@
   },
   "por_produto": {
    "portal-da-cidade": {
-    "linhas": 108,
-    "com_topico": 107,
-    "com_link": 107,
-    "publicadas": 107,
-    "com_legenda": 107,
-    "com_artigo": 104
+    "linhas": 111,
+    "com_topico": 110,
+    "com_link": 110,
+    "publicadas": 110,
+    "com_legenda": 110,
+    "com_artigo": 105
    },
    "dados-pj": {
     "linhas": 5,
@@ -2298,6 +2298,78 @@
    "upload_date": "20261230",
    "legenda_fonte": "manual",
    "conteudo": "videos/conteudo/Tum7AD7U-xk.md",
+   "artigos": []
+  },
+  {
+   "aba": "painel-admin",
+   "gid": 1014831656,
+   "linha": 81,
+   "id_planilha": 75,
+   "topico": "Radar de Preço > Buscar com IA",
+   "status": {
+    "gravacao": "Gravado",
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": "Publicado"
+   },
+   "youtube_id": "LFGcPN9W9cI",
+   "link_drive_ou_pagina": null,
+   "produto": "portal-da-cidade",
+   "observacao": null,
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261231",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/LFGcPN9W9cI.md",
+   "artigos": [
+    "radar-de-precos",
+    "radar-produtos-e-precos"
+   ]
+  },
+  {
+   "aba": "painel-admin",
+   "gid": 1014831656,
+   "linha": 82,
+   "id_planilha": 76,
+   "topico": "Vídeos > Página, Categorias, Bloco na Home e Banner",
+   "status": {
+    "gravacao": "Gravado",
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": "Publicado"
+   },
+   "youtube_id": "xtzcmIYKMSQ",
+   "link_drive_ou_pagina": null,
+   "produto": "portal-da-cidade",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261231",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/xtzcmIYKMSQ.md",
+   "artigos": []
+  },
+  {
+   "aba": "painel-admin",
+   "gid": 1014831656,
+   "linha": 83,
+   "id_planilha": 77,
+   "topico": "Configurações > Equipe (usuários adicionais)",
+   "status": {
+    "gravacao": "Gravado",
+    "edicao": null,
+    "thumbnail": null,
+    "publicacao": "Publicado"
+   },
+   "youtube_id": "QprmwEqpdps",
+   "link_drive_ou_pagina": null,
+   "produto": "portal-da-cidade",
+   "observacao": "publicado, sem artigo vinculado.",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261231",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/QprmwEqpdps.md",
    "artigos": []
   },
   {
@@ -9491,6 +9563,63 @@
      "linha": 80,
      "id_planilha": 74,
      "topico": "Fotos de Eventos > Visão Geral e Cadastro do Fotógrafo",
+     "produto": "portal-da-cidade"
+    }
+   ]
+  },
+  {
+   "youtube_id": "LFGcPN9W9cI",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261231",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/LFGcPN9W9cI.md",
+   "artigos": [
+    "radar-de-precos",
+    "radar-produtos-e-precos"
+   ],
+   "linhas": [
+    {
+     "aba": "painel-admin",
+     "linha": 81,
+     "id_planilha": 75,
+     "topico": "Radar de Preço > Buscar com IA",
+     "produto": "portal-da-cidade"
+    }
+   ]
+  },
+  {
+   "youtube_id": "xtzcmIYKMSQ",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261231",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/xtzcmIYKMSQ.md",
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "painel-admin",
+     "linha": 82,
+     "id_planilha": 76,
+     "topico": "Vídeos > Página, Categorias, Bloco na Home e Banner",
+     "produto": "portal-da-cidade"
+    }
+   ]
+  },
+  {
+   "youtube_id": "QprmwEqpdps",
+   "titulo_youtube": null,
+   "duracao_s": null,
+   "upload_date": "20261231",
+   "legenda_fonte": "manual",
+   "conteudo": "videos/conteudo/QprmwEqpdps.md",
+   "artigos": [],
+   "linhas": [
+    {
+     "aba": "painel-admin",
+     "linha": 83,
+     "id_planilha": 77,
+     "topico": "Configurações > Equipe (usuários adicionais)",
      "produto": "portal-da-cidade"
     }
    ]

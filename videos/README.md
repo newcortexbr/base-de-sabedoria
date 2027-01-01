@@ -7,7 +7,7 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 
 | aba | produto | linhas | com tópico | com link | publicadas | com legenda | com artigo |
 |---|---|---|---|---|---|---|---|
-| painel-admin | portal-da-cidade | 79 | 79 | 79 | 79 | 79 | 77 |
+| painel-admin | portal-da-cidade | 82 | 82 | 82 | 82 | 82 | 78 |
 | area-empresa-parceiro-portal | portal-da-cidade | 29 | 28 | 28 | 28 | 28 | 27 |
 | sistema-dados-pj | dados-pj | 5 | 2 | 2 | 2 | 2 | 2 |
 | extrator-google-maps | extrator-maps | 6 | 3 | 3 | 3 | 3 | 3 |
@@ -23,7 +23,7 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 
 | produto | linhas | com tópico | com link | publicadas | com legenda | com artigo |
 |---|---|---|---|---|---|---|
-| portal-da-cidade | 108 | 107 | 107 | 107 | 107 | 104 |
+| portal-da-cidade | 111 | 110 | 110 | 110 | 110 | 105 |
 | dados-pj | 5 | 2 | 2 | 2 | 2 | 2 |
 | extrator-maps | 6 | 3 | 3 | 3 | 3 | 3 |
 | area-do-cliente | 15 | 13 | 11 | 11 | 11 | 11 |
@@ -31,7 +31,7 @@ fonte: [planilha de vídeos](https://docs.google.com/spreadsheets/d/1T-8uwGcdqZx
 | vendas | 16 | 0 | 0 | 0 | 0 | 0 |
 | sem-produto | 162 | 77 | 77 | 0 | 77 | 68 |
 
-total: 328 linhas, 203 com tópico, 200 com link (187 ids distintos), 123 publicadas, 200 com legenda, 188 com artigo.
+total: 331 linhas, 206 com tópico, 203 com link (190 ids distintos), 126 publicadas, 203 com legenda, 189 com artigo.
 
 ## tópicos sem link
 
@@ -45,6 +45,8 @@ total: 328 linhas, 203 com tópico, 200 com link (187 ids distintos), 123 public
 - painel-admin #7 `jl7GHmHVJcM`: mesmo vídeo da aba extrator-google-maps, linha 3.
 - painel-admin #null `L34LwSBIE_o`: publicado, sem artigo vinculado.
 - painel-admin #74 `Tum7AD7U-xk`: publicado, sem artigo vinculado.
+- painel-admin #76 `xtzcmIYKMSQ`: publicado, sem artigo vinculado.
+- painel-admin #77 `QprmwEqpdps`: publicado, sem artigo vinculado.
 - area-empresa-parceiro-portal #25 `bHbYW151EZs`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #2 `imT4b5ahApo`: publicado, sem artigo vinculado.
 - tutoriais-novos-19-12 #9 `KxzFZwMCm90`: publicado, sem artigo vinculado.
